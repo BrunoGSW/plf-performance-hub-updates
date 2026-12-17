@@ -1,11 +1,11 @@
 {
-  "notes": "Aim Lab: modos Precisão, Reação, Troca de alvo e Microajuste, análise do treino (passou do alvo, parou antes, caminho da mira), mira do treino e aquecimento. Perfis competitivos FiveM Competitive, Maximum FPS, Low Latency e Balanced, mostrando o que muda antes de aplicar.",
+  "notes": "Identidade oficial Pro League: símbolo, logotipo e cores do pacote oficial (vermelho, branco e preto).\nMouse Fix e Teclado Fix: opções de marcar em volta do aparelho, com Ativar tudo e Reverter.\nQuatro ajustes novos com valor anterior guardado: ponteiro no 1:1, sem atalhos de acessibilidade, repetição de teclas no mais rápido e portas USB sempre acordadas.\nAtualizações: seta verde no topo, instalar automaticamente (opcional) e nova consulta a cada 30 minutos.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHdIam80RXdvMmZHR3hwb0tLY2xwYmUyOHFxeWxJQ1NjaHFENnpJNDVMTVRyOCtiellqVFllelZnZE1EKy9ZeEdzOEdVSkk3aFlnbGlZZHo5bURYTHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA2MTI1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMApLWk9hQmRDRGlkYmM3cktWME4wK0VIY3A4VG4wanBWV3RZYWErV1UwN01mTUtQTlBDVWJOeHBKVzFQVUNpUUdRWFB2ZnFBbXNsR2xmRWk4c3o2K0JDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.12.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHloUWFUOUNRL3lzeDlwNW5lOHQzWjB0bjROdFJReW0vN0R5LzVyQ1pDcUQxc0FaZTFBQnpKM2VBaCtWNUdBaXFMZmpNLzVSY1hRalg4eU8xMDA0UUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA4OTY4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjEzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMApNQldmM0UxRmppVHlITG5QRUFqckMvMllybzJNYzZDK1B2ZVdtaEUrc1pHQWNZN2ZEZ2JoZFZ5M2hHdnZTVXlrRG5KQ09DMlVQcjZOVEM2VzBOODREUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.13.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T11:15:27Z",
-  "version": "0.12.0"
+  "pub_date": "2026-12-17T12:03:27Z",
+  "version": "0.13.0"
 }
