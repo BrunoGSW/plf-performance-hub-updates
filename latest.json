@@ -1,11 +1,11 @@
 {
-  "notes": "Plug & Play: a aba FiveM virou a central competitiva, com um botão por objetivo (FPS Boost, stuttering, input lag, Mouse Fix, Network Boost) e resultado claro do que mudou. One-Click analisa antes de aplicar. Tela de entrada animada, notebook em 3D e correções vistas em um Windows real.",
+  "notes": "Aim Lab: modos Precisão, Reação, Troca de alvo e Microajuste, análise do treino (passou do alvo, parou antes, caminho da mira), mira do treino e aquecimento. Perfis competitivos FiveM Competitive, Maximum FPS, Low Latency e Balanced, mostrando o que muda antes de aplicar.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlJVC9LaUs0Zy9CWUN1MU5vMVdjTGZZcUdsSGp5VlBFVWVzcFN6T1ZUT3dWOGwrU2xrRzNWNkV5WHFhb3JFYjFPSEw4QmtWY1ZqUzVuWDk0dUIwM3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg1NDIxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMApCWGQrQXVTdjVzcjA5L25jbXNZRGllSG00dWFLL3NSTEtWODlvMWFzZ0djSWpEenNpd1VvdHdQWktwRG1pWXhVU1VsSDFzQklnOXgxRDdpNm5uajBCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHdIam80RXdvMmZHR3hwb0tLY2xwYmUyOHFxeWxJQ1NjaHFENnpJNDVMTVRyOCtiellqVFllelZnZE1EKy9ZeEdzOEdVSkk3aFlnbGlZZHo5bURYTHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA2MTI1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMApLWk9hQmRDRGlkYmM3cktWME4wK0VIY3A4VG4wanBWV3RZYWErV1UwN01mTUtQTlBDVWJOeHBKVzFQVUNpUUdRWFB2ZnFBbXNsR2xmRWk4c3o2K0JDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.12.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T05:30:32Z",
-  "version": "0.11.0"
+  "pub_date": "2026-12-17T11:15:27Z",
+  "version": "0.12.0"
 }
