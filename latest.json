@@ -1,11 +1,11 @@
 {
-  "notes": "A Central voltou a ser o computador em 3D, com o botão Otimizar meu PC: durante a análise o PC se abre e a peça que está sendo lida acende. A barra voltou a mostrar todas as áreas.",
+  "notes": "Histórico de alterações com Desfazer, três perfis novos (Maximum Stability, Streaming e Laptop Gaming) aplicados com conferência item a item, e risco e benefício no i de cada ajuste.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDFnOExyUkFmUHJSb3pZdGhOL0txU0lhZFNKLzRNb2VSNmJBTXVySUwwRjNNTXhhOGl6SWRVYnMxQm95L2NxK1JVN1o2dXA3MFRDcytxZUp2L3ovdVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM0NjEyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTYuMQo1bUcxWWZuZTNpRWQ2cnlUU3ZPcS94QU5mRXlCMGRSMktyWktKMWVvSWxFOWFVUnZOOVpWaG5TcHpzQ2RwMTZWMTB6SGFpL09rYXd0THNBOVJ1RUVCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.16.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDd4YVNtWmlBczUzMG95Tm02WklQSXRnM1FTN2h2WitzekZka3lGUmhsT25KZ2Q2Mlp3SW9QdXRwQzZnRW0ySURUa0oyaDQ3QTVtUDJCL0VrSFc5QkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM1MTc3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTcuMApZUTNOcDZiOGJXZ2JoSVJMZ05YRFZWeDhMSS8zYnpGa21QNy80bVlGNVE0czdPN2YyS1NlTEFVckVBMVl3R3BqcTBFeVE3RklUQmJ2RlhCZWlNYzlCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.17.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T19:10:24Z",
-  "version": "0.16.1"
+  "pub_date": "2026-12-17T19:19:47Z",
+  "version": "0.17.0"
 }
