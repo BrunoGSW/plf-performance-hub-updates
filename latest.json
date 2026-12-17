@@ -1,11 +1,11 @@
 {
-  "notes": "Frame Lab: cada tecnologia mostra uma classe clara (compatível, configurável pelo PLF, pelo app oficial, manual, diagnóstico, experimental ou não compatível), calculada do que foi lido neste PC.",
+  "notes": "Frame Lab: catálogo com 21 tecnologias (Reflex, Anti-Lag, Auto HDR, placa por aplicativo), monitor na tela e aviso do número no limite de FPS.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDV3bTQ3STBueXlEaW53THNaZ0FOeVRiNU01Z2p2b2dPTlhieUt6Nm85c0hwemtkRkNMQzQzUHZJTkN6VVVtYW95T0FKRmRuWHhJSHhDelRCMWlsMmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ1MTg0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjIzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjMuMQplaFQ0UXdFclJyQ0NpZ3R6Y3JwclV2YWVlcWRsMG9JK1JIZTEvZGZINWpVTU1QSDRHaGV0dFZaRXQ3NlJRV0lYd3pPdml0cnVZQ1FrR004Qnc3N0hEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.23.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDBjRWFDckNjMkV6TzFhT2xWWm1YOUJSaFM1RmhWdUhjQ3l0eWczTzZzVUgxTVQ3OU83WFVGQ0tHQXIzZ3VlMFp2QU84M3VyWkpodGEwaEtmOVllSmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ2MzYyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjQuMApZRnFncFhxSDgrZGp3NDdNTUF0NWdIeUNlMjhHcjJwTkNWRTAzM1dkS0RneFFCbzk3Z0Jhc0V1TTRsN3FCd0xVWGVQTWpmOVRIeE9qcVVheWxSLzFEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.24.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T22:06:25Z",
-  "version": "0.23.1"
+  "pub_date": "2026-12-17T22:26:03Z",
+  "version": "0.24.0"
 }
