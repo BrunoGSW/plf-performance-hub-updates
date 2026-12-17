@@ -1,11 +1,11 @@
 {
-  "notes": "Otimizar para FiveM PvP no Frame Lab: plano montado com os dados do seu PC, cada chave conferida depois de ligada, desfazer na hora e antes/depois com sessões medidas.",
+  "notes": "Catálogo do Frame Lab com 27 tecnologias: G-SYNC, DLAA, Ray Reconstruction, FreeSync, Radeon Super Resolution e FSR, com fonte oficial.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDUxRWxacUo1ZGhRNmtOS2pnMGVBd3pBM2dHMldaczhXOFJPRkkzSCtRVUxuZkNIVnFESHhCeXVjMlI3bHV1aW1JNWtJejlSc25oS09xaGVTR0VSR3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ3MDk0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjUuMApRRkorUmVLYWdsOFV6TWtIM01ETENpdlBXY29lRng5VldzUUhhTU40S1FHNGpGYklpb2c1dmVLblM2bE1vUm8yeDkrU3JXSFRYbW00b3hCekJUVUdBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.25.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDVqWW0vOUE0UFY3WXF0anlYNjFLM1p0VjVWMmJxbHF5L2FwbVM1VU9Id1Z1OUJtc0xrdGsxc3JhVnBmbzZFeWxZRXhOWWl3TDB2TkpBbWRFRGwyMXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ3NTUyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMAowNjgrV0FHV2xBSnl2eWVBSk9yMllRbWhubFZJNG1IVS9zVVl6aVF0NWllMEp3SmNsd05KbjRCYU55THBCbEw0Q0Z1bU9BbHdEeEpsb0YvajJSN0dDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.26.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T22:38:15Z",
-  "version": "0.25.0"
+  "pub_date": "2026-12-17T22:45:53Z",
+  "version": "0.26.0"
 }
