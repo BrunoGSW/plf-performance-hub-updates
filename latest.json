@@ -1,11 +1,11 @@
 {
-  "notes": "Menos texto, mais visual: as explicações ficaram atrás de um \"i\" (passe o mouse para ler).\nFiveM: perfis competitivos com blocos de ícone, verde para o que já está ligado e tracejado para o que vai ligar.\nConfigurações: cada opção em uma linha com interruptor.\nPerformance Engine e listas de ajustes: uma linha por ajuste, com ícone e estado.",
+  "notes": "Primeira abertura guiada: analisar, corrigir e jogar em três passos.\nAntes e depois: mede o PC, aplica as otimizações e mede de novo (diferença abaixo de 3 % conta como igual).\nTaxa do monitor com um clique: troca como teste, você confirma e só então grava; sem resposta em 15 segundos, volta sozinha.\nVSync do FiveM com um clique, com cópia da configuração e opção de religar.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDcwNnE0VlZKa1hmY0Nua1FjNTBEUjdtUGhNOE43bG1WNDNnTWR3Ujh2VGliTC9lQm9aQ0lMUW9xL1V1QlhsQlhnTTB3MVRNNlIrWWxRNERTRUhEWWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI3NjgzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjEzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMQpnSXpHalJaRFQvT1A5V1hqU3dwS0RHUkV4TExHNStMSS9pK3JjVXlnak42SVB2VmFTTDhrMXlYMTAxSmVMa0UwUXMwOUMrMFVna2ZUT0FDUHhORjdCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.13.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDVUeFpmakRnYVJXU1FGTmh4M2VpOGtSYWpaZHZCSmpEZUd5NVdpaXB4b216bkUvdkpBT0RYemt1ZlVLK1VKTUQ3YUczM2NlMFlObndncmk0ZmlDT3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI5MDU1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMAp2bmh3K0poTGtkbkYwSjBXamw1NzVMbTRNUG9jRlZKWnJVNDhKL3oyeWlGQmMwekFSN05sOG1BdlJHY1ZRcVFKa3ZIaEY5MWJHZlRxblYvZlJrWVlEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.14.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T17:16:44Z",
-  "version": "0.13.1"
+  "pub_date": "2026-12-17T17:40:36Z",
+  "version": "0.14.0"
 }
