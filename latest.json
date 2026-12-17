@@ -1,11 +1,11 @@
 {
-  "notes": "Primeira abertura guiada: analisar, corrigir e jogar em três passos.\nAntes e depois: mede o PC, aplica as otimizações e mede de novo (diferença abaixo de 3 % conta como igual).\nTaxa do monitor com um clique: troca como teste, você confirma e só então grava; sem resposta em 15 segundos, volta sozinha.\nVSync do FiveM com um clique, com cópia da configuração e opção de religar.",
+  "notes": "FiveM reorganizado: a tela cabe inteira na janela, com onze botões de um clique em quatro colunas (Desempenho, Resposta, Tela e mira, Rede).\nPerfis em uma linha, com um traço por ajuste e o botão de aplicar.\nO que é detalhe ficou recolhido em \"Mais ferramentas\".\nMouse e teclado: o painel Fix fica na frente; testes e ajustes finos ficam recolhidos.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDVUeFpmakRnYVJXU1FGTmh4M2VpOGtSYWpaZHZCSmpEZUd5NVdpaXB4b216bkUvdkpBT0RYemt1ZlVLK1VKTUQ3YUczM2NlMFlObndncmk0ZmlDT3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI5MDU1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMAp2bmh3K0poTGtkbkYwSjBXamw1NzVMbTRNUG9jRlZKWnJVNDhKL3oyeWlGQmMwekFSN05sOG1BdlJHY1ZRcVFKa3ZIaEY5MWJHZlRxblYvZlJrWVlEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhwMmhkOXpJOW5WVm5CUy9jbzhxMFRvR3hYanVKaUlia3AyL0VMSnVEUUl5SUdZRGwxTFljM0pnK25vcmxaMDN1UDdJdUZ0OElOMzBPcEJhQjY2UVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI5NjI3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMQp3elZwbjlEY09OUEhFNEhzQzR2b1RVU0NPMkpVbzA5T1g3Z1lIQ29pRnE4SFFNUUFBTVFJYkw0YVQwZXRQejMvWENlcUt0MlJOYUtnZW9pQmVtSGNDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.14.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T17:40:36Z",
-  "version": "0.14.0"
+  "pub_date": "2026-12-17T17:50:32Z",
+  "version": "0.14.1"
 }
