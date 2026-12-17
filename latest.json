@@ -1,11 +1,11 @@
 {
-  "notes": "Conta e licença: ativação por KEY com licença presa ao computador e conferida pelo servidor (selo FREE/PRO na barra). Sessões de jogo passam a guardar o FPS quando a medição está ligada.",
+  "notes": "Instrumentos em todas as abas: mostradores com escala própria, gráficos com período e pausa, histogramas e comparações. Sem leitura, o mostrador aparece desligado e diz o motivo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJrb1hmanRrT0ZoWTBwR2JJTnQ2bWp1aFZ3OWRkS2Q0dDk4RUtkUjlqelI5TmlkbWgxVnFSZVA5b1N0aTJCd3lucnY2ZWp3VmVuaGovMkJSOTlKMGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3MzA4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTkuMAprVjk5ZFloT1ZnaXVpNDdHOHJBMGNvaFE0RzNDRnhPTUNtZU04WEExdDkxcThFMkRpL2FFRGlDNTNjSDFXVW9YRUxvSTdGaGg5S014MXBIY3lxTjRCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.19.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDB1TFBmVVlLWVZ5RjBUMjlMZHk3cWlQRjBRakJBcHVPWWtKSTJuY21YNVlSaWs3UFR4OHN0R2IxUmViNi9vdnlFZk1YY0YyNUI3d09SMlRkalAyNlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM4NjU5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjIwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjAuMApyOTBSNDM3elhEZTB3M3FkZmZQbk1yOHd6cGtManpKSGZha2cvQlhZLzFYUDNkQ0FWallBZ3ErMElhSEdITERFTWhYSG1TL0RJSE43WTlmTGJDNG5Bdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.20.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T19:55:43Z",
-  "version": "0.19.0"
+  "pub_date": "2026-12-17T20:18:37Z",
+  "version": "0.20.0"
 }
