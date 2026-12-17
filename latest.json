@@ -1,11 +1,11 @@
 {
-  "notes": "Correção na Central: um arrasto lento sobre o computador em 3D não seleciona mais a peça ao soltar. Inclui tudo da 0.8.0: barra de comando, Central em 3D, Meu Setup e estúdios de dispositivos.",
+  "notes": "Sistema, FiveM, Aim Trainer, Rede e Drivers agora são visuais: blocos que se ligam com um clique e acendem quando o Windows confirma, anel de ajustes, rota e servidores desenhados, radar de drivers e limpeza do cache em barras.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHp1R0orTTVDNkMzS1dZVUgwbUo3WWlaaVZqSzhBNkZNS1ZOTFVMendEb05scVhLVVNMYzFkMDkrMWo1QW5Lck4vN0V3a0UwVzhSeldyV0NpbHVIUHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgxMjk5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjEKNTBpS1NoclR6QzlEaFpXa003dW84UGxmeHJicnh0MUxMS3AxeXJsZXRCZzhlbEl2V3RBaWNDM3VwUGdtdUdTTWxIbGxLaFhYT3ZOc3hZeWN6K0FKRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.8.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDBMdnMrYWVVUWIxTUw5MXBkSzdnS3I3UXpkWE56NHFDSUlPblRab1g5MjZkTE1KRTFTdkJBNFRCcjNXcjd2NDhkazE0a2xiQUhWQXcwNisyNVZCVUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgyMDA4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKZy9MbWo2K0tTNHpiaEorT2pEeHZnYzdDbzdLaEc3NHpXWjlxMUYwN0FwZzh1S3ZWTDJVWjFWS3VFRDQzUHJINGdYeW1OOWs0ZTNIeWF0eTBkRFdGQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.9.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T04:21:49Z",
-  "version": "0.8.1"
+  "pub_date": "2026-12-17T04:33:38Z",
+  "version": "0.9.0"
 }
