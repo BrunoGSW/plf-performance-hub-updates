@@ -1,11 +1,11 @@
 {
-  "notes": "Medição de FPS e tempo de quadro (FiveM › Medir FPS) com 1% low e travadas, e o novo PLF Overlay com as leituras por cima do jogo.",
+  "notes": "Central nova com o botão Otimizar meu PC (analisar, autorizar, otimizar e conferir item a item), tela de resultado com relatório completo e Advanced Center reunindo as telas técnicas.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDIva0FoZlZkUXZYZGdZWTQzeEp0dFdrRmY1QkRwdEFhMGdHaTFuQmdiM0tqOTVUZlNOSUpNYlVCbnBEbVl4TDV3amo0Qy9OejFhMnBKS0oxUjJRM1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMyMzkwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTUuMApBNHpBcWNGbHpwVUdqb1FmKzVxYWxKVVZQVTJ1aUhHUkFTcTFnTlhvY09pbnRTYXRwVlUyeFhYMUpXelB5WUVZQ0M2c1NyTHp4OEhNVGJqMXl4UmxDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.15.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC8zZ05GWnV3VkpKREF5K0R1UEFkMVZkVWlmVTVwOXpuMGNiYTNmWi9nNzE4R0M0U3pyaVVXTlE3WjcrSnFaTWJna2RPVHBXWGJDQi9jTzF2UVRMcVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMzNjk1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTYuMApQaWJoNTFlSi84S3h2Q2JmNkl3MmxHVGNYSkhJcjNVOEVGeUN6TnRJRWthRVhsV0oxZVlFWDkzZzlCQmI3OUM4VUZBdVhLa3Vzc0R6Z0QxYk0wUmFCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.16.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T18:35:43Z",
-  "version": "0.15.0"
+  "pub_date": "2026-12-17T18:55:04Z",
+  "version": "0.16.0"
 }
