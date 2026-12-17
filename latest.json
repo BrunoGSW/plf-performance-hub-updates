@@ -1,11 +1,11 @@
 {
-  "notes": "PLF Competitive Knowledge: termos explicados com um clique, glossário competitivo e diagnósticos ligados aos seus dados. FiveM ganha o painel competitivo e a calculadora de eDPI. Corrige a barra do topo em janelas estreitas.",
+  "notes": "Plug & Play: a aba FiveM virou a central competitiva, com um botão por objetivo (FPS Boost, stuttering, input lag, Mouse Fix, Network Boost) e resultado claro do que mudou. One-Click analisa antes de aplicar. Tela de entrada animada, notebook em 3D e correções vistas em um Windows real.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHp5amFzd1hWdHNNRkRHcGNNK3NmaVJpdGkwdWtwWlNaMGltelRHcHRzVUFSTmhVa2hrZkQ0L3VmWFBXTUUrWTJCTE5JaUkyTUpDV0h5VzJ3VFd5QndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgzMzQ3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjEwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMQowd01aZkpOaU5NOEkyZitkVTZTZFFhaW5Jc3dhNkM4VUpWWFdjUHJYM0wyckpGNXNTdlZRcXF4cTdaNnBXa05zQmZRZXppYkpBdENxV1R0cXByM01DUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.10.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlJVC9LaUs0Zy9CWUN1MU5vMVdjTGZZcUdsSGp5VlBFVWVzcFN6T1ZUT3dWOGwrU2xrRzNWNkV5WHFhb3JFYjFPSEw4QmtWY1ZqUzVuWDk0dUIwM3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg1NDIxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMApCWGQrQXVTdjVzcjA5L25jbXNZRGllSG00dWFLL3NSTEtWODlvMWFzZ0djSWpEenNpd1VvdHdQWktwRG1pWXhVU1VsSDFzQklnOXgxRDdpNm5uajBCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.11.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T04:55:48Z",
-  "version": "0.10.1"
+  "pub_date": "2026-12-17T05:30:32Z",
+  "version": "0.11.0"
 }
