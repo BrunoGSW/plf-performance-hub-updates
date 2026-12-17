@@ -1,11 +1,11 @@
 {
-  "notes": "Primeira versão entregue pelo próprio aplicativo, para testar o botão Atualizar. O conteúdo é o mesmo da 0.6.0.",
+  "notes": "Novo Dashboard com o PC em 3D e medidores ao vivo. Tela Sistema com os perfis Essencial e Completo e o botão Restaurar configurações originais. Tela Mouse com velocidade do ponteiro. Aim Trainer com Flick, Tracking e Misto.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZnY0F6Rnd1QTJyd25PeGFJUXhvWmw5elF5MVhveGZ3OVgxSmZJOHdTR3VML0dFZXNkLzJmSjFJNUFORGhOZEw1QmQzVXhRcVIxSWdIajA2WnM2U1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc0Njg3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjEKYW93dzhQeXBPejVoeXk2enpsWTFCWUFXYnJZcmluczZGSkdMWjAxVnFLOC9ja2xhNndodjliMllTZUVlc2dJZ3h5MzNDZnF5aEdCTFBIeVhrMSsrQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.6.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDQ4NUhsZGFSMk9MNXRuSG53ZzBYSTdXZFdrVTZJaVRzd0Q5SjVPeitWZmYvMzRZUEZqdG1taXBNUW5ZWGhBMlVsQUtCTXJaa2dyRGRqU2FDblY5WFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc2NTAwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKSFlqbndXNHJReDMwTDhKQ2ZJeTdNVUw0aFZqaU04U05nRnFZcmJOMnozVjZJLzVjeXpScndLUnJYY2s1enlQalBwWEpZVW5IeDFVeW54azJTYm5YQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.7.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T02:31:28Z",
-  "version": "0.6.1"
+  "pub_date": "2026-12-17T03:01:58Z",
+  "version": "0.7.0"
 }
