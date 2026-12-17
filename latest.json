@@ -2,10 +2,10 @@
   "notes": "Novo Dashboard com o PC em 3D e medidores ao vivo. Tela Sistema com os perfis Essencial e Completo e o botão Restaurar configurações originais. Tela Mouse com velocidade do ponteiro. Aim Trainer com Flick, Tracking e Misto.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDQ4NUhsZGFSMk9MNXRuSG53ZzBYSTdXZFdrVTZJaVRzd0Q5SjVPeitWZmYvMzRZUEZqdG1taXBNUW5ZWGhBMlVsQUtCTXJaa2dyRGRqU2FDblY5WFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc2NTAwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKSFlqbndXNHJReDMwTDhKQ2ZJeTdNVUw0aFZqaU04U05nRnFZcmJOMnozVjZJLzVjeXpScndLUnJYY2s1enlQalBwWEpZVW5IeDFVeW54azJTYm5YQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDY2MGRsd3BOOVA0M1doYzJnbnR1TjArNlhuYVdHbDIvOVR2TGRVWXd5R1JiNjRON2x5TUxKTFowT1UwZHJjNkJhcnQwVUFWTEsydGZVc253Rk0rNkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc2NzMzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjcuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjEKYktON1RHeGdvMzRWUktDaGlrRnQ0MFRTbms5cXZBTFRqM2NwcmlJc3hLL05iNFVaNUcxRWpRR28ydEc2L1BRS2ZIQmpuMnNhOTZESWx4QWtuVEZpQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.7.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T03:01:58Z",
-  "version": "0.7.0"
+  "pub_date": "2026-12-17T03:05:42Z",
+  "version": "0.7.1"
 }
