@@ -1,11 +1,11 @@
 {
-  "notes": "Holograma vivo: os alertas aparecem presos às peças do PC em 3D, com um passeio que mostra o que foi medido e onde resolver. Novo Caminho do quadro mostra o que limita o FPS.",
+  "notes": "Nova aba Frame Lab: mostra quais tecnologias de geração de quadros, escalonamento e latência a sua placa, o seu driver e o seu Windows permitem usar, com a fonte oficial de cada uma.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHpJZE4wT25hT3gvU3RUVnFGQ1c1UTQyaTEwVkNTMnZzRVBtVG1KWnlTcEJxcXRIS1M2Z21ZUmFqcHVDelg0ZUxmQWU4d09zSVZnSHBhdzFZY3dnMFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwNjU3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjIxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjEuMApzVjZBdGQzMERDemV5eUNTdXlUYkFnT0NXVDloUlVTTEtSUDlLaUpnaDVESktPd1JtSmo0b0VTd3Z4YzM5dG0rRzZGZ2xFdDIwZUF0VTdpMHFHMlJEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.21.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDVxQkVCeG9rZkRwbmNtSVNKeDBCaXYvQnZqRjVFZ0hWbFJRTGwvMWdQZjZpWUIrOHk5Ui9WQ1Z3ajcvTVdDZVkzRlVDM3h1N2tERFVXeGdnRTh3NEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQyMjk1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjIyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjIuMAoyc2NtZGRjZ1VHSlRBQUx2WmVYcU1OZVhQY1h0MWUrc0IyWDE0N041Y0p0ZmFWQnU4ajZKNW9HZ2lBRUg3TWhEL2Roa0tYSkFyQ2IzV1l3aWpZWlFCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.22.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T20:51:18Z",
-  "version": "0.21.0"
+  "pub_date": "2026-12-17T21:19:14Z",
+  "version": "0.22.0"
 }
