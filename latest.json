@@ -1,11 +1,11 @@
 {
-  "notes": "FiveM reorganizado: a tela cabe inteira na janela, com onze botões de um clique em quatro colunas (Desempenho, Resposta, Tela e mira, Rede).\nPerfis em uma linha, com um traço por ajuste e o botão de aplicar.\nO que é detalhe ficou recolhido em \"Mais ferramentas\".\nMouse e teclado: o painel Fix fica na frente; testes e ajustes finos ficam recolhidos.",
+  "notes": "Medição de FPS e tempo de quadro (FiveM › Medir FPS) com 1% low e travadas, e o novo PLF Overlay com as leituras por cima do jogo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhwMmhkOXpJOW5WVm5CUy9jbzhxMFRvR3hYanVKaUlia3AyL0VMSnVEUUl5SUdZRGwxTFljM0pnK25vcmxaMDN1UDdJdUZ0OElOMzBPcEJhQjY2UVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI5NjI3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMQp3elZwbjlEY09OUEhFNEhzQzR2b1RVU0NPMkpVbzA5T1g3Z1lIQ29pRnE4SFFNUUFBTVFJYkw0YVQwZXRQejMvWENlcUt0MlJOYUtnZW9pQmVtSGNDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.14.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDIva0FoZlZkUXZYZGdZWTQzeEp0dFdrRmY1QkRwdEFhMGdHaTFuQmdiM0tqOTVUZlNOSUpNYlVCbnBEbVl4TDV3amo0Qy9OejFhMnBKS0oxUjJRM1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMyMzkwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTUuMApBNHpBcWNGbHpwVUdqb1FmKzVxYWxKVVZQVTJ1aUhHUkFTcTFnTlhvY09pbnRTYXRwVlUyeFhYMUpXelB5WUVZQ0M2c1NyTHp4OEhNVGJqMXl4UmxDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.15.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T17:50:32Z",
-  "version": "0.14.1"
+  "pub_date": "2026-12-17T18:35:43Z",
+  "version": "0.15.0"
 }
