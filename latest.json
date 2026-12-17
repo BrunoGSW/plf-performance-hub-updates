@@ -1,11 +1,11 @@
 {
-  "notes": "Central nova com o botão Otimizar meu PC (analisar, autorizar, otimizar e conferir item a item), tela de resultado com relatório completo e Advanced Center reunindo as telas técnicas.",
+  "notes": "A Central voltou a ser o computador em 3D, com o botão Otimizar meu PC: durante a análise o PC se abre e a peça que está sendo lida acende. A barra voltou a mostrar todas as áreas.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC8zZ05GWnV3VkpKREF5K0R1UEFkMVZkVWlmVTVwOXpuMGNiYTNmWi9nNzE4R0M0U3pyaVVXTlE3WjcrSnFaTWJna2RPVHBXWGJDQi9jTzF2UVRMcVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMzNjk1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTYuMApQaWJoNTFlSi84S3h2Q2JmNkl3MmxHVGNYSkhJcjNVOEVGeUN6TnRJRWthRVhsV0oxZVlFWDkzZzlCQmI3OUM4VUZBdVhLa3Vzc0R6Z0QxYk0wUmFCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.16.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDFnOExyUkFmUHJSb3pZdGhOL0txU0lhZFNKLzRNb2VSNmJBTXVySUwwRjNNTXhhOGl6SWRVYnMxQm95L2NxK1JVN1o2dXA3MFRDcytxZUp2L3ovdVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM0NjEyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTYuMQo1bUcxWWZuZTNpRWQ2cnlUU3ZPcS94QU5mRXlCMGRSMktyWktKMWVvSWxFOWFVUnZOOVpWaG5TcHpzQ2RwMTZWMTB6SGFpL09rYXd0THNBOVJ1RUVCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.16.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T18:55:04Z",
-  "version": "0.16.0"
+  "pub_date": "2026-12-17T19:10:24Z",
+  "version": "0.16.1"
 }
