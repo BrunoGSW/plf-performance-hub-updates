@@ -1,11 +1,11 @@
 {
-  "notes": "Identidade oficial Pro League: símbolo, logotipo e cores do pacote oficial (vermelho, branco e preto).\nMouse Fix e Teclado Fix: opções de marcar em volta do aparelho, com Ativar tudo e Reverter.\nQuatro ajustes novos com valor anterior guardado: ponteiro no 1:1, sem atalhos de acessibilidade, repetição de teclas no mais rápido e portas USB sempre acordadas.\nAtualizações: seta verde no topo, instalar automaticamente (opcional) e nova consulta a cada 30 minutos.",
+  "notes": "Menos texto, mais visual: as explicações ficaram atrás de um \"i\" (passe o mouse para ler).\nFiveM: perfis competitivos com blocos de ícone, verde para o que já está ligado e tracejado para o que vai ligar.\nConfigurações: cada opção em uma linha com interruptor.\nPerformance Engine e listas de ajustes: uma linha por ajuste, com ícone e estado.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHloUWFUOUNRL3lzeDlwNW5lOHQzWjB0bjROdFJReW0vN0R5LzVyQ1pDcUQxc0FaZTFBQnpKM2VBaCtWNUdBaXFMZmpNLzVSY1hRalg4eU8xMDA0UUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA4OTY4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjEzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMApNQldmM0UxRmppVHlITG5QRUFqckMvMllybzJNYzZDK1B2ZVdtaEUrc1pHQWNZN2ZEZ2JoZFZ5M2hHdnZTVXlrRG5KQ09DMlVQcjZOVEM2VzBOODREUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDcwNnE0VlZKa1hmY0Nua1FjNTBEUjdtUGhNOE43bG1WNDNnTWR3Ujh2VGliTC9lQm9aQ0lMUW9xL1V1QlhsQlhnTTB3MVRNNlIrWWxRNERTRUhEWWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI3NjgzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjEzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMQpnSXpHalJaRFQvT1A5V1hqU3dwS0RHUkV4TExHNStMSS9pK3JjVXlnak42SVB2VmFTTDhrMXlYMTAxSmVMa0UwUXMwOUMrMFVna2ZUT0FDUHhORjdCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.13.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T12:03:27Z",
-  "version": "0.13.0"
+  "pub_date": "2026-12-17T17:16:44Z",
+  "version": "0.13.1"
 }
