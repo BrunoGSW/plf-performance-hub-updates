@@ -1,11 +1,11 @@
 {
-  "notes": "Frame Lab com chaves de verdade: baixa latência, limite de FPS, V-Sync e energia do driver NVIDIA, e opções de jogos do Windows. O app grava, lê de novo e só então mostra ligado.",
+  "notes": "Frame Lab: cada tecnologia mostra uma classe clara (compatível, configurável pelo PLF, pelo app oficial, manual, diagnóstico, experimental ou não compatível), calculada do que foi lido neste PC.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdNS3N4aEZtbVJNNkIxWjA5Njc0aG9qRkVJNDh5by9ldC9wWms1SHRXZld0VWpnOWRkcWR4dW5aWGM2Q21BQTRvV3V2VXNWaWpXTGVUOS9NMndKbFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQzOTU4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjIzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjMuMAozbEpuVC9zQ0xWdU56a2ZsWEVyYzZEZnVXNmxUVFlHc01LRGJIdVlySFUvVWhXeURCcHhrMEtDdHBramRBZkVLMkg5QWRNcGpHN3VITmQ3WlJ1MlJDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.23.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDV3bTQ3STBueXlEaW53THNaZ0FOeVRiNU01Z2p2b2dPTlhieUt6Nm85c0hwemtkRkNMQzQzUHZJTkN6VVVtYW95T0FKRmRuWHhJSHhDelRCMWlsMmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ1MTg0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjIzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjMuMQplaFQ0UXdFclJyQ0NpZ3R6Y3JwclV2YWVlcWRsMG9JK1JIZTEvZGZINWpVTU1QSDRHaGV0dFZaRXQ3NlJRV0lYd3pPdml0cnVZQ1FrR004Qnc3N0hEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.23.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T21:45:58Z",
-  "version": "0.23.0"
+  "pub_date": "2026-12-17T22:06:25Z",
+  "version": "0.23.1"
 }
