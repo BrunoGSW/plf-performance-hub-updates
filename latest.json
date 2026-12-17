@@ -1,11 +1,11 @@
 {
-  "notes": "Histórico de alterações com Desfazer, três perfis novos (Maximum Stability, Streaming e Laptop Gaming) aplicados com conferência item a item, e risco e benefício no i de cada ajuste.",
+  "notes": "Esvaziar a lixeira com conferência, arquivo de paginação na Análise com alertas, e benchmark de DNS na aba Rede.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDd4YVNtWmlBczUzMG95Tm02WklQSXRnM1FTN2h2WitzekZka3lGUmhsT25KZ2Q2Mlp3SW9QdXRwQzZnRW0ySURUa0oyaDQ3QTVtUDJCL0VrSFc5QkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM1MTc3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTcuMApZUTNOcDZiOGJXZ2JoSVJMZ05YRFZWeDhMSS8zYnpGa21QNy80bVlGNVE0czdPN2YyS1NlTEFVckVBMVl3R3BqcTBFeVE3RklUQmJ2RlhCZWlNYzlCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.17.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhmck1VSE9TWitLK3VlQUNYdTAwV2RSUmIwZ1BmQVprVzczK0lSdW41ZDNuS3JES1ZYQzBlYUx3T1BBbVY4RXhpR3Q1R1VKOThmam1uR1I5aDlRNHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM2MDQ0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjE4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTguMAowK3JEOXhCTUxqWGhyc1k2bm1yRDdWZnAwTjFRcTI4Q1ZTd2lycFJ6L1RCbG5rMWFMbFR0RmZYVktlb1hSN3lPV2UxZWU2Mjg0NkRlRjhSU3RlOGVCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.18.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T19:19:47Z",
-  "version": "0.17.0"
+  "pub_date": "2026-12-17T19:34:35Z",
+  "version": "0.18.0"
 }
