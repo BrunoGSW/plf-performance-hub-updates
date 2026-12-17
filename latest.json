@@ -1,11 +1,11 @@
 {
-  "notes": "Nova experiência visual: barra de comando no topo, Central com o computador em 3D (visão geral, explodida, térmica e desempenho), Meu Setup com a bancada dos seus dispositivos e detecção ao conectar, e estúdios de Mouse, Teclado, Headset e Monitor.",
+  "notes": "Correção na Central: um arrasto lento sobre o computador em 3D não seleciona mais a peça ao soltar. Inclui tudo da 0.8.0: barra de comando, Central em 3D, Meu Setup e estúdios de dispositivos.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtJN2tMK29FT3lwdU84SmVBVWFiQy9YWlJTSzJwVzdsMVNQMXUxdVNreTh0cHhhYkNCclQ3VWVnRkV2ZkxzUzE3U1pJdVBzRm85UXNtQkR3YWl0b2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc5MTE1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKZXhieG5UWk1iNHBVcWtqMEVodjJkSjlnbmdEQVhmUFRDdTFmR29DdXJ4Mkt2bWpPVDlLTUViS21qd1MrT0JwYkI3cHlPSTNLS2d6Ujh1bkxrQUJERHc9PQo=",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHp1R0orTTVDNkMzS1dZVUgwbUo3WWlaaVZqSzhBNkZNS1ZOTFVMendEb05scVhLVVNMYzFkMDkrMWo1QW5Lck4vN0V3a0UwVzhSeldyV0NpbHVIUHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgxMjk5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjEKNTBpS1NoclR6QzlEaFpXa003dW84UGxmeHJicnh0MUxMS3AxeXJsZXRCZzhlbEl2V3RBaWNDM3VwUGdtdUdTTWxIbGxLaFhYT3ZOc3hZeWN6K0FKRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.8.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T03:45:32Z",
-  "version": "0.8.0"
+  "pub_date": "2026-12-17T04:21:49Z",
+  "version": "0.8.1"
 }
