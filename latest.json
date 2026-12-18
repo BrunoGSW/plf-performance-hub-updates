@@ -1,11 +1,11 @@
 {
-  "notes": "Zero Distractions: sete opções do Windows documentadas pela Microsoft em interruptores (pedidos de feedback, anúncios personalizados, itens recentes, registro de aplicativos, fala online, digitação e lista de idiomas), com volta exata, e atalhos para Não incomodar, notificações, tela de bloqueio, Iniciar, barra de tarefas, busca e transparência.",
+  "notes": "PLF Extreme Mode: resumo do que muda, autorização e aplicação item a item com conferência. A tela Ajustes do Windows virou Windows Control Center, com três ambientes e o overhead sempre no topo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDVnaW5XWnRvS2t6TUNMK3JmQWh3RDNmSmg4VVpnOGt0WklCS2ltU0xlaEtBM3ZJanh4TlNIRGkwcmxRcTllblBuQ0RLRXZ5R3kyNGxBZDRIMlgzbEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMwMDA3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjMyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMApqcjc1SUhaRzlMYjZoMkV4RVA5OVZ1R040UmxVK3I3cGxIYjBPelNwdi81QWl5eE1Ic1pYbTRMYmZpRGJnejRpSDlURjVIL0pZMGl0Zk9RcmlXRVJDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.32.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC9XaVUyc0srYUw2b25lTnRDbjFIK0VlZHhtclBmMnFzb0xPdEE3dWZVOFMzTk1LYStqNVo4V1gvc1I1QS9pbG82M3NkNU9vanlsaGNKeE1VMUl5UXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMwNzMzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjMzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzMuMAphL0dMWmg2QjVRSzhDSTJGMkMvd3N5TlZSUWNTZTZ4c2lodVdZOFNxZ0VuR3RFaHF6TnhaK2xsdkRsWC8wai9HSmtmampUenBvY3pIMXJ2Y2lpR1BEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.33.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T21:40:07Z",
-  "version": "0.32.0"
+  "pub_date": "2026-12-18T21:52:13Z",
+  "version": "0.33.0"
 }
