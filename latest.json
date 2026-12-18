@@ -1,11 +1,11 @@
 {
-  "notes": "Aba FiveM mais simples (um plano principal, o resto recolhido), aba Sistema fora da barra (ajustes pela Central), botão Verificar drivers bem visível e telas do menu Mais com 3D e instrumentos.",
+  "notes": "Divisão FREE/PRO ligada: perfis prontos, pacotes de um clique do FiveM, medição de FPS, ferramentas de rede e limpeza do cache do FiveM pedem licença PRO. A KEY é ativada em Conta e licença.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdtcXJ4eWRuUjhMTXBjSDJBaUtwZkFyVEJTazU3NjlmdlhyOXRXbkIwRU92Q01zRkw5QVNlK1Qvc016aitGTFNyYWdLUVoxYldOMlFPN0Q4RXZiSWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzODQ4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjguMAo3R0IzZVdjZkpsSU8xRXIrUy8wZzVrYVViSUJjaGJQcE1MR3ZTVGF3TFJnMUpTUFFTVVpoT3ViMVRKM1RkSmFQcFdkR3JLSWhscWJiRlhSdE9sdFBBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.28.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNCSW9jRUcweHpJUWY1NXVEbjk5MjUrcm1tRTVDZHo3ME1JS2hoYnBMNEt0eVEzTXg0WDYzUkJvRW1aYmF2UERJTzBqU1h1MmpoTzBnV0RUL3hSQXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU2MDUwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjkuMApQNGtyeUt6SmhNYVNad0x2N09EMjRlbzJiRXlvd2l4MHpveFlPa0wrNU9YZEVNekNCbzZUYktxTnFHKzRyYWxpVHdha0RwTmFzM01yaUs4dmh2RGlDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.29.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T00:30:48Z",
-  "version": "0.28.0"
+  "pub_date": "2026-12-18T01:07:30Z",
+  "version": "0.29.0"
 }
