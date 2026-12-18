@@ -1,11 +1,11 @@
 {
-  "notes": "Agendamento de GPU (HAGS) por chave, com pedido de administrador e leitura depois de gravar; catálogo com 29 tecnologias (DirectStorage e Resizable BAR).",
+  "notes": "Correções do primeiro teste em PC real: benchmark em prioridade normal mesmo com o Modo Competitivo ligado, aviso certo para o teste de disco, veredito de antes e depois no plano FiveM PvP e NVIDIA Image Scaling no catálogo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhublY2eWJQQ2dNL3FzQzRjNkFYTXVwZnpNejFoVEpNZ1BSUVhITmtVNHRVKzgvSG1DVUtTOVgxSmtOZnRWNUdRMlo3NkQ4UndXUzF3aGdSRkQveHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4NDIyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjcuMApVRi9GUUNELy9PemtSeUE3RTYvZ0h3NzJzQWFSVE50V2FoZUVkSXBad0gyQnVIaVNxeVJEYzRDQXBBclBOL05KYXdIY1NkRDJzcWRhL29UbXR4SE9EQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.27.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtybFM4d3BVN1h6Q0gzTGs2dHlHckRoMnptYVluaVJZdDZ2SGdkYUNST2t3RmY2a2U2OU4rU2k3b0dJNHBuZ1k5Y3VUNGNjdndTRTJodGJrUjIvbndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzMzYzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjcuMQovRUxVT2dpM3EwZDZwSnAzQnlCNEFKaXBQYjVjQWUyeWdha2FnWFdHbkZmUzljS29uMDR0MmFnUXRKUitCTFZDMmNDYXJwT3JHOVBoRlpWMDAvaGVBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.27.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-17T23:00:23Z",
-  "version": "0.27.0"
+  "pub_date": "2026-12-18T00:22:45Z",
+  "version": "0.27.1"
 }
