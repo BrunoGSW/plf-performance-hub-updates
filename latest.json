@@ -1,11 +1,11 @@
 {
-  "notes": "Divisão FREE/PRO ligada: perfis prontos, pacotes de um clique do FiveM, medição de FPS, ferramentas de rede e limpeza do cache do FiveM pedem licença PRO. A KEY é ativada em Conta e licença.",
+  "notes": "Três ajustes novos: overlays e gravadores abertos por cima do jogo (com onde desligar), Núcleos sempre acordados no plano de energia (só onde o processador não depende do estacionamento) e economia de energia do adaptador de rede com chave no Network Center.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNCSW9jRUcweHpJUWY1NXVEbjk5MjUrcm1tRTVDZHo3ME1JS2hoYnBMNEt0eVEzTXg0WDYzUkJvRW1aYmF2UERJTzBqU1h1MmpoTzBnV0RUL3hSQXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU2MDUwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjkuMApQNGtyeUt6SmhNYVNad0x2N09EMjRlbzJiRXlvd2l4MHpveFlPa0wrNU9YZEVNekNCbzZUYktxTnFHKzRyYWxpVHdha0RwTmFzM01yaUs4dmh2RGlDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.29.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHdDV2dFaExYZjgvYmEyUGpXK0Y3ZDhObzJXUktnZDRmWjNSOE4ycFZISjNaN0lnbWtsM0tiVjlyN0ZPaUZXQmZoR3JGZjJJc3VXTllpbFg4WFNqM0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYyNjA2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjMwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzAuMApBOVVZcjdaOTN1cHcxL2RQeUUwTHRwY0VGQnI3b3pKSVBNMmpjWHpvYkorb1B2WGtmMWZtcUliZFJUOUNYdG13c05HM2ZSc2JLcnZpY0tnM0lGdzNCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.30.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T01:07:30Z",
-  "version": "0.29.0"
+  "pub_date": "2026-12-18T02:56:47Z",
+  "version": "0.30.0"
 }
