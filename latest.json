@@ -1,11 +1,11 @@
 {
-  "notes": "Primeira parte do Extreme Windows Debloat: indicador Windows System Overhead com antes e depois, e Visual Debloat com onze efeitos visuais do Windows em interruptores (lidos de novo depois de cada troca). Restaurar o original também religa esses efeitos.",
+  "notes": "Zero Distractions: sete opções do Windows documentadas pela Microsoft em interruptores (pedidos de feedback, anúncios personalizados, itens recentes, registro de aplicativos, fala online, digitação e lista de idiomas), com volta exata, e atalhos para Não incomodar, notificações, tela de bloqueio, Iniciar, barra de tarefas, busca e transparência.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDhldWoyazlVTWtXb2RMWUt1WjlPczA3YnV3Rk9DL2g4QS9vVTFSamo1L0p1SlNoSENScEZhRXQ2U2pyaDFaRjdZMGNKNGtTWm1Fck5BZ2U4bjJZamdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI5MDcwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjMxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzEuMAoxZ1I3M2F2WThqazVuM1BodWx3M2pKb2pXRU93ZHlnWGJWbFJKUDNzMkNIVTdJZ3d4T2tSa2ZNZUZ2OFBGcmIxREdNN3NnRG43L09IVnJjeEVTQkNDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.31.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDVnaW5XWnRvS2t6TUNMK3JmQWh3RDNmSmg4VVpnOGt0WklCS2ltU0xlaEtBM3ZJanh4TlNIRGkwcmxRcTllblBuQ0RLRXZ5R3kyNGxBZDRIMlgzbEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMwMDA3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjMyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMApqcjc1SUhaRzlMYjZoMkV4RVA5OVZ1R040UmxVK3I3cGxIYjBPelNwdi81QWl5eE1Ic1pYbTRMYmZpRGJnejRpSDlURjVIL0pZMGl0Zk9RcmlXRVJDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.32.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T21:24:34Z",
-  "version": "0.31.0"
+  "pub_date": "2026-12-18T21:40:07Z",
+  "version": "0.32.0"
 }
