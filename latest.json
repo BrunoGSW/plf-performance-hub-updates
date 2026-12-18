@@ -1,11 +1,11 @@
 {
-  "notes": "Optimize My Windows: o botão principal agora analisa, mostra o Windows Debloat no resumo de autorização, aplica com progresso real e entrega um relatório com contadores e antes e depois. Por baixo, um motor único descreve cada mudança com risco, permissão e forma de voltar.",
+  "notes": "Validação pós-reinício: o aplicativo guarda o que o Optimize My Windows e o Extreme Mode aplicaram e mostra no Windows Control Center se continua aplicado, dizendo depois de reiniciar só quando o Windows reiniciou de fato.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDFFOTNUbFo5TFRqY3haS1VaZmRmUThHRXpMUFU5Z1hwWmZHeWd0WnlPUlhQWnJGTkhXTEtlQ2dHZ2E1SmMxRVp3YStnQ0dXbHlDU2VSNXRUQWpZUXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMyOTQ4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzQuMApQVlhYd0R5bk1DM3h1TmF4WlRjd1lGZjBPQklPbGZoR2dYczBHRnI3dFhOcHpsdWtXOTdNVVNVWWdPNE11QkkyK1czQXQzUVRzRlFJOUFwQzZTQ1JCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.34.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtIcWVHY0JvcGdyaTFVaXk1SWswT1BEU0Z5WHNHQ2F0YTN5b1BOaXRiQVNRVGpnci95dC9DVGxzQWs4eEJldzgvNjg5b2tqckJBUkQ5ZUo5cHNteVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMzNDE2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzUuMAp1MHRqTzZWTWdSUUw5UmVkV3FWZnMzWnZwMlZpWWhjTUhvOEZoeDJFTXNIV2JtLzN1UHFNUFlVT2FjRElOcEZxREJ5VGtyQWs5R3J2THUxWmk1VktCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.35.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T22:29:09Z",
-  "version": "0.34.0"
+  "pub_date": "2026-12-18T22:36:57Z",
+  "version": "0.35.0"
 }
