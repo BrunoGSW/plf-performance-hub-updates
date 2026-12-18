@@ -1,0 +1,137 @@
+/* Site do PLF Performance Hub. Mesma identidade do aplicativo: preto, vermelho
+   Pro League, Saira, cantos chanfrados e traços de instrumento. */
+/* Saira variável (largura e peso), a mesma fonte do aplicativo, servida pelo próprio site. */
+@font-face { font-family: "Saira"; font-style: normal; font-display: swap; font-weight: 100 900; font-stretch: 50% 125%; src: url("fonts/saira-latin-ext-wdth-normal.woff2") format("woff2-variations"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Saira"; font-style: normal; font-display: swap; font-weight: 100 900; font-stretch: 50% 125%; src: url("fonts/saira-latin-wdth-normal.woff2") format("woff2-variations"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root {
+  --void: #050505;
+  --carbon: #0b0b0c;
+  --graphite: #131315;
+  --line: #2a2a2f;
+  --plf: #f01d25;
+  --plf-fill: #e2161f;
+  --chalk: #e6e6e6;
+  --ash: #a3a196;
+  --smoke: #6d6c65;
+  --go: #35d07f;
+  --cut: 12px;
+  --pad: clamp(18px, 5vw, 72px);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; background: var(--void); color: var(--chalk); font: 400 16px/1.55 "Saira", "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; font-stretch: 78%; font-weight: 700; line-height: 1.02; letter-spacing: 0.005em; }
+h2 { font-size: clamp(1.9rem, 4.4vw, 3.1rem); }
+h3 { font-size: clamp(1.35rem, 2.4vw, 1.9rem); }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--plf); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+/* Botões: o mesmo bloco chanfrado do aplicativo. */
+.cta { display: inline-flex; align-items: center; justify-content: center; padding: 0.95rem 1.7rem; background: var(--plf-fill); color: #fff; font-stretch: 76%; font-weight: 700; font-size: 1.12rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)); transition: filter 140ms ease, transform 140ms ease; }
+.cta:hover { filter: brightness(1.1); }
+.cta:active { transform: translateY(1px); }
+.cta-sm { --cut: 8px; padding: 0.5rem 1rem; font-size: 0.9rem; }
+.ghost { display: inline-flex; align-items: center; padding: 0.9rem 0.2rem; color: var(--chalk); text-decoration: none; border-bottom: 1px solid var(--plf); font-weight: 500; transition: color 140ms ease; }
+.ghost:hover { color: var(--plf); }
+
+/* Barra do topo. */
+.nav { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 20px; padding: 10px var(--pad); background: color-mix(in srgb, var(--void) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand span { font-stretch: 76%; font-size: 0.72rem; font-weight: 500; line-height: 1.15; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ash); }
+.nav nav { display: flex; gap: clamp(12px, 2.6vw, 30px); margin-left: auto; overflow-x: auto; }
+.nav nav a { color: var(--ash); text-decoration: none; font-stretch: 80%; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.92rem; white-space: nowrap; transition: color 140ms ease; }
+.nav nav a:hover { color: var(--chalk); }
+
+/* Primeira dobra. */
+.hero { position: relative; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr); align-items: center; gap: clamp(20px, 4vw, 56px); padding: clamp(36px, 7vw, 96px) 0 clamp(34px, 5vw, 64px) var(--pad); overflow: hidden; background: radial-gradient(90% 70% at 78% 40%, color-mix(in srgb, var(--plf) 16%, transparent), transparent 70%); }
+.kicker { color: var(--plf); font-weight: 600; }
+.hero h1 { margin-top: 14px; font-size: clamp(2.5rem, 6.2vw, 5.2rem); text-wrap: balance; }
+.lead { margin-top: 20px; max-width: 34em; font-size: clamp(1.02rem, 1.4vw, 1.2rem); color: var(--ash); }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 28px; }
+.facts { margin-top: 18px; font-size: 0.88rem; color: var(--smoke); }
+.hero-shot { margin: 0; perspective: 1600px; }
+.hero-shot img { width: 118%; max-width: none; border: 1px solid var(--line); border-left: 2px solid var(--plf); transform: rotateY(-13deg) rotateX(2deg); transform-origin: left center; box-shadow: -30px 30px 80px rgba(0, 0, 0, 0.7); animation: shot-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes shot-in { from { opacity: 0; transform: rotateY(-22deg) rotateX(4deg) translateX(40px); } }
+.ruler { position: absolute; right: 0; bottom: 0; left: 0; width: 100%; height: 22px; }
+.ruler path { stroke: var(--line); fill: none; }
+.ruler line { stroke: var(--smoke); }
+.ruler line.is-major { stroke: var(--plf); }
+.shot-note { padding: 10px var(--pad) 0; font-size: 0.8rem; color: var(--smoke); }
+
+/* Módulos: texto e tela alternando de lado. */
+.modules { padding: clamp(56px, 9vw, 120px) var(--pad) 0; }
+.mod { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.5fr); align-items: center; gap: clamp(20px, 5vw, 72px); margin-top: clamp(44px, 7vw, 96px); }
+.mod.is-flip .mod-text { order: 2; }
+.mod-text { padding-left: 18px; border-left: 2px solid var(--plf); }
+.mod-text p { margin-top: 12px; max-width: 30em; color: var(--ash); }
+.frame { margin: 0; border: 1px solid var(--line); background: var(--carbon); clip-path: polygon(22px 0, 100% 0, 100% calc(100% - 22px), calc(100% - 22px) 100%, 0 100%, 0 22px); transition: opacity 600ms ease, transform 600ms ease; }
+/* Só com o script rodando as telas começam escondidas; sem ele, ficam à vista. */
+.js .frame:not(.is-in) { opacity: 0; transform: translateY(18px); }
+
+/* Compromisso: três passos reais do aplicativo. */
+.pledge { margin-top: clamp(64px, 10vw, 130px); padding: clamp(40px, 6vw, 80px) var(--pad); background: var(--carbon); border-block: 1px solid var(--line); }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 44px); margin: 30px 0 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; padding-top: 14px; border-top: 2px solid var(--line); color: var(--ash); }
+.steps li::before { content: counter(step); display: block; margin-bottom: 6px; font-stretch: 76%; font-weight: 700; font-size: 2.4rem; line-height: 1; color: var(--plf); }
+.steps strong { color: var(--chalk); }
+.wont { margin-top: 30px; max-width: 60em; color: var(--ash); }
+
+/* Planos. */
+.plans { padding: clamp(56px, 9vw, 120px) var(--pad) 0; }
+.plans-lead { margin-top: 10px; color: var(--ash); font-size: 1.1rem; }
+.plan-heads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 30px; }
+.plan { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 24px; border: 1px solid var(--line); border-top: 3px solid var(--smoke); background: var(--graphite); }
+.plan.is-pro { border-top-color: var(--plf); background: linear-gradient(140deg, color-mix(in srgb, var(--plf) 14%, var(--graphite)), var(--graphite) 60%); }
+.plan h3 { font-size: 2.6rem; }
+.plan.is-pro h3 { color: var(--plf); }
+.price { font-stretch: 78%; font-size: 1.9rem; font-weight: 600; line-height: 1.1; }
+.price-open { color: var(--ash); }
+.plan-note { color: var(--ash); margin-bottom: 10px; }
+.matrix { width: 100%; margin-top: 26px; border-collapse: collapse; }
+.matrix th, .matrix td { padding: 11px 10px; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; }
+.matrix thead th { font-stretch: 80%; font-weight: 700; color: var(--ash); }
+.matrix td, .matrix thead th + th { width: 84px; text-align: center; }
+.matrix .y { color: var(--go); font-weight: 600; }
+.matrix .n { color: var(--smoke); }
+.plans-foot { margin-top: 14px; font-size: 0.9rem; color: var(--smoke); }
+
+/* Download. */
+.download { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 72px); align-items: start; margin-top: clamp(64px, 10vw, 130px); padding: clamp(40px, 6vw, 80px) var(--pad); background: var(--carbon); border-block: 1px solid var(--line); }
+.dl-version { margin: 10px 0 22px; color: var(--ash); }
+.reqs { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 12px 22px; margin: 0; }
+.reqs dt { font-stretch: 80%; font-weight: 700; color: var(--chalk); }
+.reqs dd { margin: 0; color: var(--ash); }
+
+/* Dúvidas. */
+.faq { padding: clamp(56px, 9vw, 120px) var(--pad); max-width: 1000px; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq h2 { margin-bottom: 18px; }
+.faq summary { padding: 16px 28px 16px 0; cursor: pointer; font-weight: 600; font-size: 1.08rem; list-style: none; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-size: 1.5rem; line-height: 1; color: var(--plf); transition: transform 200ms ease; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding: 0 0 18px; max-width: 46em; color: var(--ash); }
+
+.foot { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 30px; padding: 30px var(--pad) 44px; border-top: 1px solid var(--line); color: var(--ash); font-size: 0.92rem; }
+.foot nav { display: flex; gap: 20px; }
+.foot .legal { flex-basis: 100%; font-size: 0.8rem; color: var(--smoke); }
+
+/* Celular: uma coluna, tela do aplicativo inteira e sem inclinação. */
+@media (max-width: 820px) {
+  .nav { flex-wrap: wrap; gap: 10px 14px; }
+  .nav nav { order: 3; flex-basis: 100%; margin-left: 0; padding-bottom: 2px; }
+  .nav .cta-sm { margin-left: auto; }
+  html { scroll-padding-top: 112px; }
+  .hero { grid-template-columns: minmax(0, 1fr); padding-right: var(--pad); }
+  .hero-shot img { width: 100%; transform: none; animation: none; }
+  .mod, .download { grid-template-columns: minmax(0, 1fr); }
+  .mod.is-flip .mod-text { order: 0; }
+  .steps, .plan-heads { grid-template-columns: minmax(0, 1fr); }
+  .matrix td, .matrix thead th + th { width: 56px; }
+  .matrix th, .matrix td { padding: 10px 6px; font-size: 0.92rem; }
+  .reqs { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .reqs dd { margin-bottom: 12px; }
+}
