@@ -1,11 +1,11 @@
 {
-  "notes": "Três ajustes novos: overlays e gravadores abertos por cima do jogo (com onde desligar), Núcleos sempre acordados no plano de energia (só onde o processador não depende do estacionamento) e economia de energia do adaptador de rede com chave no Network Center.",
+  "notes": "Primeira parte do Extreme Windows Debloat: indicador Windows System Overhead com antes e depois, e Visual Debloat com onze efeitos visuais do Windows em interruptores (lidos de novo depois de cada troca). Restaurar o original também religa esses efeitos.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHdDV2dFaExYZjgvYmEyUGpXK0Y3ZDhObzJXUktnZDRmWjNSOE4ycFZISjNaN0lnbWtsM0tiVjlyN0ZPaUZXQmZoR3JGZjJJc3VXTllpbFg4WFNqM0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYyNjA2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjMwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzAuMApBOVVZcjdaOTN1cHcxL2RQeUUwTHRwY0VGQnI3b3pKSVBNMmpjWHpvYkorb1B2WGtmMWZtcUliZFJUOUNYdG13c05HM2ZSc2JLcnZpY0tnM0lGdzNCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.30.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDhldWoyazlVTWtXb2RMWUt1WjlPczA3YnV3Rk9DL2g4QS9vVTFSamo1L0p1SlNoSENScEZhRXQ2U2pyaDFaRjdZMGNKNGtTWm1Fck5BZ2U4bjJZamdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI5MDcwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjMxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzEuMAoxZ1I3M2F2WThqazVuM1BodWx3M2pKb2pXRU93ZHlnWGJWbFJKUDNzMkNIVTdJZ3d4T2tSa2ZNZUZ2OFBGcmIxREdNN3NnRG43L09IVnJjeEVTQkNDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.31.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T02:56:47Z",
-  "version": "0.30.0"
+  "pub_date": "2026-12-18T21:24:34Z",
+  "version": "0.31.0"
 }
