@@ -1,11 +1,11 @@
 {
-  "notes": "Correções do primeiro teste em PC real: benchmark em prioridade normal mesmo com o Modo Competitivo ligado, aviso certo para o teste de disco, veredito de antes e depois no plano FiveM PvP e NVIDIA Image Scaling no catálogo.",
+  "notes": "Aba FiveM mais simples (um plano principal, o resto recolhido), aba Sistema fora da barra (ajustes pela Central), botão Verificar drivers bem visível e telas do menu Mais com 3D e instrumentos.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtybFM4d3BVN1h6Q0gzTGs2dHlHckRoMnptYVluaVJZdDZ2SGdkYUNST2t3RmY2a2U2OU4rU2k3b0dJNHBuZ1k5Y3VUNGNjdndTRTJodGJrUjIvbndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzMzYzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjcuMQovRUxVT2dpM3EwZDZwSnAzQnlCNEFKaXBQYjVjQWUyeWdha2FnWFdHbkZmUzljS29uMDR0MmFnUXRKUitCTFZDMmNDYXJwT3JHOVBoRlpWMDAvaGVBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.27.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdtcXJ4eWRuUjhMTXBjSDJBaUtwZkFyVEJTazU3NjlmdlhyOXRXbkIwRU92Q01zRkw5QVNlK1Qvc016aitGTFNyYWdLUVoxYldOMlFPN0Q4RXZiSWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzODQ4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjI4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjguMAo3R0IzZVdjZkpsSU8xRXIrUy8wZzVrYVViSUJjaGJQcE1MR3ZTVGF3TFJnMUpTUFFTVVpoT3ViMVRKM1RkSmFQcFdkR3JLSWhscWJiRlhSdE9sdFBBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.28.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T00:22:45Z",
-  "version": "0.27.1"
+  "pub_date": "2026-12-18T00:30:48Z",
+  "version": "0.28.0"
 }
