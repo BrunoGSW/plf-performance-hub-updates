@@ -1,11 +1,11 @@
 {
-  "notes": "Validação pós-reinício: o aplicativo guarda o que o Optimize My Windows e o Extreme Mode aplicaram e mostra no Windows Control Center se continua aplicado, dizendo depois de reiniciar só quando o Windows reiniciou de fato.",
+  "notes": "Nova tela CPU e Memória: mapa dos núcleos do processador (threads, SMT, núcleos P e E, blocos de cache L3) com uso ao vivo, e a memória do Windows em detalhe (em uso, em espera, comprometida, compressão e falhas de página por segundo).",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtIcWVHY0JvcGdyaTFVaXk1SWswT1BEU0Z5WHNHQ2F0YTN5b1BOaXRiQVNRVGpnci95dC9DVGxzQWs4eEJldzgvNjg5b2tqckJBUkQ5ZUo5cHNteVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMzNDE2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzUuMAp1MHRqTzZWTWdSUUw5UmVkV3FWZnMzWnZwMlZpWWhjTUhvOEZoeDJFTXNIV2JtLzN1UHFNUFlVT2FjRElOcEZxREJ5VGtyQWs5R3J2THUxWmk1VktCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.35.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJhTklOK2ZVWDNwWndIdURkQUhHc3hXdDBKNTNaT05jSlRwYUNNK2x3UnZGVnBpcWRqb09FNjArNkYxaGljSkxCK2dqZDAzTkpOZktPZmErZHZGcFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM0NzcyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzYuMAp2RDdRRklnYU9Tek5wWnliV1k0ZXU0OVhWb1NlOGEyZGF4andZT29MOW1wQlpRNTdDS1MyVGJ3K3pQUUI2cEgwaTkvU094ems1K0VBWUVVSmxTZ3JDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.36.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T22:36:57Z",
-  "version": "0.35.0"
+  "pub_date": "2026-12-18T22:59:32Z",
+  "version": "0.36.0"
 }
