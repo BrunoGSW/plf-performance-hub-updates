@@ -1,11 +1,11 @@
 {
-  "notes": "As três ações da Central: Otimizar meu PC, Liberar espaço (temporários, lixeira e registros antigos, com seus maiores arquivos só mostrados) e Corrigir problemas (SFC, DISM, CHKDSK e diagnóstico de memória do próprio Windows).",
+  "notes": "Frame Boost: mostra a geração de quadros que a sua placa aceita e se o Lossless Scaling está instalado, com perfis Competitive e Smooth Gameplay. Frame Lab mostra só o que o seu PC pode usar.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNOcHU1SThQT3h5T0V3WmxyZ1BWdCtpd1piRmJsS2FWK3Z2V3JlRzlBSGNPNmI4WEFjUFF1ajA1SGtMdlRnQkZqbzlaTW96M0k0SHVJSHcvYWlKMFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYzNTY5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQ4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDguMApVTFlIaXZyOTVmUU1DaHR3dTg0NjlVeFhkZyt3Uzd2MWY2ZTlpQzdTMzIzOW1KS2FSWE93MGxBU0dUVitVbmtBZEhKM3NiZVI5RUc4WXM1VGE4R2ZBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.48.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHk4M1VrNm1BMHFnT05vekdHREltQWpCTFpjK05QaUZTVFNab29TNTBCSWdKN0VuemNGSVVhRkRYTUtzdUlPWnRkMWoyTUZqODllTktqd1UzaVYvOUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY0MjE3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQ5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDkuMAptcDB5eG4raFRJMFQvTW1MOEd1ZElQNmtIUWRNNG9JWTBBUWFPQVZIYStLRmVyK2E2WTVmYUpvSHdzUmFubGZPTnhUdENFZ05YUDkza2tWclljVUNEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.49.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T06:59:29Z",
-  "version": "0.48.0"
+  "pub_date": "2026-12-19T07:10:17Z",
+  "version": "0.49.0"
 }
