@@ -1,11 +1,11 @@
 {
-  "notes": "Interface mais simples, lote 1: letra e botões maiores no aplicativo inteiro; Windows com uma faixa e uma chave por ajuste; FiveM com a ação principal no topo, medidores maiores e ferramentas sempre à vista.",
+  "notes": "As três ações da Central: Otimizar meu PC, Liberar espaço (temporários, lixeira e registros antigos, com seus maiores arquivos só mostrados) e Corrigir problemas (SFC, DISM, CHKDSK e diagnóstico de memória do próprio Windows).",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC9TVlFJMnB0WG0yZE5zRTY4T3RPRkdSTEtGaHNUaHJXdHpPVEJEbk14aHFFNkticGdXYUR1cjdwK0NINGpLKzVRdHFtUEdGUUg0Z1NjR0pDc2ttakFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYyNDY5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQ3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDcuMApuRzkyWkpwc0dRVEZkK2RZVHBsY3kra2hCSHlRL2F3eFpoSFowR2gxdGtCRWVTUzVDUVk1SDFOWTNvYUFFTGIwamhpRG4yVGJHbkVEd2h4R0p2N0JEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.47.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNOcHU1SThQT3h5T0V3WmxyZ1BWdCtpd1piRmJsS2FWK3Z2V3JlRzlBSGNPNmI4WEFjUFF1ajA1SGtMdlRnQkZqbzlaTW96M0k0SHVJSHcvYWlKMFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYzNTY5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQ4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDguMApVTFlIaXZyOTVmUU1DaHR3dTg0NjlVeFhkZyt3Uzd2MWY2ZTlpQzdTMzIzOW1KS2FSWE93MGxBU0dUVitVbmtBZEhKM3NiZVI5RUc4WXM1VGE4R2ZBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.48.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T06:41:10Z",
-  "version": "0.47.0"
+  "pub_date": "2026-12-19T06:59:29Z",
+  "version": "0.48.0"
 }
