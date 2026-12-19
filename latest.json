@@ -1,11 +1,11 @@
 {
-  "notes": "0.58.0: Central mais limpa; clicar em uma peça mostra só o essencial e o estado. Otimizar PC, Drivers, Rede e Frame Lab abrem com uma frase e um botão.",
+  "notes": "0.59.0: FiveM e Diagnóstico abrem com uma frase e um botão. Mouse e teclado mostram o estado em uma frase.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHdZMTRnOTREbklsQmIxSE9TMlVZVWxKa2tPSGJrZWtHYnpMRGdBanVObGZheFBZSjcxaEJNa3dXdTFqRklzVitDbXZXSGJzZjhJUXlEMDdwUy9Oc3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE2MDgyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTguMApJVE9HS2RwMEprT2F5MjZUMUJZZ0c3Sk5rTVBTQlpUODI3R3FReGxaSjZtcXBrYnFwWkhsVks5TTErRDRhMDZXdURLc0MvNEQvSGRRWWwxS2FpeHBDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.58.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlYV2hrNUhCU2NzVmFya0xkdzVyOUkrVElPK0llWmFYODlZSTJHRkNJWWhOODN3Vmx1czFCY09wYXh3cEhTaFJmMjYwbS9jUkU1WE1EN2dwY1dwRUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE3Mjg0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTkuMApTRUhKM0tJWGJBRXd6MUpWUFRuS21KWkpnaVR2QldRVkY5SmJsazlsMnVadDlPeXpwTFM5bGhXNElaVWNuY1YxT0RPZDdUajBlMit6aFpkeFk3RWdEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.59.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T21:34:43Z",
-  "version": "0.58.0"
+  "pub_date": "2026-12-19T21:54:45Z",
+  "version": "0.59.0"
 }
