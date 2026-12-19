@@ -1,11 +1,11 @@
 {
-  "notes": "Navegadores: memória, cache e segundo plano do Chrome, Edge e Firefox, com Fechar e Limpar cache. Auto Pilot reconhece dia a dia e multitarefa. Painel de bateria para notebook.",
+  "notes": "Adaptive FPS: quatro objetivos de gráficos no FiveM (Competitive, Maximum FPS, Balanced, Visual Quality), com o recomendado pelo que a sua última sessão mediu. Nenhum aumenta opção; Desfazer devolve tudo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHk2MVBlMkhPQkc4YUJvdnNpZGZobmk4blc2aUtFZFJ4dnorbitudnp6SXRqemtIQVd4ckhMSVNlUWowakFwWnQyMTRia1FqaTVNMXZnRnNJUVhxb0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY1OTM1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjUxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTEuMApUb3piWkZuL2hsUEJiY1pwYlBqbTVPakI3aVEwNnpoZThMc1hUb3JPTTg2N1VTem1aaS96QmE1dzlJRXN6MWdtT3lhbEVydE4ybXYwWDRaNEdIOFZCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.51.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNUZFpZbnU4Zmord1h1bE5sdGROdFJobzVMc2NQYXpETmFDR2lWV2RLQnUwbFVHd2tGZGg3eDByR0hEZkhNUnNpS0dEY0ZCeTNtNnpLM1BnanpNS3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY2OTQ2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjUyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTIuMApzcUhlYTFKODB6d0k3bzBlUUg5cTQraSt1d0k4b25VaElXb05GTmhQYjl2VTdhaEVZZ1JVZ0xLV2hzeHRrNkZDM1JNSU1BNC9FSGdkdFZHYW8zazNBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.52.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T07:38:56Z",
-  "version": "0.51.0"
+  "pub_date": "2026-12-19T07:55:46Z",
+  "version": "0.52.0"
 }
