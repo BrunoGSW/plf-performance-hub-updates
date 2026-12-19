@@ -1,11 +1,11 @@
 {
-  "notes": "Reorganização: oito áreas no menu, Expert Mode, Central mais limpa com o botão Otimizar meu PC e resultado curto com relatório completo sob demanda.",
+  "notes": "Saúde do Windows (segurança só leitura, eventos e erros dos últimos 30 dias, inicialização, SFC e DISM) e tela Origem dos dados.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtJdzVnTW9PTlR3a3JIcy9pNW5SeTh4dG9UeXJBYVZ1RS9TSFBFdDNhM2hOTnIvcDlCdnVaNEE4VURFME02bXRLeFU1TGpjK2tZZFd5bG1SSUNDNUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUyNjYyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzkuMApteDNuUmRDelJMWUdGcjRYZE52T0F3eTJRbHBhYytmUjczUkpFcjJJRzlKbEZkVEFqQ25YZEZHNmNpWGtSWm1vWFJVblVsWnVhbGxTbFIrakZSNTVCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.39.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC90YWVkU0J1UnFZcmc4eEhoYmxxS3RkeUs3K1BkMkdlaWdjVkNGdDArU0tRZkovck8xMzM3dENJcUdIenlTLy9jZVZKZVZUVXpYaHBvWUk1aFQxMXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUzODM3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDAuMApYQXA3aEIrMllscUpndkhlTzM3UHFYSkVsY3pUV0VzRmx2TEpmQkdaY0JqQk56Z3FQY2gzSUNFdFFacW45RXdSVFJYSkhVSTdPNWxteXpTdFdCSGNCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.40.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T03:57:43Z",
-  "version": "0.39.0"
+  "pub_date": "2026-12-19T04:17:17Z",
+  "version": "0.40.0"
 }
