@@ -1,11 +1,11 @@
 {
-  "notes": "0.56.0: o Hub agora mostra o que mudou no PC desde a última leitura (driver de vídeo, Windows, memória, disco, monitor, inicialização). Mouse e teclado sem fio em repouso ficam na lista com o aviso sem resposta agora. Prova de FPS recusa veredito quando temperatura ou memória estavam diferentes.",
+  "notes": "0.56.1: no um clique por uso, depois de escolher aparece voltar ao detectado. Texto do autoteste acertado.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdQeTRqWlVCcXJMc1ZuNnNGeW03YS9FY3VVZjhJUjYwSndvN3NCRXdBVTV6eE80QmVsS2ZIY09jTGFYelVRT3ZPbDRmOWxQQncwTHZ6TGNIWnBxRGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAxOTcxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTYuMApxZjdVYnVqQlRseHUyUnhmNnIvemNuczdCNjJmVCtuNUNLV1piVnYzKzdQRFlPSTlpQ3RuT2FTUEFzUEtIaW5MKzJ1NjA5cVZ0d1FmY1NSeUVjL1FEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.56.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJXVWtaT29CT3A4a0gxWkFDUzRGQkZyS0k3VGptZ3AxRHdVeGtQclUyNWtVbENnZVBkQmNiYURCRzl4UmNmOGlIRmpHazEzUHlabUtiSW1FWFhCZGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAyODM4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTYuMQp4REQ3bXd4S2NVUzF0L1NQSG5VU25qeWZ1ZldBV2xKQzhvSi9aM1I4YkYzdlNPWWNoSEI4M2hsaEhnL3BMUHJpa0p4WkRodDFhaUFlRVk5UTRpNmRBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.56.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T17:39:31Z",
-  "version": "0.56.0"
+  "pub_date": "2026-12-19T17:53:59Z",
+  "version": "0.56.1"
 }
