@@ -1,11 +1,11 @@
 {
-  "notes": "Combat Performance: uma frase diz o que limitou a sua última sessão, com o número lido e o botão que resolve. Corrigir problemas, Rede, Prova de FPS e Análise mais limpas e com botões maiores.",
+  "notes": "Navegadores: memória, cache e segundo plano do Chrome, Edge e Firefox, com Fechar e Limpar cache. Auto Pilot reconhece dia a dia e multitarefa. Painel de bateria para notebook.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtOWFNNTWtoMTUvbkpsUVp5T2RqUk1aVmlhb1hGRzByMFdCeXNGamVtN2t4c052N3NpcUF1RGxLek5XMzk5RzVIUWY1WmNzY24yL3c4MER3RDJrVlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY0OTk4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjUwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTAuMApEVEwxeTZxZmwwRDdBd3hlYmVxeCsyd1JWaTJiZjRoNFZicXJ2VkNFVmpXKzZlUFlPNUtEaEFwV0l4OUhMWFVacmRFT24xYWxVaEY1TzgyUDlLSkhCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.50.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHk2MVBlMkhPQkc4YUJvdnNpZGZobmk4blc2aUtFZFJ4dnorbitudnp6SXRqemtIQVd4ckhMSVNlUWowakFwWnQyMTRia1FqaTVNMXZnRnNJUVhxb0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY1OTM1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjUxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTEuMApUb3piWkZuL2hsUEJiY1pwYlBqbTVPakI3aVEwNnpoZThMc1hUb3JPTTg2N1VTem1aaS96QmE1dzlJRXN6MWdtT3lhbEVydE4ybXYwWDRaNEdIOFZCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.51.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T07:23:19Z",
-  "version": "0.50.0"
+  "pub_date": "2026-12-19T07:38:56Z",
+  "version": "0.51.0"
 }
