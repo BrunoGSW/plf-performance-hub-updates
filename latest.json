@@ -1,11 +1,11 @@
 {
-  "notes": "0.55.0: o um clique agora muda conforme o uso do PC (Jogos, Dia a dia ou Criação). O Hub detecta pelo que já viu e você troca no resumo. Fora de Jogos, ajuste de jogo e animações ficam desmarcados com o porquê. Em notebook, energia no máximo nunca vem marcada.",
+  "notes": "0.56.0: o Hub agora mostra o que mudou no PC desde a última leitura (driver de vídeo, Windows, memória, disco, monitor, inicialização). Mouse e teclado sem fio em repouso ficam na lista com o aviso sem resposta agora. Prova de FPS recusa veredito quando temperatura ou memória estavam diferentes.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDQ4SXcyaDR6eEdCRlRGUEEzQ2dudk5jZ3YzOFNOZVFWM2JHV1l0bVUwclh4TFY4dGxlckl1ZVd2N3NCbXpjQlp1dHdkVTNlZ1c5VzJvdkFQWGJjOGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAxMDAxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTUuMApLUjAyTGJPa1k3UjJBUzBIbkhkMnJ2d01mSkVXNndlUTlsdkt3NUZQSHhIZ0VyUU0zT1VmYjAxT2dBeDNpbHZXbGs3cUxkTXFtM2xNMFRteFNFN2xBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.55.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdQeTRqWlVCcXJMc1ZuNnNGeW03YS9FY3VVZjhJUjYwSndvN3NCRXdBVTV6eE80QmVsS2ZIY09jTGFYelVRT3ZPbDRmOWxQQncwTHZ6TGNIWnBxRGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAxOTcxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTYuMApxZjdVYnVqQlRseHUyUnhmNnIvemNuczdCNjJmVCtuNUNLV1piVnYzKzdQRFlPSTlpQ3RuT2FTUEFzUEtIaW5MKzJ1NjA5cVZ0d1FmY1NSeUVjL1FEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.56.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T17:23:22Z",
-  "version": "0.55.0"
+  "pub_date": "2026-12-19T17:39:31Z",
+  "version": "0.56.0"
 }
