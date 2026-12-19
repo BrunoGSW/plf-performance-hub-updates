@@ -1,11 +1,11 @@
 {
-  "notes": "Nova tela CPU e Memória: mapa dos núcleos do processador (threads, SMT, núcleos P e E, blocos de cache L3) com uso ao vivo, e a memória do Windows em detalhe (em uso, em espera, comprometida, compressão e falhas de página por segundo).",
+  "notes": "Latência do sistema (DPC e interrupções por processador, trocas de contexto, temporizador) e Caçador de Microtravadas: linha do tempo das travadas ao lado do que o PC fazia na mesma leitura.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJhTklOK2ZVWDNwWndIdURkQUhHc3hXdDBKNTNaT05jSlRwYUNNK2x3UnZGVnBpcWRqb09FNjArNkYxaGljSkxCK2dqZDAzTkpOZktPZmErZHZGcFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM0NzcyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzYuMAp2RDdRRklnYU9Tek5wWnliV1k0ZXU0OVhWb1NlOGEyZGF4andZT29MOW1wQlpRNTdDS1MyVGJ3K3pQUUI2cEgwaTkvU094ems1K0VBWUVVSmxTZ3JDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.36.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZIOGRsYWU3S1FuSkVUS0xjYkM0bWE2bE54emRIQ3QvOVMrMkxTdkFGTlZROWg5VEFDWHkxL1E5Zks4MlBha3AwbGplUWNaYTRTUTNkTWIvUTYvRGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ5NDYyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzcuMApoWmhwOTc3Sk13bUpoZDk3RFY3cHQwNkx0bXRpam9UOERiWDJVOXJSSVFOdXJOZW5IQ1RPVUZ3aGx1S2wxOFFNSjFHUFl6cXJWV2VIOVFMNDB2TmhEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.37.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T22:59:32Z",
-  "version": "0.36.0"
+  "pub_date": "2026-12-19T03:04:22Z",
+  "version": "0.37.0"
 }
