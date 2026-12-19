@@ -1,11 +1,11 @@
 {
-  "notes": "Correção do Auto Pilot: CS2, Valorant e Fortnite agora são reconhecidos de verdade (antes só FiveM e GTA V). Adicione qualquer jogo pelo executável. Creator Mode funciona com a janela do aplicativo fechada.",
+  "notes": "Interface mais simples, lote 1: letra e botões maiores no aplicativo inteiro; Windows com uma faixa e uma chave por ajuste; FiveM com a ação principal no topo, medidores maiores e ferramentas sempre à vista.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZMcTNDb0RuU2VWUjJSUjZYTUJuNnJVMVNJRHhKTDlXa3NDSFRkc1ZtTVBialhxTmM2bG1Fb3Z3K2U0MnNpeTArQ2xERi9oT1JsRHhyQ1NnNk5IWWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU5ODcxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQ2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDYuMApaWnFyb2NTTjBmQTBTSll0aUlFSXFvYUJ1bzlJL0dGOHlaRzhZVEJsdGhNY3M3N1F1b1VOR01MQ3ROSWZtZDZRNWltcEpDc3VHdVVJREpmcEdzZ0NBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.46.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC9TVlFJMnB0WG0yZE5zRTY4T3RPRkdSTEtGaHNUaHJXdHpPVEJEbk14aHFFNkticGdXYUR1cjdwK0NINGpLKzVRdHFtUEdGUUg0Z1NjR0pDc2ttakFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYyNDY5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQ3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDcuMApuRzkyWkpwc0dRVEZkK2RZVHBsY3kra2hCSHlRL2F3eFpoSFowR2gxdGtCRWVTUzVDUVk1SDFOWTNvYUFFTGIwamhpRG4yVGJHbkVEd2h4R0p2N0JEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.47.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T05:57:51Z",
-  "version": "0.46.0"
+  "pub_date": "2026-12-19T06:41:10Z",
+  "version": "0.47.0"
 }
