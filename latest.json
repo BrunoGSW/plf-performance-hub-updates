@@ -1,11 +1,11 @@
 {
-  "notes": "Base de conhecimento: 27 ajustes da internet em seis classes (Comprovado a Não recomendado), cada um com o porquê e o que o Hub faz. Links e chaves com área de clique maior.",
+  "notes": "Autoteste: em Configurações, um botão confere se cada leitura do Hub funciona no seu PC, sem alterar nada. O resultado entra no arquivo de diagnóstico.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhzTEtqU2h6WlBoZ2tDeDNVZFhBQnlzTHFkWmJUU0VKT3E5a2Q0VnhxWXpMOWgvREtsMEQxR29ta1VTWVpUbXB1cWpjZVFWM2dEcEZNSEtrN0Zra2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY3NTEwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjUzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTMuMApieW5pd0lqS2FoMEJIWStGdjFCUDJhd3ZteHV4RkhHWE9HYUFSVEMwdHY1VHlFMmo5eEtNWmwwc2MwZy9RL0Z0Q2xmSFU0UHArK091ZEpuN0dmd1ZEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.53.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJ5L0E5c2dHbzdxdFEydHVpWTVsYTVWUWV1Qk03QjJZYTYxMlB5VDF0SEM3eWd1VEx1THQ0RWRIQ080WUxkVGNLdVBxVVZDSitKTkFodlNuNmd1MkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk1NDE5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTQuMApkbnlscDE5WVJlLzNpTnNGZi9nOFQxbXB4WXRGWmtzdHRXNmpsT3JDQVE2eGNjenZWQW1YVVczUmF1K2x4VHppZExjdWFsdW9xYVkrdE5KWm1KY29DQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.54.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T08:05:11Z",
-  "version": "0.53.0"
+  "pub_date": "2026-12-19T15:50:23Z",
+  "version": "0.54.0"
 }
