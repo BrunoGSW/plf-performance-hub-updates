@@ -1,11 +1,11 @@
 {
-  "notes": "Latência do sistema (DPC e interrupções por processador, trocas de contexto, temporizador) e Caçador de Microtravadas: linha do tempo das travadas ao lado do que o PC fazia na mesma leitura.",
+  "notes": "Serviços e tarefas decididos pelo hardware do PC, com um pedido de administrador, ponto de restauração e desfazer. Remoção de aplicativos que vieram com o Windows, por escolha.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZIOGRsYWU3S1FuSkVUS0xjYkM0bWE2bE54emRIQ3QvOVMrMkxTdkFGTlZROWg5VEFDWHkxL1E5Zks4MlBha3AwbGplUWNaYTRTUTNkTWIvUTYvRGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ5NDYyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzcuMApoWmhwOTc3Sk13bUpoZDk3RFY3cHQwNkx0bXRpam9UOERiWDJVOXJSSVFOdXJOZW5IQ1RPVUZ3aGx1S2wxOFFNSjFHUFl6cXJWV2VIOVFMNDB2TmhEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.37.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDVPV2dEOGthekxjOTNhYjlMV29MYTdXcFp0K1pPV2VVRDFyOUtjYUtIUkk3TEpoa3puRnRzVVVvamppbFI5Q2NUVDUyd0RaU2x2SW91RXVYcFFQUWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUxODY3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzguMApRL1Vmc0cvNlBKbzJLa1p1SzRwb2V5ZmR0UWVzaTdBU1grelgwVExudFB4RjBtNXZPU20xbzA2Nk94L21mcG1RcmFYVXdEQ2JKUWF5d09lRzdGNThEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.38.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T03:04:22Z",
-  "version": "0.37.0"
+  "pub_date": "2026-12-19T03:44:28Z",
+  "version": "0.38.0"
 }
