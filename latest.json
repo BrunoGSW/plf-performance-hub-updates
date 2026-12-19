@@ -1,11 +1,11 @@
 {
-  "notes": "Serviços e tarefas decididos pelo hardware do PC, com um pedido de administrador, ponto de restauração e desfazer. Remoção de aplicativos que vieram com o Windows, por escolha.",
+  "notes": "Reorganização: oito áreas no menu, Expert Mode, Central mais limpa com o botão Otimizar meu PC e resultado curto com relatório completo sob demanda.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDVPV2dEOGthekxjOTNhYjlMV29MYTdXcFp0K1pPV2VVRDFyOUtjYUtIUkk3TEpoa3puRnRzVVVvamppbFI5Q2NUVDUyd0RaU2x2SW91RXVYcFFQUWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUxODY3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzguMApRL1Vmc0cvNlBKbzJLa1p1SzRwb2V5ZmR0UWVzaTdBU1grelgwVExudFB4RjBtNXZPU20xbzA2Nk94L21mcG1RcmFYVXdEQ2JKUWF5d09lRzdGNThEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.38.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtJdzVnTW9PTlR3a3JIcy9pNW5SeTh4dG9UeXJBYVZ1RS9TSFBFdDNhM2hOTnIvcDlCdnVaNEE4VURFME02bXRLeFU1TGpjK2tZZFd5bG1SSUNDNUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUyNjYyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjM5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzkuMApteDNuUmRDelJMWUdGcjRYZE52T0F3eTJRbHBhYytmUjczUkpFcjJJRzlKbEZkVEFqQ25YZEZHNmNpWGtSWm1vWFJVblVsWnVhbGxTbFIrakZSNTVCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.39.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T03:44:28Z",
-  "version": "0.38.0"
+  "pub_date": "2026-12-19T03:57:43Z",
+  "version": "0.39.0"
 }
