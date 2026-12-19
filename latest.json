@@ -1,11 +1,11 @@
 {
-  "notes": "Low-End PC Rescue: tela Rescue com a pressão de memória lida do Windows e os programas que disputam o PC com o jogo; pedido de fechar (sem forçar) para os que você marcar, com conferência do que fechou.",
+  "notes": "Performance Proof: prova de FPS gravada dentro do jogo, com 1 % e 0,1 % low, antes e depois, e margem medida entre rodadas. Só o que passa da margem conta como diferença.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDUxUFB6Y0s1akl6ZnZxa2oraUtqb0xrZ1pFTGNHWG1yVWlnM3AyUkE0Y2ZaanZKd0d1ZHBEYzBOVlpuVGFkZTcrSnFBNG5iK2F4alB3dmRtWHhkY1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU2MTkzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDIuMAoweUYyOGUzRXJNZGxCVDgrdEMvcGlxWjF5RjhyQllnRkRiSFZtOFZyWTFUL25pb3phTlAxZTEwSU52ckNKMUpvNjVVMEFCeXhHN2RXZHdIQ21MZHdBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.42.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDhHb3Z0TWhyUU9CSGlUdDMzRGtwRGppbzVHRWxMeFJUeW42bTc1Qm44d1FtTXV6NkRjQ3JLeWxYNWF1WnVRTWdNdEZ6UUQ5cFhNMWVIQ1JOTTNuREFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU2OTcyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDMuMAovWWx1ZkUwZi9lelE0VVVpUHVYM0swNVRvSUxCY1h4V0t0WkZNNW9USnd5dzFxUHdWbFgyc1ltMkNxbnBQVytkMDUzaFRmS3pmb2ZNZmhhaG9UVDBCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.43.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T04:56:34Z",
-  "version": "0.42.0"
+  "pub_date": "2026-12-19T05:09:33Z",
+  "version": "0.43.0"
 }
