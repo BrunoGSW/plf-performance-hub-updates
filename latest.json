@@ -1,11 +1,11 @@
 {
-  "notes": "Autoteste: em Configurações, um botão confere se cada leitura do Hub funciona no seu PC, sem alterar nada. O resultado entra no arquivo de diagnóstico.",
+  "notes": "Correções do teste em PC real: trocar de tela volta ao topo, comparação de FPS só com partidas de verdade e sem ganho que não foi medido, autoteste mais exato.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJ5L0E5c2dHbzdxdFEydHVpWTVsYTVWUWV1Qk03QjJZYTYxMlB5VDF0SEM3eWd1VEx1THQ0RWRIQ080WUxkVGNLdVBxVVZDSitKTkFodlNuNmd1MkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk1NDE5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTQuMApkbnlscDE5WVJlLzNpTnNGZi9nOFQxbXB4WXRGWmtzdHRXNmpsT3JDQVE2eGNjenZWQW1YVVczUmF1K2x4VHppZExjdWFsdW9xYVkrdE5KWm1KY29DQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.54.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHdXZGhlSWM5V2V6ZWhtYUVJUlFoZDc2TllEcXJvRXpNSlJ5UWxhdnZvbkNjV1ZXWHBiTzAzdmJieXpFY2VtVk1UZk1SMS90TkpvcGNKTzlBTU1DS0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk2NzU1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTQuMQo4Z0Fyek11NTJMUWxYekd2WWx5bkpEWG5KTUpDcFJnSmV1M0hNbDc0czlya1ZmNGlIWlNma1JOQlJvam0vVTBHbHJlblE1RWNsYWFPWmk4dGRFcWdBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.54.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T15:50:23Z",
-  "version": "0.54.0"
+  "pub_date": "2026-12-19T16:12:36Z",
+  "version": "0.54.1"
 }
