@@ -1,11 +1,11 @@
 {
-  "notes": "Adaptive FPS: quatro objetivos de gráficos no FiveM (Competitive, Maximum FPS, Balanced, Visual Quality), com o recomendado pelo que a sua última sessão mediu. Nenhum aumenta opção; Desfazer devolve tudo.",
+  "notes": "Base de conhecimento: 27 ajustes da internet em seis classes (Comprovado a Não recomendado), cada um com o porquê e o que o Hub faz. Links e chaves com área de clique maior.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNUZFpZbnU4Zmord1h1bE5sdGROdFJobzVMc2NQYXpETmFDR2lWV2RLQnUwbFVHd2tGZGg3eDByR0hEZkhNUnNpS0dEY0ZCeTNtNnpLM1BnanpNS3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY2OTQ2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjUyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTIuMApzcUhlYTFKODB6d0k3bzBlUUg5cTQraSt1d0k4b25VaElXb05GTmhQYjl2VTdhaEVZZ1JVZ0xLV2hzeHRrNkZDM1JNSU1BNC9FSGdkdFZHYW8zazNBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.52.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhzTEtqU2h6WlBoZ2tDeDNVZFhBQnlzTHFkWmJUU0VKT3E5a2Q0VnhxWXpMOWgvREtsMEQxR29ta1VTWVpUbXB1cWpjZVFWM2dEcEZNSEtrN0Zra2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY3NTEwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjUzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTMuMApieW5pd0lqS2FoMEJIWStGdjFCUDJhd3ZteHV4RkhHWE9HYUFSVEMwdHY1VHlFMmo5eEtNWmwwc2MwZy9RL0Z0Q2xmSFU0UHArK091ZEpuN0dmd1ZEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.53.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T07:55:46Z",
-  "version": "0.52.0"
+  "pub_date": "2026-12-19T08:05:11Z",
+  "version": "0.53.0"
 }
