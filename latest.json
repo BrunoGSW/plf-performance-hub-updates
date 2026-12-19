@@ -1,11 +1,11 @@
 {
-  "notes": "Saúde do Windows (segurança só leitura, eventos e erros dos últimos 30 dias, inicialização, SFC e DISM) e tela Origem dos dados.",
+  "notes": "Adaptive Engine e Low-End PC Rescue: classe da máquina na Central, gráficos do FiveM ajustados ao teto do hardware (só baixa, com desfazer), iGPU Rescue e aplicativo mais leve em PC fraco.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC90YWVkU0J1UnFZcmc4eEhoYmxxS3RkeUs3K1BkMkdlaWdjVkNGdDArU0tRZkovck8xMzM3dENJcUdIenlTLy9jZVZKZVZUVXpYaHBvWUk1aFQxMXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUzODM3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDAuMApYQXA3aEIrMllscUpndkhlTzM3UHFYSkVsY3pUV0VzRmx2TEpmQkdaY0JqQk56Z3FQY2gzSUNFdFFacW45RXdSVFJYSkhVSTdPNWxteXpTdFdCSGNCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.40.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdzSEt1OGgzMjdRUXJna1U2M3hYT204RG5sSzFWVXJEcVlMelFuOVU3ck1GTXJGR0RkcHRCUnoyUVVBOVVraGcreGxHZGZsQ0ZHT0JJQklYYmx6Q2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU0ODkxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDEuMApXNHBjWG9tMEJTWkJwV1Yrb3ErREx0MDNnWjhxYmltaGxWNmh0UWpqUE16R2lxbFh3WWlvbVlJaFUxMGF0SmhMZUFacUZrZWJtTDBUQ3BoY3NlclZEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.41.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T04:17:17Z",
-  "version": "0.40.0"
+  "pub_date": "2026-12-19T04:34:51Z",
+  "version": "0.41.0"
 }
