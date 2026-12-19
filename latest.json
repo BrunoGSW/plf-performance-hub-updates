@@ -1,11 +1,11 @@
 {
-  "notes": "0.60.0: Otimização com três abas (memória dentro de Otimizar PC, drivers dentro de Corrigir problemas). Histórico com faixa dos últimos 14 dias.",
+  "notes": "0.61.0: Otimizar para jogos agora abre o um clique no modo Jogos e faz o trabalho. Acertos vistos no PC real: contas de Corrigir problemas e Drivers, espaço vazio na página.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDhVQ2E2Zk1VbmpXNnRQNzRxMEVPN3oxR0xwdWZ1L0NldTNheFNqMDUxM0VIa1RoODg2azdyRmhrOU5VNjJiakNCMytkaldEVjlZOGtTakFLOXV4R0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIwNzE1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjAuMApwRUY4RENoeGlPeUs5SDRGNmxrcjZXc3N6YldqR3FmcTU0Yk04bmpycVUySnRMMnhFM09GdVh4T09idjlpajZSa3VxMElPTWl4cmhiL3M2Yk9EMmVCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.60.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDRISjJ2dC9WUnVDR1BLcFdPRDNrZEtDSzcxOHd2ZW84ZVFJakpNZTB5VmpXQ2xmaGRTTWY5NHZ6Snc2NHpaTXlqWmlTTGNkeEpMdHpPcm9vblBDRVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIyMzI3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjEuMAorZndrOTNjWkdkc3FLL2lRWEY5bjVrS0JEcEhmamVtdG40d2RFOFk5MHFOblNJNTBzY1laS3JIdVdhMFJIUWQyaXRCQ0tBWGVuQUNLUWtVbzY3Q0tBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.61.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T22:51:56Z",
-  "version": "0.60.0"
+  "pub_date": "2026-12-19T23:18:48Z",
+  "version": "0.61.0"
 }
