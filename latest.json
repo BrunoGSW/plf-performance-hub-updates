@@ -1,11 +1,11 @@
 {
-  "notes": "Auto Pilot: chave na Central e seis perfis automáticos (Competitive Gaming, Maximum Performance, Low-End Gaming, Creator Mode, Laptop Mode, Balanced). Só usa os ajustes temporários que você autorizou e devolve tudo ao fim.",
+  "notes": "Prova de FPS com as condições de cada rodada (uso, memória, temperaturas) e aviso de comparação injusta; saúde do PC em frases simples na Central; rótulo do tipo de cada programa de inicialização.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdDU2JRMms5WElRUTcwQW1ncUFRTnNlMnRRY1NOS2R3SUM3QXhoalBwZFhOMjNOR2N0RkEzdWZUY0JNMmdtRDJUU3RCYjB6YXdNeHNvb1FyaXVxQlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU4NDQwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQ0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDQuMAorWGxyU2NaVVVtVDl3b21CeGxLYk1Janl3RTBabU50d0tHRFBrVlZFS0lEeVYyRjlUNVI3N3pycTAzaVJMNXVCL0dlL1NkYlJOUmhncStvY1VtdTZBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.44.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDFvSjEySmFzTG44SFFIYTRpS0l1c1M1OVhna000aFprSThWQytiNVhzdTdZbExQOWZXbms3cVFnamhDWkZENTRpb2Jtb283c3hEeW9UZ0JTQ3ZEdlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU5MTE5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjQ1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDUuMApMWE82bzVtSExoNTd6Ky8wU1hreEY0eFV2czZCNEJXZlVNTE1wd3RSNGNPS2JLMFp6NTF5OUdpZE96NS9pNWtnQWhCVk9udXd4bE8wM01tWkh6bUZDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.45.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T05:34:02Z",
-  "version": "0.44.0"
+  "pub_date": "2026-12-19T05:45:20Z",
+  "version": "0.45.0"
 }
