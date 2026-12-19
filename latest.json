@@ -1,11 +1,11 @@
 {
-  "notes": "0.56.1: no um clique por uso, depois de escolher aparece voltar ao detectado. Texto do autoteste acertado.",
+  "notes": "0.57.0: menu com cinco áreas (Central, Otimização, Jogos, Periféricos, Histórico). Corrigir problemas, Liberar espaço, Liberar memória e Prova de FPS abrem com uma frase e um botão; o resto fica em Ver detalhes. Central ganhou Otimizar para jogos.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJXVWtaT29CT3A4a0gxWkFDUzRGQkZyS0k3VGptZ3AxRHdVeGtQclUyNWtVbENnZVBkQmNiYURCRzl4UmNmOGlIRmpHazEzUHlabUtiSW1FWFhCZGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAyODM4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTYuMQp4REQ3bXd4S2NVUzF0L1NQSG5VU25qeWZ1ZldBV2xKQzhvSi9aM1I4YkYzdlNPWWNoSEI4M2hsaEhnL3BMUHJpa0p4WkRodDFhaUFlRVk5UTRpNmRBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.56.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZVU1lITVk1cXE5SUIwLzdKclc5SmtLVXNzU3M1QXFQRGE2V1pQRlRYUHVNZldIb2QzYk5iK3RZWmNFWHhxc0s2c2ZlSGxNb1RZcHJpM3Q1VkRXWkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE1NDI0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTcuMApGamxxSkF2bG9RZDZxbEFJdXlIam40MnJ5RjAwMHVrSUpMTHFGUkRhSnMxZmljSXlxbUwrQWx3dktrdXd3RE90dnpNcGNscUFQMisxYjhvMUNncDhBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.57.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T17:53:59Z",
-  "version": "0.56.1"
+  "pub_date": "2026-12-19T21:23:45Z",
+  "version": "0.57.0"
 }
