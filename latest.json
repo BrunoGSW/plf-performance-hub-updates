@@ -1,11 +1,11 @@
 {
-  "notes": "0.59.0: FiveM e Diagnóstico abrem com uma frase e um botão. Mouse e teclado mostram o estado em uma frase.",
+  "notes": "0.60.0: Otimização com três abas (memória dentro de Otimizar PC, drivers dentro de Corrigir problemas). Histórico com faixa dos últimos 14 dias.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlYV2hrNUhCU2NzVmFya0xkdzVyOUkrVElPK0llWmFYODlZSTJHRkNJWWhOODN3Vmx1czFCY09wYXh3cEhTaFJmMjYwbS9jUkU1WE1EN2dwY1dwRUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE3Mjg0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjU5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTkuMApTRUhKM0tJWGJBRXd6MUpWUFRuS21KWkpnaVR2QldRVkY5SmJsazlsMnVadDlPeXpwTFM5bGhXNElaVWNuY1YxT0RPZDdUajBlMit6aFpkeFk3RWdEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.59.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDhVQ2E2Zk1VbmpXNnRQNzRxMEVPN3oxR0xwdWZ1L0NldTNheFNqMDUxM0VIa1RoODg2azdyRmhrOU5VNjJiakNCMytkaldEVjlZOGtTakFLOXV4R0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIwNzE1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjAuMApwRUY4RENoeGlPeUs5SDRGNmxrcjZXc3N6YldqR3FmcTU0Yk04bmpycVUySnRMMnhFM09GdVh4T09idjlpajZSa3VxMElPTWl4cmhiL3M2Yk9EMmVCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.60.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T21:54:45Z",
-  "version": "0.59.0"
+  "pub_date": "2026-12-19T22:51:56Z",
+  "version": "0.60.0"
 }
