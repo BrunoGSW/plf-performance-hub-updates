@@ -1,11 +1,11 @@
 {
-  "notes": "Correção: voltar o perfil NVIDIA por jogo; diagnóstico do mouse relê depois de mudanças.",
+  "notes": "Sensores mais leves: leitura mantida aberta em vez de reabrir a cada 2 s.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDh6ZWp5WVl6R0gyTlhCbHZaczM4eGVnUlNIcnFFWFNMRDRtT0k3YjJ0YU9PMXYvME5GMXVQNkdrd1pTNVJnem5oMEhzZVNldXNuOWlocHZCOGlhOXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM4Nzk5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjY2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjYuMQpTZllOZkdFTEZaK0ROeHRMMGFwUUcyMFFHQkVudXFtU25aSnZ5cE9zeDdTbEtOQUtPY0ZzeGl3K2U3VTBLd2NVVkE2QlRqYmNGUmw0Q0lvaktCTzZCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.66.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHpLYjFDU05CWlZKYjh3ZSs5eTFiSktDbmZOdyswYituRksvUTc5SkQ3Z3g2dVVZamd5bG1MWW5sR1JCWEZidmhvY2luR0VLd05FeFVIOSs0S3F6QlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM5MzA2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjY2LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjYuMgpHS3FxNEkrNWRvdjI4VHZvdno5dllMTVI4SGludFhVeDd3aUVUMWQ4RUZLeitteFNhSy85OTdPbDlMLzNXUk9PSUJkdUloZFhsVk1sbWlCMURlbkZCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.66.2_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-20T03:53:19Z",
-  "version": "0.66.1"
+  "pub_date": "2026-12-20T04:01:46Z",
+  "version": "0.66.2"
 }
