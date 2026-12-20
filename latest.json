@@ -1,11 +1,11 @@
 {
-  "notes": "Etapa 1 do controle avançado: Windows para jogos, gerenciador de inicialização e assistente do driver NVIDIA.",
+  "notes": "Sensores reais, perfis NVIDIA por jogo e gráficos do FiveM pelo gargalo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJxRVNiSmhEaXF3YzJXL1c1eXdyUVltNjNOL2l4aTVJTlpFVXI0OXhTYmV5d25xYXU5YUFxeTFGcCtzYm03OUVCMGlqZjR1VnI2UFFObGUyQzFvV3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMyMzY3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjMuMApaUWthcTNhZUNNS1Znbk5KVmNOTEdNVmp2dlB5WWJRNVIyQjVoZ1orNXZIMHprOExXYWplVHRkQ293anRMMkFnUWlURTZoeDFVTjUvaGVqbjBXcytBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.63.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlxa1lSQVh1OGoxc3ZmVy9za3daaGErUUNLWjFEK0Z3NnJibmlRcTVuNndlQUJtcVpFRU1yc0ZEbUxadndDam42TktGVVo0WGJqNTVNb2c1aGU4YWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMzNDAxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjY0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjQuMApQYXIvemgzK3hJQ0h2UHU5TGMyenJtTFhPYW1EZUN2c091UytFK1Z3anFLSDgxU1locVFPaVQxM0ZITkZYTDQ3RkJweHAyTWVaTThCL0pkaHpDeW1DZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.64.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-20T02:06:07Z",
-  "version": "0.63.0"
+  "pub_date": "2026-12-20T02:23:22Z",
+  "version": "0.64.0"
 }
