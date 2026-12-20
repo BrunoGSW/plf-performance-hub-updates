@@ -1,11 +1,11 @@
 {
-  "notes": "0.61.0: Otimizar para jogos agora abre o um clique no modo Jogos e faz o trabalho. Acertos vistos no PC real: contas de Corrigir problemas e Drivers, espaço vazio na página.",
+  "notes": "0.62.0: USB sempre acordado e energia no máximo o tempo todo saíram de todos os perfis, painéis e botões automáticos (regra da Microsoft e do Auto Pilot). Continuam disponíveis um a um, com aviso.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDRISjJ2dC9WUnVDR1BLcFdPRDNrZEtDSzcxOHd2ZW84ZVFJakpNZTB5VmpXQ2xmaGRTTWY5NHZ6Snc2NHpaTXlqWmlTTGNkeEpMdHpPcm9vblBDRVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIyMzI3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjEuMAorZndrOTNjWkdkc3FLL2lRWEY5bjVrS0JEcEhmamVtdG40d2RFOFk5MHFOblNJNTBzY1laS3JIdVdhMFJIUWQyaXRCQ0tBWGVuQUNLUWtVbzY3Q0tBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.61.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDRaeGxOMmkrKy94Y2RvNDZwY0U3TzlJQ0FabFVvOE1FS3VMaEJXMjFWbjk3b2orSWxONldLUHo0ZElqaCtFVkEvdHlqSTdmYk9QTmxDWU13QmJwQkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI2Njg5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjIuMAprdDRwL2toaEZqd21RcUhjbkxwNlpLR3M1NEZibktscTczWStTN0F6ZjJ0OXVGWkFtWlI3NTZySFBZUmZ1SkRuc3p1WWEwdmJNK1FXWFBoRlhKaURCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.62.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-19T23:18:48Z",
-  "version": "0.61.0"
+  "pub_date": "2026-12-20T00:31:31Z",
+  "version": "0.62.0"
 }
