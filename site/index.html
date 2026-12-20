@@ -2,190 +2,498 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PLF Performance Hub: o seu PC medido e ajustado para o PvP</title>
-<meta name="claude:search" content="Página de apresentação e download do PLF Performance Hub, aplicativo de desempenho para Windows da Pro League voltado a quem joga FiveM PvP. Mostra as telas reais do programa, compara os planos FREE e PRO e traz o link do instalador. Visual escuro com vermelho, no estilo de painel de instrumentos. Também chamada de site de vendas ou landing page do PLF Hub.">
-<meta name="description" content="O PLF Performance Hub lê o seu computador, mostra em 3D onde está o limite e aplica só ajustes que têm volta. Grátis para Windows 10 e 11, feito pela Pro League para o FiveM PvP.">
-<meta name="theme-color" content="#050505">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PLF Performance Hub: seu PC pode muito mais</title>
+<meta name="description" content="O PLF Performance Hub mostra o seu PC em 3D, aponta o que está segurando o desempenho e otimiza em um clique, com lista antes e desfazer depois. Grátis para Windows 10 e 11. Feito pela Pro League para quem joga FiveM.">
+<meta name="claude:search" content="Página de vendas e download do PLF Performance Hub, aplicativo de desempenho para Windows da Pro League (FiveM PvP). Vídeo no topo, demonstração do um clique com telas reais, exploração por categoria, comparação antes e depois arrastável, PCs de entrada a topo de linha, mouse e teclado, jogos, placa-mãe em 3D, planos FREE e PRO, dúvidas e encerramento com monitor em 3D. Também chamada de landing page ou site do PLF Hub.">
+<meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
-<meta property="og:title" content="PLF Performance Hub">
-<meta property="og:description" content="O seu PC, medido de verdade e ajustado para o PvP. Grátis para Windows.">
-<meta property="og:image" content="img/central.jpg">
+<meta property="og:title" content="PLF Performance Hub: seu PC pode muito mais">
+<meta property="og:description" content="Seu PC. Seu desempenho. Seu controle. Grátis para Windows.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/saira-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/w/hero-poster-1280.webp" as="image" media="(min-width: 721px)">
+<link rel="preload" href="img/w/hero-m-poster-540.webp" as="image" media="(max-width: 720px)">
 <link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PLF Performance Hub","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","publisher":{"@type":"Organization","name":"Pro League","url":"https://plfpvp.com.br/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL","description":"Plano FREE"}}</script>
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="nav">
+<header class="bar">
   <a class="brand" href="#topo" aria-label="PLF Performance Hub, início">
-    <img src="img/simbolo.svg" alt="" width="34" height="34">
+    <img src="img/simbolo.svg" alt="" width="32" height="32">
     <span>Performance<br>Hub</span>
   </a>
-  <nav aria-label="Seções">
-    <a href="#modulos">Módulos</a>
+  <nav class="bar-nav" aria-label="Seções">
+    <a href="#um-clique">Um clique</a>
+    <a href="#explorar">Explorar</a>
     <a href="#planos">Planos</a>
-    <a href="#download">Download</a>
     <a href="#duvidas">Dúvidas</a>
   </nav>
-  <a class="cta cta-sm" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.28.0_x64-setup.exe">Baixar grátis</a>
+  <a class="btn btn-sm" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a>
 </header>
 
-<main id="topo">
+<main id="conteudo">
 
-<section class="hero">
-  <div class="hero-copy">
-    <p class="kicker">Da Pro League, para quem joga FiveM PvP</p>
-    <h1>O seu PC, medido de verdade e ajustado para o PvP.</h1>
-    <p class="lead">O PLF Performance Hub lê o computador que você tem, mostra em 3D onde está o limite e aplica só ajustes que têm volta. Nenhum número inventado.</p>
-    <div class="hero-actions">
-      <a class="cta" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.28.0_x64-setup.exe">Baixar grátis</a>
-      <a class="ghost" href="#planos">Ver os planos</a>
-    </div>
-    <p class="facts">Windows 10 e 11 · instalador de 6,8 MB · versão <span data-version>0.28.0</span></p>
+<!-- 1. Topo: o vídeo real do Reels é o palco. -->
+<section class="hero" id="topo" data-progress="leave">
+  <div class="hero-stage">
+    <video class="hero-video" muted loop playsinline preload="none" aria-hidden="true"
+      poster="img/w/hero-poster-1280.webp"
+      data-poster-mobile="img/w/hero-m-poster-540.webp"
+      data-src="media/hero.mp4" data-src-mobile="media/hero-m.mp4"></video>
+    <div class="hero-shade"></div>
+    <canvas class="embers" aria-hidden="true"></canvas>
+    <svg class="hud" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M2 14V2h12M86 2h12v12M98 86v12H86M14 98H2V86"/>
+    </svg>
   </div>
-  <figure class="hero-shot">
-    <img src="img/central.jpg" alt="Tela inicial do aplicativo: o computador em 3D com seis mostradores de leitura ao lado" width="1280" height="809">
-  </figure>
-  <svg class="ruler" viewBox="0 0 1200 22" preserveAspectRatio="none" aria-hidden="true"><path d="M0 21H1200"/><g id="ticks"></g></svg>
-</section>
-<p class="shot-note">Telas reais do aplicativo, com um computador de demonstração.</p>
-
-<section id="modulos" class="modules">
-  <h2>O que você vê quando abre</h2>
-
-  <article class="mod">
-    <div class="mod-text">
-      <h3>O seu computador em 3D</h3>
-      <p>Processador, placa de vídeo, memória e discos aparecem como estão montados no seu PC, com as leituras ao vivo ao lado. Sem sensor, o mostrador fica desligado e diz por quê.</p>
+  <div class="hero-copy">
+    <p class="hero-brand"><img src="img/simbolo.svg" alt="" width="40" height="40"> PLF Performance Hub</p>
+    <h1>Seu PC pode<br>muito mais.</h1>
+    <p class="hero-lead">Transforme seu computador em uma máquina preparada para entregar o máximo desempenho.</p>
+    <div class="hero-actions">
+      <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
+      <a class="btn btn-line btn-xl" href="#um-clique">Conhecer o aplicativo</a>
     </div>
-    <figure class="frame"><img loading="lazy" src="img/central.jpg" alt="Central com o PC em 3D e mostradores de processador, placa de vídeo, memória, temperatura, ping e FPS" width="1280" height="809"></figure>
-  </article>
-
-  <article class="mod is-flip">
-    <div class="mod-text">
-      <h3>O alerta aparece na peça</h3>
-      <p>Driver de vídeo antigo, dispositivo com erro, disco cheio: cada alerta fica preso à peça a que se refere, com o que foi medido e o atalho para resolver.</p>
-    </div>
-    <figure class="frame"><img loading="lazy" src="img/diagnostico.jpg" alt="Um alerta aberto sobre o PC em 3D, com a placa-mãe destacada" width="1280" height="809"></figure>
-  </article>
-
-  <article class="mod">
-    <div class="mod-text">
-      <h3>Um plano para o FiveM PvP</h3>
-      <p>O aplicativo lê o seu PC e a sua última sessão e monta o plano: o que já está certo, o que ele liga e o que fica de fora, com o motivo de cada item. Você marca, aplica e ele confere. Geração de quadros fica fora do plano: em PvP vale o quadro renderizado.</p>
-    </div>
-    <figure class="frame"><img loading="lazy" src="img/fivem.jpg" alt="Aba FiveM com o plano Otimizar para FiveM PvP e cinco mostradores" width="1280" height="809"></figure>
-  </article>
-  <article class="mod">
-    <div class="mod-text">
-      <h3>Chaves que ligam de verdade</h3>
-      <p>No Frame Lab, baixa latência, limite de FPS, V-Sync e energia do driver NVIDIA, mais as opções de jogos do Windows. O aplicativo grava, lê de novo e só então mostra ligado. Onde o fabricante não dá comando, ele abre o lugar certo e não finge.</p>
-    </div>
-    <figure class="frame"><img loading="lazy" src="img/framelab.jpg" alt="Frame Lab com as tecnologias separadas por jogo, driver e Windows, e a chave do limite de FPS ligada" width="1280" height="809"></figure>
-  </article>
-
-  <article class="mod is-flip">
-    <div class="mod-text">
-      <h3>A conexão, sondagem por sondagem</h3>
-      <p>Tempo de resposta com histórico, distribuição e estabilidade. O ping mostrado é até um servidor de referência, e a tela diz isso em vez de fingir que é o ping do jogo.</p>
-    </div>
-    <figure class="frame"><img loading="lazy" src="img/rede.jpg" alt="Aba Rede com mostradores de ping, jitter e perda e o gráfico do tempo de resposta" width="1280" height="809"></figure>
-  </article>
-
-  <article class="mod">
-    <div class="mod-text">
-      <h3>Análise com nota e critérios</h3>
-      <p>Uma análise completa dá nota por categoria e mostra cada critério medido. O que não pôde ser medido aparece como não medido.</p>
-    </div>
-    <figure class="frame"><img loading="lazy" src="img/analise.jpg" alt="Aba Análise com a nota do computador, alertas e mostradores" width="1280" height="809"></figure>
-  </article>
+    <p class="hero-facts">Grátis para Windows 10 e 11. Versão <span data-version>0.62.0</span>.</p>
+  </div>
+  <button class="video-toggle" type="button" data-video-toggle aria-label="Pausar o vídeo">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-pause" d="M5 3h3v14H5zM12 3h3v14h-3z"/><path class="i-play" d="M6 3l11 7-11 7z"/></svg>
+  </button>
+  <a class="scroll-cue" href="#performance" aria-label="Rolar para a próxima seção"><span></span></a>
 </section>
 
-<section class="pledge">
-  <h2>Um clique, com conferência e volta</h2>
-  <ol class="steps">
-    <li><strong>Mostra antes.</strong> Antes de mudar qualquer coisa, a tela lista o que vai mudar.</li>
-    <li><strong>Confere depois.</strong> Aplica, lê de novo e só marca como feito o que o Windows confirmou.</li>
-    <li><strong>Desfaz.</strong> Cada alteração tem volta e fica guardada no histórico.</li>
+<!-- 2. Números que ganham vida: só conta, nenhum ganho inventado. -->
+<section class="perf" id="performance" data-progress>
+  <div class="perf-sticky">
+    <h2 class="perf-title"><span>Performance não é acaso.</span> <span>É configuração.</span></h2>
+    <figure class="ft">
+      <svg class="ft-graph" viewBox="0 0 1000 240" preserveAspectRatio="none" aria-hidden="true">
+        <g class="ft-grid"></g>
+        <path class="ft-line" d=""/>
+        <g class="ft-spikes"></g>
+      </svg>
+      <figcaption>Ilustração: o tempo de cada quadro. Os picos são as travadas que o FPS médio esconde e que o 1% low mostra.</figcaption>
+    </figure>
+    <div class="meters">
+      <article class="meter">
+        <h3>FPS</h3>
+        <svg class="gauge" viewBox="0 0 120 70" aria-hidden="true"><path class="g-track" d="M10 64a50 50 0 0 1 100 0"/><path class="g-fill" d="M10 64a50 50 0 0 1 100 0"/><line class="g-needle" x1="60" y1="64" x2="60" y2="22"/></svg>
+        <p>Quadros por segundo do jogo aberto, lidos a cada segundo.</p>
+      </article>
+      <article class="meter">
+        <h3>1% low</h3>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p>A média dos 1% quadros mais lentos. É ela que mostra as quedas.</p>
+      </article>
+      <article class="meter">
+        <h3>Frame time</h3>
+        <dl class="facts-grid">
+          <div><dt>60 FPS</dt><dd><b data-count="16.7" data-decimals="1">16,7</b> ms</dd></div>
+          <div><dt>144 FPS</dt><dd><b data-count="6.9" data-decimals="1">6,9</b> ms</dd></div>
+          <div><dt>240 FPS</dt><dd><b data-count="4.2" data-decimals="1">4,2</b> ms</dd></div>
+        </dl>
+        <p>Quanto tempo cada quadro fica na tela. É só a conta: 1000 dividido pelo FPS.</p>
+      </article>
+      <article class="meter">
+        <h3>Input response</h3>
+        <dl class="facts-grid">
+          <div><dt>125 Hz</dt><dd><b data-count="8" data-decimals="0">8</b> ms</dd></div>
+          <div><dt>500 Hz</dt><dd><b data-count="2" data-decimals="0">2</b> ms</dd></div>
+          <div><dt>1000 Hz</dt><dd><b data-count="1" data-decimals="0">1</b> ms</dd></div>
+        </dl>
+        <p>De quanto em quanto tempo o mouse manda a posição. O app lê a taxa do seu.</p>
+      </article>
+    </div>
+    <p class="perf-foot">O PLF Hub mede o seu PC antes e depois. Nenhum número aqui é promessa: o resultado que vale é o da sua máquina.</p>
+  </div>
+</section>
+
+<!-- 3. Um clique: a gravação real do app, com a reação ao clique por cima. -->
+<section class="oneclick" id="um-clique">
+  <div class="sec-head">
+    <h2>Um clique muda tudo.</h2>
+    <p>O app de verdade: a Central, o PC em 3D, a placa de vídeo aberta e o botão Otimizar meu PC. Antes de mexer em qualquer coisa, ele mostra a lista e pede a sua autorização.</p>
+  </div>
+  <div class="device-wrap" data-progress="enter">
+    <div class="device">
+      <video class="oc-video" muted playsinline preload="none" aria-label="Demonstração gravada do aplicativo: navegação até a Central, o PC em 3D, o clique em Otimizar meu PC e a lista de mudanças para autorizar"
+        poster="img/w/oneclick-poster-1280.webp" data-src="media/oneclick.mp4" data-lazy-video data-oneclick></video>
+      <div class="burst" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        <div class="burst-glow"></div>
+      </div>
+      <p class="burst-msg" aria-hidden="true">Um clique.<br>Seu PC preparado para mais.</p>
+      <p class="auth-chip" aria-hidden="true">Você confere a lista e autoriza</p>
+    </div>
+  </div>
+  <ol class="oc-steps">
+    <li><b>Mostra antes.</b> A tela lista cada mudança e o motivo.</li>
+    <li><b>Você autoriza.</b> Nada muda sem o seu clique.</li>
+    <li><b>Confere depois.</b> Lê de novo e só marca como feito o que o Windows confirmou.</li>
+    <li><b>Desfaz.</b> Cada mudança guarda o valor de antes.</li>
   </ol>
-  <p class="wont">O que ele não faz: não desliga antivírus, firewall nem atualizações do Windows; não altera arquivos do FiveM, não lê a memória do jogo e não injeta nada.</p>
+  <div class="cta-row">
+    <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
+    <p>Grátis. O um clique faz parte do FREE.</p>
+  </div>
 </section>
 
-<section id="planos" class="plans">
-  <h2>FREE e PRO</h2>
-  <p class="plans-lead">O FREE resolve o computador. O PRO é o kit competitivo do FiveM.</p>
-  <div class="plan-heads">
-    <div class="plan">
+<!-- 4. Explorar: uma tela grande que muda com a categoria. -->
+<section class="explore" id="explorar">
+  <div class="sec-head">
+    <h2>Explore o PLF Hub.</h2>
+    <p>Quatro jeitos de olhar o mesmo PC. Escolha um.</p>
+  </div>
+  <div class="tabs explore-tabs" role="tablist" aria-label="Categorias do aplicativo">
+    <button role="tab" id="t-pc" aria-controls="p-pc" aria-selected="true">PC Performance</button>
+    <button role="tab" id="t-game" aria-controls="p-game" aria-selected="false" tabindex="-1">Gaming</button>
+    <button role="tab" id="t-input" aria-controls="p-input" aria-selected="false" tabindex="-1">Input Performance</button>
+    <button role="tab" id="t-3d" aria-controls="p-3d" aria-selected="false" tabindex="-1">Hardware 3D</button>
+  </div>
+  <div class="explore-stage">
+    <div class="panel" role="tabpanel" id="p-pc" aria-labelledby="t-pc">
+      <div class="shot-stack">
+        <img class="shot-main" src="img/w/flow-1600.webp" srcset="img/w/flow-800.webp 800w, img/w/flow-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Otimizar meu PC: 18 mudanças prontas, com a escolha entre Jogos, Dia a dia e Criação e o botão Autorizar e otimizar">
+        <img class="shot-float f1" src="img/w/health-800.webp" srcset="img/w/health-800.webp 800w, img/w/health-1200.webp 1200w" sizes="30vw" width="1200" height="211" loading="lazy" decoding="async" alt="Corrigir problemas: o veredito do Windows e dos drivers">
+        <img class="shot-float f2" src="img/w/space-800.webp" srcset="img/w/space-800.webp 800w, img/w/space-1200.webp 1200w" sizes="30vw" width="1200" height="211" loading="lazy" decoding="async" alt="Liberar espaço: 6,3 GB podem sair com segurança">
+      </div>
+      <div class="panel-text">
+        <h3>Otimização inteligente, correção de problemas e manutenção.</h3>
+        <ul>
+          <li><b>Otimizar meu PC.</b> Escolhe pelo seu uso (Jogos, Dia a dia ou Criação) e mostra cada mudança antes.</li>
+          <li><b>Corrigir problemas.</b> Windows, drivers e o que mudou no PC nos últimos 7 dias.</li>
+          <li><b>Liberar espaço.</b> Mostra o que pode sair com segurança antes de apagar.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-game" aria-labelledby="t-game" hidden>
+      <div class="shot-stack">
+        <img class="shot-main" src="img/w/fivem-1600.webp" srcset="img/w/fivem-800.webp 800w, img/w/fivem-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Tela do FiveM com o veredito e os mostradores de FPS e 1% low">
+        <img class="shot-float f1 wide" src="img/w/framelab-800.webp" srcset="img/w/framelab-800.webp 800w, img/w/framelab-1600.webp 1600w" sizes="34vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Frame Lab com limite de FPS, baixa latência e V-Sync">
+      </div>
+      <div class="panel-text">
+        <h3>FPS, estabilidade, FiveM e perfis de jogos.</h3>
+        <ul>
+          <li><b>FiveM.</b> Veredito, gráficos sugeridos para a sua placa e o seu monitor, e limpeza do cache <span class="pro">PRO</span>.</li>
+          <li><b>Frame Lab.</b> Limite de FPS, baixa latência, V-Sync e energia do driver NVIDIA, gravados e lidos de volta.</li>
+          <li><b>Perfis e Auto Pilot.</b> FiveM Competitive, Maximum FPS e Low Latency <span class="pro">PRO</span>. O Auto Pilot troca sozinho quando o jogo abre.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-input" aria-labelledby="t-input" hidden>
+      <div class="shot-stack">
+        <img class="shot-main" src="img/w/mouse-1600.webp" srcset="img/w/mouse-800.webp 800w, img/w/mouse-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Mouse e teclado: o Mouse Fix com Mira 1:1, Ponteiro no 1:1, Modo de Jogo e gravação em segundo plano">
+      </div>
+      <div class="panel-text">
+        <h3>Mouse, teclado e responsividade.</h3>
+        <ul>
+          <li><b>Mouse Fix.</b> Mira 1:1 sem a aceleração do Windows e ponteiro no padrão.</li>
+          <li><b>Teclado.</b> Repetição rápida e os atalhos de acessibilidade fora do caminho no jogo.</li>
+          <li><b>Seus aparelhos.</b> Identifica mouse, teclado e headset, e lê taxa e bateria quando o aparelho informa.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-3d" aria-labelledby="t-3d" hidden>
+      <div class="shot-stack">
+        <video class="shot-main" muted loop playsinline preload="none" width="1280" height="810" poster="img/w/hw3d-poster-1280.webp" data-src="media/hw3d.mp4" data-lazy-video aria-label="O PC em 3D girando, a placa de vídeo aberta e a vista Explodida"></video>
+      </div>
+      <div class="panel-text">
+        <h3>Os componentes do seu computador em 3D.</h3>
+        <ul>
+          <li><b>Montado como o seu.</b> Gire, aproxime e abra a vista Explodida.</li>
+          <li><b>Clique na peça.</b> Leituras ao vivo e os alertas presos a ela.</li>
+          <li><b>Notebook é notebook.</b> O app reconhece e desenha o seu formato.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <p class="note">Telas reais do aplicativo com um PC de exemplo.</p>
+  <div class="cta-row">
+    <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
+    <a class="btn btn-line btn-xl" href="#planos">Ver os planos</a>
+  </div>
+</section>
+
+<!-- 5. Antes e depois: duas telas reais do mesmo PC de exemplo. -->
+<section class="compare" id="antes-depois">
+  <div class="sec-head">
+    <h2>Antes e depois.</h2>
+    <p>O mesmo PC de exemplo, antes e depois de seguir três correções que o app aponta. Arraste a divisória.</p>
+  </div>
+  <div class="tabs compare-tabs" role="tablist" aria-label="Comparações">
+    <button role="tab" aria-selected="true" data-ba="setup">Monitor</button>
+    <button role="tab" aria-selected="false" tabindex="-1" data-ba="mouse">Mouse</button>
+    <button role="tab" aria-selected="false" tabindex="-1" data-ba="diag">Diagnóstico</button>
+  </div>
+  <figure class="ba" style="--x: 64%; --ratio: 1600 / 912">
+    <img class="ba-after" src="img/w/setup-depois-1600.webp" srcset="img/w/setup-depois-800.webp 800w, img/w/setup-depois-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="912" loading="lazy" decoding="async" alt="Depois: Meu Setup com o monitor a 144 Hz">
+    <div class="ba-before"><img src="img/w/setup-antes-1600.webp" srcset="img/w/setup-antes-800.webp 800w, img/w/setup-antes-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="912" loading="lazy" decoding="async" alt="Antes: Meu Setup com o monitor a 60 Hz"></div>
+    <span class="ba-tag ba-tag-l" aria-hidden="true">Antes</span>
+    <span class="ba-tag ba-tag-r" aria-hidden="true">Depois</span>
+    <span class="ba-handle" aria-hidden="true"></span>
+    <input class="ba-range" type="range" min="0" max="100" value="64" aria-label="Divisória entre antes e depois">
+  </figure>
+  <p class="ba-caption" data-ba-caption>Antes: monitor de 144 Hz rodando a 60 Hz. Depois: na frequência máxima. O app aponta e leva você ao ajuste do Windows.</p>
+  <p class="note">Comparação de telas, não medição de FPS. Ganho de desempenho só vale medido no seu PC e em condições iguais: é o que a prova de antes e depois do app faz.</p>
+</section>
+
+<!-- 6. De entrada a topo de linha. -->
+<section class="tiers" id="pcs">
+  <div class="sec-head">
+    <h2>Não importa seu PC.<br>Importa o que ele pode entregar.</h2>
+    <p>O app lê o hardware que você tem e começa pelo que pesa nele.</p>
+  </div>
+  <div class="tabs tier-tabs" role="tablist" aria-label="Tipos de PC">
+    <button role="tab" id="t-low" aria-controls="p-low" aria-selected="true">
+      <svg viewBox="0 0 60 80" aria-hidden="true"><rect x="16" y="26" width="28" height="48" rx="2"/><circle cx="30" cy="46" r="7"/><path d="M20 66h20"/></svg>
+      Low-end
+    </button>
+    <button role="tab" id="t-mid" aria-controls="p-mid" aria-selected="false" tabindex="-1">
+      <svg viewBox="0 0 60 80" aria-hidden="true"><rect x="12" y="14" width="36" height="60" rx="2"/><circle cx="30" cy="32" r="8"/><circle cx="30" cy="54" r="8"/></svg>
+      Mid-range
+    </button>
+    <button role="tab" id="t-high" aria-controls="p-high" aria-selected="false" tabindex="-1">
+      <svg viewBox="0 0 60 80" aria-hidden="true"><rect x="8" y="4" width="44" height="72" rx="2"/><circle cx="40" cy="20" r="7"/><circle cx="40" cy="40" r="7"/><circle cx="40" cy="60" r="7"/><path d="M14 44h18v6H14z"/></svg>
+      High-end
+    </button>
+  </div>
+  <div class="tier-panels">
+    <div class="tier" role="tabpanel" id="p-low" aria-labelledby="t-low">
+      <h3>PC de entrada ou vídeo integrado</h3>
+      <ul>
+        <li>O Auto Pilot reconhece e entra no modo Low-End Gaming quando o jogo abre.</li>
+        <li>Aponta memória cheia e disco do sistema quase cheio.</li>
+        <li>Liberar espaço mostra o que pode sair com segurança.</li>
+      </ul>
+    </div>
+    <div class="tier" role="tabpanel" id="p-mid" aria-labelledby="t-mid" hidden>
+      <h3>O PC da maioria</h3>
+      <ul>
+        <li>Um clique pelo seu uso: Jogos, Dia a dia ou Criação.</li>
+        <li>Driver de vídeo antigo e monitor abaixo da frequência máxima viram alerta.</li>
+        <li>Gráficos do FiveM sugeridos pela memória da placa de vídeo e pelo monitor.</li>
+      </ul>
+    </div>
+    <div class="tier" role="tabpanel" id="p-high" aria-labelledby="t-high" hidden>
+      <h3>Topo de linha</h3>
+      <ul>
+        <li>Avisa quando a memória roda abaixo da velocidade de fábrica (XMP ou EXPO desligado).</li>
+        <li>Lê a taxa do mouse e avisa se ela está em 250 Hz ou menos.</li>
+        <li>Frame Lab: limite de FPS e baixa latência, com leitura de volta do driver.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">O app não faz um PC rodar o que o hardware não aguenta. Ele mostra o que o seu entrega e o que está segurando.</p>
+</section>
+
+<!-- 7. Mouse, teclado e input. -->
+<section class="input" id="input" data-progress>
+  <div class="input-sticky">
+    <div class="input-scene" aria-hidden="true">
+      <svg class="mouse-art" viewBox="0 0 200 300">
+        <path class="m-body" d="M100 18c-44 0-70 36-70 92v74c0 62 32 98 70 98s70-36 70-98v-74c0-56-26-92-70-92z"/>
+        <path class="m-split" d="M100 18v96M30 114h140"/>
+        <rect class="m-wheel" x="93" y="54" width="14" height="34" rx="7"/>
+        <path class="m-glow" d="M46 236c14 30 34 42 54 42s40-12 54-42"/>
+      </svg>
+      <div class="pulse-rows">
+        <div class="pulse-row" style="--gap: 8"><span>125 Hz</span><div class="pulse-track"><i></i></div></div>
+        <div class="pulse-row" style="--gap: 1"><span>1000 Hz</span><div class="pulse-track"><i></i></div></div>
+      </div>
+      <div class="keys">
+        <i></i><i></i><i class="k-w"></i><i></i><i></i><i></i>
+        <i></i><i class="k-a"></i><i class="k-s"></i><i class="k-d"></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+        <i class="k-space"></i>
+      </div>
+    </div>
+    <div class="input-copy">
+      <h2>Cada milissegundo importa.</h2>
+      <ul>
+        <li><b>Mira 1:1.</b> Desliga a aceleração do Windows: o mouse responde direto.</li>
+        <li><b>Taxa do mouse.</b> O app lê os Hz que o aparelho informa e avisa se está baixa. Não troca sozinho para a maior.</li>
+        <li><b>Teclado.</b> Repetição rápida e sem a janela de teclas de aderência no meio da partida.</li>
+        <li><b>Sem fio.</b> Bateria e conexão dos aparelhos que informam esses dados.</li>
+      </ul>
+      <p class="note">O app ajusta o Windows e confere seus aparelhos. Não mexe na mira por você: para treinar, tem o Aim Trainer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Jogos. -->
+<section class="games" id="jogos">
+  <div class="games-hero">
+    <video class="games-video" muted loop playsinline preload="none" aria-hidden="true" poster="img/w/fivem-poster-1280.webp" data-src="media/fivem.mp4" data-lazy-video></video>
+    <div class="games-shade"></div>
+    <h2>Prepare seu PC para o próximo nível.</h2>
+  </div>
+  <div class="games-grid">
+    <article class="game game-main">
+      <h3>FiveM</h3>
+      <p>Onde o PLF Hub nasceu. Tela própria com veredito, gráficos sugeridos para o seu hardware, limpeza do cache, perfil FiveM Competitive e medição de FPS e 1% low na partida. Cache, perfil e medição fazem parte do PRO.</p>
+    </article>
+    <article class="game">
+      <h3>GTA V</h3>
+      <p>Reconhecido pela instalação. Frame Lab e medição de FPS <span class="pro">PRO</span> no jogo aberto.</p>
+    </article>
+    <article class="game">
+      <h3>Valorant</h3>
+      <p>O Auto Pilot entra no modo competitivo quando ele abre.</p>
+    </article>
+    <article class="game">
+      <h3>CS2</h3>
+      <p>O Auto Pilot entra no modo competitivo quando ele abre.</p>
+    </article>
+    <article class="game">
+      <h3>Fortnite</h3>
+      <p>O Auto Pilot entra no modo competitivo quando ele abre.</p>
+    </article>
+  </div>
+  <p class="note">Gameplay de FiveM enviado pela PLF. Os nomes dos jogos só indicam compatibilidade: não há parceria com os estúdios. O app não altera arquivos dos jogos, não lê a memória deles e não injeta nada.</p>
+</section>
+
+<!-- 9. Por dentro: a placa-mãe acende peça por peça com a rolagem. -->
+<section class="inside" id="dentro" data-progress data-steps="6">
+  <div class="inside-sticky">
+    <div class="inside-copy">
+      <h2>Por dentro do PLF Hub.</h2>
+      <ol class="inside-list">
+        <li data-step="0"><b>CPU</b> Uso por núcleo, frequência agora e o plano de energia. Marca o possível gargalo.</li>
+        <li data-step="1"><b>GPU</b> Driver com versão e data, temperatura, memória de vídeo e as chaves do driver.</li>
+        <li data-step="2"><b>RAM</b> Velocidade de fábrica contra a velocidade em uso, canais e quanto o jogo ocupa.</li>
+        <li data-step="3"><b>SSD</b> Espaço livre e o que pode sair com segurança.</li>
+        <li data-step="4"><b>Monitor</b> Frequência em uso contra a máxima, resolução e HDR.</li>
+        <li data-step="5"><b>Input</b> Mouse e teclado identificados, taxa do mouse e aceleração do Windows.</li>
+      </ol>
+    </div>
+    <div class="board-view" aria-hidden="true">
+      <div class="board">
+        <div class="part p-io" data-part="4"><span>Monitor</span></div>
+        <div class="part p-usb" data-part="5"><span>Input</span></div>
+        <div class="part p-cpu" data-part="0"><span>CPU</span></div>
+        <div class="part p-ram" data-part="2"><i></i><i></i><i></i><i></i><span>RAM</span></div>
+        <div class="part p-ssd" data-part="3"><span>SSD</span></div>
+        <div class="part p-gpu" data-part="1"><span>GPU</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Planos. Preço vem de config.json; a compra só abre quando o fluxo real existir. -->
+<section class="plans" id="planos">
+  <div class="sec-head">
+    <h2>FREE para começar.<br>PRO para competir.</h2>
+    <p>O FREE resolve o computador. O PRO é o kit competitivo do FiveM.</p>
+  </div>
+  <div class="plan-grid">
+    <article class="plan">
       <h3>FREE</h3>
       <p class="price">R$ 0</p>
-      <p class="plan-note">Sem cadastro e sem prazo.</p>
-      <a class="cta" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.28.0_x64-setup.exe">Baixar grátis</a>
-    </div>
-    <div class="plan is-pro">
+      <p class="plan-sub">Sem cadastro e sem prazo.</p>
+      <ul>
+        <li>Central com o PC em 3D e leituras ao vivo</li>
+        <li>Otimizar meu PC e Otimizar para jogos, com desfazer</li>
+        <li>Corrigir problemas, drivers e Liberar espaço</li>
+        <li>Diagnóstico com nota e alertas</li>
+        <li>Meu Setup, Mouse e teclado com ajustes um a um</li>
+        <li>Rede ao vivo e Aim Trainer</li>
+        <li>Histórico, O que mudou e Restaurar o original</li>
+      </ul>
+      <a class="btn btn-line" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a>
+    </article>
+    <article class="plan plan-pro">
+      <p class="plan-flag">Recomendado para FiveM PvP</p>
       <h3>PRO</h3>
       <p class="price" data-price>Em breve</p>
-      <p class="plan-note">Pagamento único, sem mensalidade. <span data-sale>A venda ainda não abriu.</span></p>
-      <a class="ghost" href="#duvidas">Como funciona a licença</a>
-    </div>
+      <p class="plan-sub">Pagamento único, sem mensalidade.</p>
+      <p class="plan-plus">Tudo do FREE, mais:</p>
+      <ul>
+        <li>Perfis prontos: FiveM Competitive, Maximum FPS, Low Latency e outros</li>
+        <li>Pacotes de um clique: FPS Boost, Reduzir stuttering, Reduzir input lag e Mouse Fix</li>
+        <li>Medição de FPS, PLF Overlay e a prova de antes e depois com FPS</li>
+        <li>Ferramentas de rede: Network Boost, DNS, rota e comparar servidores</li>
+        <li>Limpeza do cache do FiveM</li>
+      </ul>
+      <a class="btn" data-buy href="#download" aria-disabled="true">Venda abre em breve</a>
+      <p class="plan-sale" data-sale>A venda ainda não abriu. O FREE já funciona completo.</p>
+    </article>
   </div>
-  <table class="matrix">
-    <thead><tr><th scope="col">Função</th><th scope="col">FREE</th><th scope="col">PRO</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">PC em 3D, Meu Setup e Dispositivos</th><td class="y">sim</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Análise completa, alertas e verificação de drivers</th><td class="y">sim</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Rede ao vivo e benchmark</th><td class="y">sim</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Otimizar meu PC em um clique</th><td class="y">sim</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Ajustes um a um e limpezas básicas</th><td class="y">sim</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Frame Lab: catálogo de tecnologias e o que o seu PC atende</th><td class="y">sim</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Aim Trainer</th><td class="y">sim</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Histórico, desfazer e restaurar</th><td class="y">sim</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Perfis prontos (FiveM Competitive, Maximum FPS, Low Latency e outros)</th><td class="n">não</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Pacotes de um clique do FiveM (FPS Boost, Reduzir stuttering, Reduzir input lag, Mouse Fix)</th><td class="n">não</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Medição de FPS e overlay no jogo</th><td class="n">não</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Ferramentas de rede (Network Boost, DNS, rota, comparar servidores)</th><td class="n">não</td><td class="y">sim</td></tr>
-      <tr><th scope="row">Limpeza do cache do FiveM</th><td class="n">não</td><td class="y">sim</td></tr>
-    </tbody>
-  </table>
-  <p class="plans-foot">Quem já tem uma KEY ativa pelo aplicativo, em Conta e licença. A venda abre em breve.</p>
+  <ol class="activate">
+    <li><b>Baixe e instale.</b> O app começa no FREE.</li>
+    <li><b>Compre o PRO.</b> Quando a venda abrir, pelo botão acima.</li>
+    <li><b>Ative a KEY.</b> A licença só é liberada depois que o pagamento é aprovado. Você ativa no app, em Conta e licença.</li>
+  </ol>
 </section>
 
-<section id="download" class="download">
-  <div>
-    <h2>Download</h2>
-    <p class="dl-version">Versão <span data-version>0.28.0</span> para Windows</p>
-    <a class="cta" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.28.0_x64-setup.exe">Baixar o instalador (6,8 MB)</a>
+<!-- 11. Download e requisitos. -->
+<section class="download" id="download">
+  <div class="dl-main">
+    <h2>Baixe o PLF Hub.</h2>
+    <p>Versão <span data-version>0.62.0</span> para Windows. Instalador de cerca de 7 MB.</p>
+    <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
   </div>
   <dl class="reqs">
-    <dt>Sistema</dt><dd>Windows 10 ou 11, de 64 bits.</dd>
-    <dt>Instalação</dt><dd>Só na sua conta do Windows, sem pedir administrador. Se faltar o WebView2 da Microsoft, o instalador baixa.</dd>
-    <dt>Aviso do Windows</dt><dd>O Windows pode mostrar "editor desconhecido": o instalador ainda não tem certificado de assinatura de código.</dd>
-    <dt>Atualizações</dt><dd>O próprio aplicativo avisa, baixa e confere a assinatura antes de instalar.</dd>
+    <div><dt>Sistema</dt><dd>Windows 10 ou 11, de 64 bits.</dd></div>
+    <div><dt>Instalação</dt><dd>Só na sua conta do Windows, sem pedir administrador. Se faltar o WebView2 da Microsoft, o instalador baixa.</dd></div>
+    <div><dt>Aviso do Windows</dt><dd>O Windows pode mostrar "editor desconhecido": o instalador ainda não tem certificado de assinatura de código.</dd></div>
+    <div><dt>Atualizações</dt><dd>O próprio app avisa, baixa e confere a assinatura antes de instalar.</dd></div>
   </dl>
 </section>
 
-<section id="duvidas" class="faq">
-  <h2>Dúvidas</h2>
-  <details><summary>Usar o aplicativo pode dar problema no FiveM?</summary><p>O aplicativo não altera arquivos do FiveM, não lê a memória do jogo e não injeta código. Os ajustes são do Windows e dos seus dispositivos, e cada um pode ser desfeito.</p></details>
-  <details><summary>Vai aumentar o meu FPS?</summary><p>Depende do seu computador. O aplicativo não promete um número: ele mede antes e depois para você ver o que mudou na sua máquina.</p></details>
-  <details><summary>Dá para voltar ao que era?</summary><p>Sim. Cada alteração tem o próprio desfazer, e "Restaurar o original" devolve tudo o que o aplicativo mudou.</p></details>
-  <details><summary>Como funciona a licença do PRO?</summary><p>Você recebe uma KEY e ativa dentro do aplicativo, em Conta e licença. Ela vale para um computador; para trocar de PC, remova no antigo e ative no novo. Sem internet, a licença continua valendo por até 7 dias.</p></details>
-  <details><summary>Quanto custa o PRO?</summary><p><span data-price>Em breve</span>, em pagamento único, sem mensalidade. A venda ainda não abriu.</p></details>
+<!-- 12. Dúvidas. -->
+<section class="faq" id="duvidas">
+  <h2>Dúvidas.</h2>
+  <details><summary>Vai aumentar o meu FPS?</summary><p>Depende do seu computador. O app não promete número: ele mede antes e depois para você ver o que mudou na sua máquina.</p></details>
+  <details><summary>Usar o app pode dar problema no FiveM?</summary><p>O app não altera arquivos do FiveM, não lê a memória do jogo e não injeta código. Os ajustes são do Windows e dos seus dispositivos, e cada um pode ser desfeito.</p></details>
+  <details><summary>Ele desliga antivírus ou atualizações?</summary><p>Não. Defender, Firewall e Windows Update ficam como estão. O app também não mexe em BIOS, firmware nem nos sistemas de segurança do Windows.</p></details>
+  <details><summary>Dá para voltar ao que era?</summary><p>Sim. Cada mudança tem o próprio desfazer, e Restaurar o original devolve tudo o que o app mudou.</p></details>
+  <details><summary>Ter o PLF Hub prova que meu PC está limpo?</summary><p>Não. O PLF Hub é um app de desempenho, não um anti-cheat, e instalar ele não comprova nada sobre o computador.</p></details>
+  <details><summary>Como funciona a licença do PRO?</summary><p>Você ativa a KEY dentro do app, em Conta e licença. Ela vale para um computador; para trocar de PC, remova no antigo e ative no novo. Sem internet, a licença continua valendo por até 7 dias.</p></details>
+  <details><summary>Quanto custa o PRO?</summary><p><span data-price>Em breve</span>, em pagamento único, sem mensalidade. <span data-sale>A venda ainda não abriu.</span></p></details>
   <details><summary>Quais dados saem do meu PC?</summary><p>Para a licença, só um resumo embaralhado de cinco identificadores do computador, nunca o número de série. As leituras de desempenho ficam no seu PC.</p></details>
-  <details><summary>Funciona em notebook?</summary><p>Sim. O aplicativo reconhece notebooks e desenha um notebook no lugar do gabinete.</p></details>
+  <details><summary>Funciona em notebook?</summary><p>Sim. O app reconhece notebooks, desenha um notebook no lugar do gabinete e tem um modo para quando está na bateria.</p></details>
+</section>
+
+<!-- 13. Encerramento: o monitor em 3D se aproxima e a Central aparece na tela. -->
+<section class="final" id="final" data-progress>
+  <div class="final-sticky">
+    <div class="rig" aria-hidden="true">
+      <div class="rig-tower"><i></i><i></i><i></i></div>
+      <div class="rig-monitor">
+        <div class="rig-screen"><img src="img/w/central-1600.webp" srcset="img/w/central-800.webp 800w, img/w/central-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 70vw" width="1600" height="1013" loading="lazy" decoding="async" alt=""></div>
+      </div>
+      <div class="rig-stand"></div>
+      <div class="rig-desk"></div>
+    </div>
+    <div class="final-copy">
+      <h2>Seu PC. Seu desempenho. Seu controle.</h2>
+      <p>Descubra o potencial do seu computador com o PLF Performance Hub.</p>
+      <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Quero meu PLF Hub</a>
+    </div>
+  </div>
 </section>
 
 </main>
 
 <footer class="foot">
-  <p><strong>PLF Performance Hub</strong> é um produto da Pro League, a mesma equipe do servidor PLF PVP.</p>
-  <nav aria-label="PLF PVP">
-    <a href="https://plfpvp.com.br/">plfpvp.com.br</a>
-    <a href="https://discord.gg/plfpvp">Discord</a>
-    <a href="https://proleague.com.br/?ref=site">Loja</a>
-  </nav>
-  <p class="legal">© PLF PVP. Não é afiliado à Rockstar Games, à Take-Two nem à Cfx.re.</p>
+  <p class="foot-tag">Take control. Unlock your performance.</p>
+  <div class="foot-row">
+    <a class="brand" href="#topo" aria-label="PLF Performance Hub, voltar ao início"><img src="img/simbolo.svg" alt="" width="28" height="28"><span>Performance<br>Hub</span></a>
+    <p>Um produto da Pro League, a mesma equipe do servidor PLF PVP.</p>
+    <nav aria-label="PLF PVP">
+      <a href="https://plfpvp.com.br/">plfpvp.com.br</a>
+      <a href="https://discord.gg/plfpvp">Discord</a>
+      <a href="https://proleague.com.br/?ref=site">Loja</a>
+    </nav>
+  </div>
+  <p class="legal">© PLF PVP. Não é afiliado à Rockstar Games, Take-Two, Cfx.re, Riot Games, Valve ou Epic Games.</p>
 </footer>
 
-<script src="site.js"></script>
+<script src="site.js" defer></script>
 </body>
 </html>

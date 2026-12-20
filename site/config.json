@@ -1,3 +1,3 @@
 {
-  "pro": { "price_brl": 19.9, "sale_open": false }
+  "pro": { "price_brl": 19.9, "sale_open": false, "checkout_url": "" }
 }
