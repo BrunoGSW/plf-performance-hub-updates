@@ -1,11 +1,11 @@
 {
-  "notes": "Teste do mouse pelo Raw Input, diagnóstico com Corrigir, mouse no Windows e prévia de curvas.",
+  "notes": "Perfis de mouse por jogo com troca automática, Raw Accel pela ferramenta oficial, Angle Snap na prévia e iniciar com o Windows.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZoMzBpTUpXWGw2KzJmcXcxd1BhWVlDUTNEektnaEs0M1ZqRm1wZnJNbEZoeTJrV1J6Uy80NzJNQnpFVXVMeXJBR0w0MGpUUjE2c1ZHN2xkRDhjWVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM0NTU4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjY1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjUuMAoxaXdiaFAxQWl2YytFQkcyWjBGejVaWFp5aEhJaVlrcjRtRk1HbDdxTU8zZzk3a3JZU3JlRlpWNXM3MlhTVktsWU1mZXRzVkVveEVzZ0dxZkRtYjZBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.65.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC9KNjZ1b0Nicnk5VWlqbFRLK2NLUzhDMmhZK0VSTnBYK29CWUltKzE4VjFyU0ZZMUFsSTAyenpIdUZPZkFnbUdneWt4cG8wQlA1cUdMVWdVdkRsK3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM1NjA3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjY2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjYuMApwQ1BZb281b0lINGFNRlFWaXBYdGlVUlZVa0cyamZrSmpyZjl2M3Y3cENrMExVVDJzT1lVcnBsRmdGZmhUblFGcW1aRFhmRHp6cFpNRGhoS05udmVBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.66.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-20T02:42:39Z",
-  "version": "0.65.0"
+  "pub_date": "2026-12-20T03:00:07Z",
+  "version": "0.66.0"
 }
