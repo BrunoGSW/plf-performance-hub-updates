@@ -1,11 +1,11 @@
 {
-  "notes": "0.62.0: USB sempre acordado e energia no máximo o tempo todo saíram de todos os perfis, painéis e botões automáticos (regra da Microsoft e do Auto Pilot). Continuam disponíveis um a um, com aviso.",
+  "notes": "Etapa 1 do controle avançado: Windows para jogos, gerenciador de inicialização e assistente do driver NVIDIA.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDRaeGxOMmkrKy94Y2RvNDZwY0U3TzlJQ0FabFVvOE1FS3VMaEJXMjFWbjk3b2orSWxONldLUHo0ZElqaCtFVkEvdHlqSTdmYk9QTmxDWU13QmJwQkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI2Njg5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjIuMAprdDRwL2toaEZqd21RcUhjbkxwNlpLR3M1NEZibktscTczWStTN0F6ZjJ0OXVGWkFtWlI3NTZySFBZUmZ1SkRuc3p1WWEwdmJNK1FXWFBoRlhKaURCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.62.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJxRVNiSmhEaXF3YzJXL1c1eXdyUVltNjNOL2l4aTVJTlpFVXI0OXhTYmV5d25xYXU5YUFxeTFGcCtzYm03OUVCMGlqZjR1VnI2UFFObGUyQzFvV3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMyMzY3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjYzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjMuMApaUWthcTNhZUNNS1Znbk5KVmNOTEdNVmp2dlB5WWJRNVIyQjVoZ1orNXZIMHprOExXYWplVHRkQ293anRMMkFnUWlURTZoeDFVTjUvaGVqbjBXcytBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.63.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-20T00:31:31Z",
-  "version": "0.62.0"
+  "pub_date": "2026-12-20T02:06:07Z",
+  "version": "0.63.0"
 }
