@@ -1,11 +1,11 @@
 {
-  "notes": "Sensores mais leves: leitura mantida aberta em vez de reabrir a cada 2 s.",
+  "notes": "Abertura mais leve, menos memória minimizado, diário de falhas, disco nas travadas e comparação da última partida.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHpLYjFDU05CWlZKYjh3ZSs5eTFiSktDbmZOdyswYituRksvUTc5SkQ3Z3g2dVVZamd5bG1MWW5sR1JCWEZidmhvY2luR0VLd05FeFVIOSs0S3F6QlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM5MzA2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjY2LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjYuMgpHS3FxNEkrNWRvdjI4VHZvdno5dllMTVI4SGludFhVeDd3aUVUMWQ4RUZLeitteFNhSy85OTdPbDlMLzNXUk9PSUJkdUloZFhsVk1sbWlCMURlbkZCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.66.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDJ6dWYwNWRJRlNCakRWMmd5ZUxOV0x2cVV2LzVuRjAwVGtOOWZxeFY1S1ZWZEdTeU1WTlVqbHRROHFHMnJuZjhFMG5Od01CeEY5T1QwSEZXV0JMeUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUxMzY1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjY3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjcuMAo0bUZnSkV1bWcvUDQ4alZwcVFGeFJSeGsyVENHenVtWTFFSS9zQXVhUGpCR1M0REo1S290eEpleEVYa0E0SXZaTTdWejF0Rm44cmlicGpGRWxYRG9EUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.67.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-20T04:01:46Z",
-  "version": "0.66.2"
+  "pub_date": "2026-12-23T18:42:46Z",
+  "version": "0.67.0"
 }
