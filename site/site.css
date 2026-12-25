@@ -253,6 +253,11 @@ section { position: relative; }
 .game-main h3 { font-size: clamp(2rem, 3.4vw, 3rem); font-weight: 800; font-stretch: 64%; text-transform: uppercase; }
 .game-main p { font-size: 1.05rem; }
 
+/* 8b. Jogar pelo celular. */
+.mobile-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 60px; padding: clamp(50px, 8vh, 90px) var(--pad); background: linear-gradient(100deg, var(--red-deep), #000 75%); border-block: 1px solid var(--line); }
+.mobile-band h2 { max-width: 15ch; font-size: clamp(2.2rem, 5vw, 4.2rem); }
+.mobile-band p { margin-top: 14px; max-width: 52ch; color: var(--text-2); }
+
 /* 9. Por dentro: placa-mãe em 3D feita só com CSS. */
 .inside { height: 320vh; --p: 0; background: radial-gradient(50% 45% at 70% 50%, rgba(240, 29, 37, 0.12), transparent 70%); }
 .inside-sticky { position: sticky; top: 0; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(20px, 4vw, 60px); align-items: center; min-height: 100svh; padding: calc(var(--bar) + 10px) var(--pad) 30px; overflow: hidden; }

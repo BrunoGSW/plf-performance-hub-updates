@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLF no celular: jogue FiveM pelo iPhone ou Android</title>
+<meta name="claude:search" content="Guia do PLF Hub para jogar o servidor PLF PVP de FiveM pelo celular: o PC roda o jogo e transmite para o iPhone ou Android. Mapa de botões na tela em cima de uma partida, layout pronto para baixar, passo a passo do PC e do celular e ajustes contra atraso. Fundo preto com vermelho da Pro League.">
+<meta name="description" content="Seu PC roda o FiveM, seu celular controla. Layout de botões da PLF pronto para o iPhone, passo a passo e ajustes contra atraso.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PLF no celular">
+<meta property="og:description" content="Seu PC roda o FiveM. Seu celular controla.">
+<meta property="og:image" content="https://plf-performance-hub.vercel.app/img/og.jpg">
+<meta property="og:url" content="https://plf-performance-hub.vercel.app/celular">
+<link rel="canonical" href="https://plf-performance-hub.vercel.app/celular">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/saira-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="celular.css">
+</head>
+<body class="cel">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="bar is-solid">
+  <a class="brand" href="./" aria-label="PLF Performance Hub, página inicial">
+    <img src="img/simbolo.svg" alt="" width="32" height="32">
+    <span>Performance<br>Hub</span>
+  </a>
+  <nav class="bar-nav" aria-label="Seções">
+    <a href="#pc">No PC</a>
+    <a href="#celular">No celular</a>
+    <a href="#atraso">Sem atraso</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn btn-sm" href="#pc">Começar</a>
+</header>
+
+<main id="conteudo">
+
+<section class="c-hero">
+  <div class="c-hero-copy">
+    <h1>A PLF no seu celular.</h1>
+    <p>Seu PC roda o FiveM. O celular mostra a partida e controla. Toque em um botão para ver o que ele faz.</p>
+  </div>
+
+  <div class="phone">
+    <div class="phone-screen" id="mapa" role="group" aria-label="Mapa dos botões na tela do celular"></div>
+  </div>
+
+  <div class="det" id="detalhe" aria-live="polite">
+    <div>
+      <h2 id="det-nome">Tiro com mira</h2>
+      <p id="det-faz">Segure para atirar e arraste sem soltar para acompanhar o alvo.</p>
+    </div>
+    <div class="det-cmd">
+      <code id="det-cmd">M_LEFT-MOUSEPAD</code>
+      <button class="copy" type="button" data-copy-from="det-cmd">Copiar</button>
+    </div>
+  </div>
+  <p class="note">Imagem de partida enviada pela PLF, com os botões do layout por cima.</p>
+</section>
+
+<section class="c-need" aria-labelledby="h-need">
+  <h2 id="h-need">O que você precisa</h2>
+  <ul>
+    <li><b>PC ligado</b> com Windows 11, GTA V original e FiveM funcionando.</li>
+    <li><b>Mesma rede</b> no PC e no celular. Wi-Fi de 5 GHz, de preferência com o PC no cabo.</li>
+    <li><b>iPhone com iOS 14</b> ou mais novo, ou um Android.</li>
+  </ul>
+</section>
+
+<section class="c-steps" id="pc">
+  <h2>No PC</h2>
+  <ol>
+    <li>
+      <h3>Instale o Sunshine</h3>
+      <p>É um programa livre que transmite a tela do PC. Clique com o botão direito no Iniciar, abra o Terminal e cole:</p>
+      <div class="cmd"><code id="c-winget">winget install --id LizardByte.Sunshine --exact</code><button class="copy" type="button" data-copy-from="c-winget">Copiar</button></div>
+      <p class="sub">Prefere baixar? Use só a <a href="https://github.com/LizardByte/Sunshine/releases/latest">página oficial no GitHub</a>.</p>
+    </li>
+    <li>
+      <h3>Crie a senha do painel</h3>
+      <p>Abra o endereço abaixo no navegador do PC. Ele avisa que o certificado não é conhecido: é do seu próprio PC, pode seguir.</p>
+      <div class="cmd"><code id="c-painel">https://localhost:47990</code><button class="copy" type="button" data-copy-from="c-painel">Copiar</button></div>
+      <p class="sub">Se o painel oferecer driver de controle, pode ignorar. No toque você usa teclado e mouse.</p>
+    </li>
+    <li>
+      <h3>Coloque o atalho da PLF</h3>
+      <p>No painel, abra <b>Applications</b>, toque em <b>Add New</b>, dê o nome PLF PVP e cole este link em <b>Detached Commands</b>. Salve.</p>
+      <div class="cmd"><code id="c-link">fivem://connect/cfx.re/join/oemxzx</code><button class="copy" type="button" data-copy-from="c-link">Copiar</button></div>
+      <p class="sub">Pode pular este passo e abrir o FiveM pelo item Desktop.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="c-steps" id="celular">
+  <div class="c-steps-head">
+    <h2>No celular</h2>
+    <figure class="qr"><img src="img/qr-celular.svg" alt="Código QR que abre esta página no celular" width="132" height="132"><figcaption>Abra esta página no celular</figcaption></figure>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Seu celular">
+    <button role="tab" id="t-ios" aria-controls="p-ios" aria-selected="true">iPhone</button>
+    <button role="tab" id="t-and" aria-controls="p-and" aria-selected="false" tabindex="-1">Android</button>
+  </div>
+  <div role="tabpanel" id="p-ios" aria-labelledby="t-ios">
+    <ol>
+      <li>
+        <h3>Instale o VoidLink</h3>
+        <p>Use o <a href="https://apps.apple.com/br/app/voidlink-extreme/id6755103808">VoidLink - Extreme na App Store</a>. É pago, R$ 9,90 em outubro de 2026. Quando ele pedir acesso à rede local, permita.</p>
+      </li>
+      <li>
+        <h3>Conecte ao PC</h3>
+        <p>Toque no seu PC. Aparece um número de 4 dígitos: digite no painel do Sunshine, na aba <b>PIN</b>. A primeira vez precisa ser na mesma rede.</p>
+      </li>
+      <li>
+        <h3>Baixe o layout da PLF</h3>
+        <p>São os 18 botões do mapa acima, já no lugar. O arquivo vai para Arquivos, em Downloads.</p>
+        <p><a class="btn" href="kit/PLF-layout-iPhone.bin" download>Baixar layout</a></p>
+        <p class="sub">Em teste: ainda não rodou em um iPhone de verdade. Se o app recusar, use o FPS Example que já vem nele e troque os botões pelos comandos do mapa.</p>
+      </li>
+      <li>
+        <h3>Importe e jogue</h3>
+        <p>Nos ajustes do VoidLink, deixe <b>Touch Mode</b> em Touchpad e <b>On-Screen Widgets</b> em Custom. Abra PLF PVP, deslize da borda direita, entre em <b>Edit Layout</b>, abra a lista de perfis e toque em <b>Import</b>.</p>
+      </li>
+    </ol>
+  </div>
+  <div role="tabpanel" id="p-and" aria-labelledby="t-and" hidden>
+    <ol>
+      <li>
+        <h3>Instale o Artemis</h3>
+        <p>Baixe o APK só na <a href="https://github.com/ClassicOldSong/moonlight-android/releases">página oficial no GitHub</a>. É uma versão do Moonlight com botões na tela que você monta. Grátis.</p>
+      </li>
+      <li>
+        <h3>Conecte ao PC</h3>
+        <p>Toque no seu PC. O número que aparecer vai no painel do Sunshine, na aba <b>PIN</b>.</p>
+      </li>
+      <li>
+        <h3>Monte os botões</h3>
+        <p>Escolha o modo de mouse touchpad e crie os botões com as mesmas teclas do mapa acima. O layout pronto existe só para iPhone por enquanto.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="c-lag" id="atraso">
+  <h2>Sem atraso primeiro, bonito depois</h2>
+  <dl>
+    <div><dt>720p</dt><dd>Comece com 1280 por 720. Em tela de celular a diferença é pequena.</dd></div>
+    <div><dt>60 FPS</dt><dd>Taxa fixa no app. Só suba se o celular tiver tela de 120 Hz e a rede aguentar.</dd></div>
+    <div><dt>15 Mbps</dt><dd>Suba de 5 em 5. Se a imagem picotar, volte um passo.</dd></div>
+  </dl>
+  <ul class="c-tips">
+    <li><b>Mira rápida ou lenta demais?</b> Ajuste a sensibilidade da área de mirar no app. Depois, a do mouse no jogo.</li>
+    <li><b>Mira travando?</b> Não misture controle e toque. O FiveM troca de um para o outro e se perde.</li>
+    <li><b>Fora de casa:</b> use uma rede privada, como ZeroTier ou Tailscale, nos dois aparelhos. Nunca abra a porta 47990 para a internet.</li>
+  </ul>
+</section>
+
+<section class="faq" id="duvidas">
+  <h2>Dúvidas.</h2>
+  <details><summary>Existe FiveM para instalar no celular?</summary><p>Não. O FiveM só roda no Windows. APK com o nome FiveM Mobile não é oficial: pode ter vírus ou roubar a sua conta.</p></details>
+  <details><summary>Posso levar ban por jogar assim?</summary><p>O kit não altera arquivos do FiveM nem do GTA V. O Sunshine só transmite a tela e manda teclado e mouse. Mesmo assim, ninguém aqui pode garantir como o anti-cheat reage. Não use repetição automática de toque, macro nem ajuda de mira: esses aplicativos têm a opção, e ela pode dar ban.</p></details>
+  <details><summary>Vale em campeonato e guerra de gangue?</summary><p>Quem decide é a equipe da PLF. Pergunte no <a href="https://discord.gg/plfpvp">Discord</a> antes de jogar valendo.</p></details>
+  <details><summary>Não tenho PC. E agora?</summary><p>Só alugando um PC na nuvem. Antes de pagar, pergunte ao serviço se o FiveM dá ban global nas máquinas dele: um deles lista o FiveM como incompatível por esse motivo.</p></details>
+  <details><summary>O PC fica livre enquanto eu jogo?</summary><p>Não. O jogo roda nele e a mesma partida aparece no monitor.</p></details>
+  <details><summary>A PLF usa outra tecla para agachar ou trocar de arma?</summary><p>O layout usa as teclas padrão do GTA V. Se você mudou alguma no jogo, troque o comando do botão no app.</p></details>
+  <details><summary>Como desfazer?</summary><p>No PC, desinstale o Sunshine em Configurações, Aplicativos instalados. No celular, apague o app. Nada mais foi mudado.</p></details>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-row">
+    <a class="brand" href="./" aria-label="PLF Performance Hub, página inicial"><img src="img/simbolo.svg" alt="" width="28" height="28"><span>Performance<br>Hub</span></a>
+    <p>Um produto da Pro League, a mesma equipe do servidor PLF PVP.</p>
+    <nav aria-label="PLF PVP">
+      <a href="https://plfpvp.com.br/">plfpvp.com.br</a>
+      <a href="https://discord.gg/plfpvp">Discord</a>
+    </nav>
+  </div>
+  <p class="legal">© PLF PVP. Não é afiliado à Rockstar Games, Take-Two, Cfx.re, LizardByte, VoidLink ou Moonlight. Sunshine, VoidLink e Artemis são de seus autores.</p>
+</footer>
+
+<script src="celular-botoes.js"></script>
+<script src="celular.js"></script>
+</body>
+</html>
