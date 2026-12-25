@@ -1,11 +1,11 @@
 {
-  "notes": "As abas ganharam cena em 3D, com os dados do seu PC: gire, clique nas peças e puxe a alavanca de otimizar. O Hub mede o PC e escolhe o nível: em PC fraco ou sem placa de vídeo, o desenho é leve. Com o FiveM aberto, o 3D sai da memória.",
+  "notes": "Jogar no celular (em teste): abra Jogos, Jogar no celular, clique em Ligar e aponte a câmera do iPhone ou Android para o QR. O PC roda o FiveM e o celular mostra e controla, pelo navegador, na mesma rede. Tem até 120 quadros se a tela e o Wi-Fi aguentarem, três modelos de botões, chat e som. Nada de macro nem ajuda de mira. Antes de campeonato, pergunte à equipe da PLF se vale.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhpZnRrb2tRUE1jcWJZZE1pR0IzQVp6YThZTXRaS0x3bDZzQUhEVmw2VXJnL2Z3MWNGNmpLVjhPbHVmajFucndOaUthNlBOZ01TdDI4U3c4cEI0TGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzODg1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjcxLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzEuMQpnamF4MXhIbTFIZy9zNGNvTzNXbHlCa2tNZnFFNGZVMUZWN245OHB2cEJjU1pCWWJXMWladVhqNWxDRzJBUmhRQ25tUm16VU50aldnalFnTkVQQjlDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.71.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNmdnRqb0hVL2lYQU8yTzZnaTBqcnIzMDNUMXh4aXc3Z2NsdHhMZFNjTXBuMjhMcWo3OFJ5TytFMW9oTENPRG15VWRMbDNXRTJTMmhTWUkyTHVsQUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQwNDE5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjcyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzIuMAp3VEhxTUpVUjRQbFQrNXVzS25RNUxtQVNLMVp0VE9ta3JwRHA1NmR3d0pGV3h4SHZZVmhZS3pWbDB1K0doUDJ4c0RrSU9SNGZNQUVQZUVFeVFVd2RCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.72.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-25T07:32:43Z",
-  "version": "0.71.1"
+  "pub_date": "2026-12-25T23:16:15Z",
+  "version": "0.72.0"
 }
