@@ -1,11 +1,11 @@
 {
-  "notes": "BIOS pelo Hub, em Otimização: veja memória, Resizable BAR, TPM e Secure Boot, abra a BIOS sem apertar tecla e escolha por onde o PC inicia. Em parte dos modelos Dell, HP e Lenovo, dá para mudar opções daqui, com o valor de antes guardado.",
+  "notes": "As abas ganharam cena em 3D, com os dados do seu PC: gire, clique nas peças e puxe a alavanca de otimizar. O Hub mede o PC e escolhe o nível: em PC fraco ou sem placa de vídeo, o desenho é leve. Com o FiveM aberto, o 3D sai da memória.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHpuZm1zSjhhZ2szdHh6QWFQZ2tqZXlHaHZVcmRyTGxoaTd5TWlMZzNNcEpiL3NpZlhYcXFNcWpBOVp4MDl3UEhFLzBLNXErVEVLOXJMb2RuNTJRandrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU3MjQzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjcwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzAuMApmVGhPVWNEVXhkdG9MdzhBWXY0MytHWDZTNlh1aGUxRjhhK1hsbHowOTdleGRVd2g0SXl4WU1BL2ZMQ29WVG1FbitSL0lxTDJ2RkQyZWZRSEIyQmhDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.70.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhpZnRrb2tRUE1jcWJZZE1pR0IzQVp6YThZTXRaS0x3bDZzQUhEVmw2VXJnL2Z3MWNGNmpLVjhPbHVmajFucndOaUthNlBOZ01TdDI4U3c4cEI0TGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzODg1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjcxLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzEuMQpnamF4MXhIbTFIZy9zNGNvTzNXbHlCa2tNZnFFNGZVMUZWN245OHB2cEJjU1pCWWJXMWladVhqNWxDRzJBUmhRQ25tUm16VU50aldnalFnTkVQQjlDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.71.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-25T00:13:01Z",
-  "version": "0.70.0"
+  "pub_date": "2026-12-25T07:32:43Z",
+  "version": "0.71.1"
 }
