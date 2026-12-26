@@ -1,11 +1,11 @@
 {
-  "notes": "O Hub ficou simples: menu novo, Central com o PC em 3D clicável e um assunto por vez em cada tela, com letra maior. A explicação só abre se você tocar no nome. FiveM organizado pelo problema: travando, FPS baixo, tiro atrasado. Medir FPS, limpar o cache e testar a rede agora são grátis. Notebook aparece como notebook. Nada do que você usava saiu.",
+  "notes": "Você explora o seu PC, não um painel. Otimizar começa com três caminhos, o Diagnóstico explica um ponto por vez e resolve no lugar, a mesa em 3D mostra cada aparelho de perto e o Histórico virou linha do tempo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC9GNGVtNENmQnNPVW1oQUVETmtzZ0pIUzNWZkN3MGw2WXA0aGZreFN5SkZKb0lzZFVXRmxEWVV0dEtLT0pPdHlmY0I4bkxNUXA3UmJSdmxoSlc5U2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE4ODAwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjczLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzMuMQpmMkNLb1dZSE1XTmI3dkpoYU03UUNDbDdTamNyUFZoTDN1TzVMTGlkOUFxQmU5aUU4Q0xyQlJYVVhkWk84b2ZTYmZvZXkzQ09YQ3RFN21BM2xoVElEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.73.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDM0OXpZM3BENlF1UWQwME54b3hxSUNQd2N1M3MycjQ4SzlzNTVDaC85ZzJOTTlRdlFxbmlTTGpldkJMcHpDZXFwTzUxT0lka3FpaWNOWVl1Z2lubWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI4NzMyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzQuMAoyT0FQRjVTUThKMC9VMjRVV1hyZnMrc0FLQ0sybkIxdTdib0JlTFRQcjZtY0FJTmdxczNzNTVUZ2Z4WHZ0SXZ6eVRzUGpQeCtHcWI3RkFUbVNHSXhDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.74.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-26T21:08:54Z",
-  "version": "0.73.1"
+  "pub_date": "2026-12-26T23:45:45Z",
+  "version": "0.74.0"
 }
