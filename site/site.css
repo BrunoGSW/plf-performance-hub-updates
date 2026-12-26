@@ -196,6 +196,13 @@ section { position: relative; }
 .ba-tag { position: absolute; top: 12px; padding: 4px 10px; background: rgba(0, 0, 0, 0.75); font-weight: 700; font-stretch: 76%; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; pointer-events: none; }
 .ba-tag-l { left: 12px; border-left: 3px solid var(--yellow); }
 .ba-tag-r { right: 12px; border-right: 3px solid var(--red); }
+/* No celular a imagem é pequena: as etiquetas ficam em cima dela, não por cima do texto. */
+@media (max-width: 760px) {
+  .ba { overflow: visible; margin-top: 60px; }
+  .ba-tag { top: -36px; }
+  .ba-tag-l { left: 0; }
+  .ba-tag-r { right: 0; }
+}
 .ba-caption { max-width: 1160px; margin: 16px auto 0; color: var(--text); }
 .compare .note { margin-left: auto; margin-right: auto; max-width: 1160px; }
 .compare-tabs { justify-content: center; }
