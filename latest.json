@@ -1,11 +1,11 @@
 {
-  "notes": "Jogar no celular: ao entrar no carro os botões trocam sozinhos para dirigir (setas, acelerar, frear, freio de mão, buzina, câmera). Corrigido o erro do FiveM ao abrir duas vezes. Botão novo do menu de carros da PLF.",
+  "notes": "O Hub ficou simples: menu novo, Central com o PC em 3D clicável e um assunto por vez em cada tela, com letra maior. A explicação só abre se você tocar no nome. FiveM organizado pelo problema: travando, FPS baixo, tiro atrasado. Medir FPS, limpar o cache e testar a rede agora são grátis. Notebook aparece como notebook. Nada do que você usava saiu.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlwN01pWjRBbVhNQXk4WVJnVTJHSERwaStXNzJzVy9TS3BrNDhZbVJ4YWJlaWtzc0xNNXErSUxXRHNoMndJMWhNb1VOdUpZbG00WXFyMlRDUk01bHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQyOTk5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjcyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzIuMQozNTFIa1Q5ZWY3VE5GVGpUbnA0djJpNDJPc0cwOU1XWVRpdXlEQy94ZkRuSHNOaldxVDIzcWpwWjRxVjI1dHhxb1JPSWtBcjFBL0hQUE0xSjlMYWdBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.72.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC9GNGVtNENmQnNPVW1oQUVETmtzZ0pIUzNWZkN3MGw2WXA0aGZreFN5SkZKb0lzZFVXRmxEWVV0dEtLT0pPdHlmY0I4bkxNUXA3UmJSdmxoSlc5U2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE4ODAwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjczLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzMuMQpmMkNLb1dZSE1XTmI3dkpoYU03UUNDbDdTamNyUFZoTDN1TzVMTGlkOUFxQmU5aUU4Q0xyQlJYVVhkWk84b2ZTYmZvZXkzQ09YQ3RFN21BM2xoVElEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.73.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-25T23:59:06Z",
-  "version": "0.72.1"
+  "pub_date": "2026-12-26T21:08:54Z",
+  "version": "0.73.1"
 }
