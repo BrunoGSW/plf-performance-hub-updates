@@ -1,11 +1,11 @@
 {
-  "notes": "Jogar no celular agora é do PRO, com até 120 quadros, 1080p e botões do seu jeito. No FREE, a tela confere se o seu PC serve antes de você comprar.",
+  "notes": "O código do setup agora é do PRO: criar o seu, comparar e usar o de um amigo. No FREE, os mesmos ajustes continuam um por um, e desfazer segue livre.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNNMVZIYkRxcU5VQmdxOTdXalZUa3FVK0VzSHBlNERXOTJrT2c3NVVZc3Q3VzFQdkpxQWM5K1pITGN2MzlubEd1OEd1bXFldjVTV1h6dUJ0aXN2QkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg3MTc2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc4LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzguMQpSMkxTbDIraTQyU2s1RVcxUHZFV0UvZmZtTU5jSTExaVZBMHgxdGVwM3RmVnlTS2tDdkk0TmEyQll5WVdaN2g2R1BNREorT1k0MGJVQkFueGhOWG9Cdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.78.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDgyYythUHNyZGhJby8zSGZaRXJzOUxyY2xreSszRytPSHBWc0R1VG5mMldoQUJHYXVOMlBEelM0bTVKdmNXU29IRlQxL1J6TGQzUGJRa0VObVRXalEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg4NjM2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc4LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzguMgpUVDNDK3Y2TmVYQjVZRllCaWs4TTY4ekxKUFh6TDl4enBxbXk0SGt6R25pV3d5V1RRMEJwUk1OOXh0MW9VcVdQQkFNNW5YVDN4M1RHcmdyZVo1eGFBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.78.2_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-27T16:00:09Z",
-  "version": "0.78.1"
+  "pub_date": "2026-12-27T16:24:12Z",
+  "version": "0.78.2"
 }
