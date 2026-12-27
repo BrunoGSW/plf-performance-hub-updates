@@ -1,8 +1,7 @@
 // Site do PLF Performance Hub. Sem bibliotecas.
 // 1) Download: aponta para a versão mais recente publicada (o mesmo latest.json que o app usa).
-// 2) Preço e compra do PRO: vêm de config.json. A compra só vira link quando a venda está aberta
-//    e existe um endereço real de checkout; até lá o botão fica "Venda abre em breve". O texto que muda
-//    junto mora em data-open, ao lado do texto de venda fechada.
+// 2) Preço e compra do PRO: a página já nasce com a venda aberta. config.json traz o preço e o endereço
+//    da loja; com sale_open false, fecha tudo (o texto de venda fechada mora em data-closed).
 // 3) Movimento: a rolagem põe --p (0 a 1) nas seções com data-progress; o CSS faz o resto só com
 //    transform e opacity. Movimento reduzido: nada anda sozinho e tudo fica no estado final.
 // 4) Vídeos: o do topo escolhe a versão de celular; os outros só carregam perto da tela e só
@@ -42,18 +41,23 @@ async function showPrice() {
       const price = pro.price_brl.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
       for (const el of $$("[data-price]")) el.textContent = price;
     }
-    const checkout = typeof pro?.checkout_url === "string" && pro.checkout_url.startsWith("https://") ? pro.checkout_url : null;
+    const https = (v) => (typeof v === "string" && v.startsWith("https://") ? v : null);
+    const checkout = https(pro?.checkout_url);
+    const orders = https(pro?.orders_url);
     if (pro?.sale_open === true && checkout) {
+      for (const buy of $$("[data-buy]")) buy.href = checkout;
+      if (orders) for (const link of $$("[data-orders]")) link.href = orders;
+    } else if (pro?.sale_open === false) {
       for (const buy of $$("[data-buy]")) {
-        buy.href = checkout;
-        buy.rel = "noopener";
-        buy.removeAttribute("aria-disabled");
-        buy.textContent = "Comprar PRO";
+        buy.removeAttribute("href");
+        buy.setAttribute("aria-disabled", "true");
+        buy.textContent = "Venda abre em breve";
       }
-      for (const el of $$("[data-sale]")) el.textContent = el.dataset.open ?? "";
+      for (const link of $$("[data-orders]")) link.hidden = true;
+      for (const el of $$("[data-sale]")) el.textContent = el.dataset.closed ?? "";
     }
   } catch {
-    // Sem o arquivo, a página continua dizendo "Em breve".
+    // Sem o arquivo, valem os links e textos da própria página.
   }
 }
 
