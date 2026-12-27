@@ -1,11 +1,11 @@
 {
-  "notes": "Você explora o seu PC, não um painel. Otimizar começa com três caminhos, o Diagnóstico explica um ponto por vez e resolve no lugar, a mesa em 3D mostra cada aparelho de perto e o Histórico virou linha do tempo.",
+  "notes": "O Hub diz de onde vem o problema: raio-x do servidor FiveM, erro de hardware com endereço, ping com a internet ocupada, ligação com o roteador e memória de vídeo que transborda. Tudo só de leitura.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDM0OXpZM3BENlF1UWQwME54b3hxSUNQd2N1M3MycjQ4SzlzNTVDaC85ZzJOTTlRdlFxbmlTTGpldkJMcHpDZXFwTzUxT0lka3FpaWNOWVl1Z2lubWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI4NzMyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzQuMAoyT0FQRjVTUThKMC9VMjRVV1hyZnMrc0FLQ0sybkIxdTdib0JlTFRQcjZtY0FJTmdxczNzNTVUZ2Z4WHZ0SXZ6eVRzUGpQeCtHcWI3RkFUbVNHSXhDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.74.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDhxRXFSTjUzTVl6QTErc0ZSYnZqakJwbmxNSzQ0dStwSFhrVHRXMjhCZjUwVGdqL0pCczRycWNPcHd1TDA5cnRwNHY1L29LQXJ3ZWFSajFUalJNeWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwODcxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzUuMApETWxkWjNXdW51ZEtoZUhScER0SDhzNGlyWk43SzErRDhENDFuWVptWCtpU2grL0hTZXVyZittdU9xcy9VSUs0YWttZmZaWnVyQi8xRWFPQWM4WGpBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.75.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-26T23:45:45Z",
-  "version": "0.74.0"
+  "pub_date": "2026-12-27T00:28:25Z",
+  "version": "0.75.0"
 }
