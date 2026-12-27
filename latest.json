@@ -1,11 +1,11 @@
 {
-  "notes": "Botão para entrar na loja e pegar a KEY.",
+  "notes": "Botão Suporte: abre o Discord do PLF Hub, onde você abre um ticket e fala com a equipe.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHhvcVBYR25MZEdMQ1dZNzkxZXg1ZWJTN2Y3YVNkUnVBUkQvTFVUZmxWNmRKTEZXeUN2UnhTaHlNcEVyLzlTWUM1VjEzd3h3NlMvNlNFVnNhYWY5eXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQyMjY0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzYuMQp2WTRzeCs1QVB0RktnMzVxbzhkcTI5WFBlYW9lbGlMRG5DOGszOUVvZDRISFpDWjhTN3ZibVVGUWJOWE1UUkF0S2ZJeXQvdXdlbllIUFI5K004cGRCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.76.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHl3R0RPMUdabkh5aWgxNFVGaVdwbzRWSVNpU29qOXhYWFFVaUdobGFCbDJBQkJOVWM3UVBiR0ZjY1JLczdQWis3T09xSnhRSUpUdWJRaHBjVHhLNkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU2NDA0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzcuMAp6bHJOallSMlR4Qlgxek5NY2VnWGQxTDdqblh3RGZpODU3K2RFbG44eEQwbTNlYUhXNTljelRJem5DZFVhOEN2V0JGaW5OMFMwZm9LU0tjNEdqSmhCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.77.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-27T03:31:33Z",
-  "version": "0.76.1"
+  "pub_date": "2026-12-27T07:27:10Z",
+  "version": "0.77.0"
 }
