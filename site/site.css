@@ -552,6 +552,11 @@ section { position: relative; }
 .faq summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 14px; height: 14px; margin-top: -7px; background: linear-gradient(var(--red), var(--red)) center / 14px 2px no-repeat, linear-gradient(var(--red), var(--red)) center / 2px 14px no-repeat; transition: transform 220ms var(--ease); }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { padding: 0 0 22px; max-width: 70ch; color: var(--text-2); }
+.faq details p a { color: var(--white); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 4px; }
+.ajuda { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px 40px; margin-top: 46px; padding: clamp(24px, 3vw, 40px); scroll-margin-top: 110px;
+  background: linear-gradient(100deg, rgba(240, 29, 37, 0.22), rgba(240, 29, 37, 0.05) 60%), #0b0b0e; border-left: 4px solid var(--red); }
+.ajuda h3 { font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 1.05; margin: 0 0 8px; }
+.ajuda p { margin: 0; color: var(--text); font-size: 1.08rem; max-width: 52ch; }
 
 /* 13. Encerramento. */
 .final { height: 260vh; --p: 0; }

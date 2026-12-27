@@ -10,5 +10,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/discord",
+      "destination": "https://discord.gg/zuX8JyuzBK",
+      "permanent": false
+    },
+    {
+      "source": "/suporte",
+      "destination": "https://discord.gg/zuX8JyuzBK",
+      "permanent": false
+    }
   ]
 }
