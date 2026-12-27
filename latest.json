@@ -1,11 +1,11 @@
 {
-  "notes": "Mira no FiveM em um lugar só, código do setup para mandar aos amigos, aviso do login no celular e o FREE mais enxuto: piloto automático, serviços do Windows e gráficos do FiveM agora são do PRO.",
+  "notes": "Jogar no celular agora é do PRO, com até 120 quadros, 1080p e botões do seu jeito. No FREE, a tela confere se o seu PC serve antes de você comprar.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDR6K2Z4YTcxR3FkeGphR2p2ZXFZNXVodmNPdENrTlFscnVhbkF5TjNyT3pWUFlTRkdxQ3kvYXRkL3d4UU1BVTZxUW1VcDJzTWhPL1Jpcms4MDBGU0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg0OTI5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzguMApvaWcyWkZuekFIN2hlWHp4S1FqU2ltd0VjMkdueWZkVlBlZnUvdlF5NFR2ajVuUjltQXRSNjBLNHdsTmZQNTFVRyt4YzV3Sk0yLzBKV2VMclFud1pBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.78.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDNNMVZIYkRxcU5VQmdxOTdXalZUa3FVK0VzSHBlNERXOTJrT2c3NVVZc3Q3VzFQdkpxQWM5K1pITGN2MzlubEd1OEd1bXFldjVTV1h6dUJ0aXN2QkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg3MTc2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc4LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzguMQpSMkxTbDIraTQyU2s1RVcxUHZFV0UvZmZtTU5jSTExaVZBMHgxdGVwM3RmVnlTS2tDdkk0TmEyQll5WVdaN2g2R1BNREorT1k0MGJVQkFueGhOWG9Cdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.78.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-27T15:22:30Z",
-  "version": "0.78.0"
+  "pub_date": "2026-12-27T16:00:09Z",
+  "version": "0.78.1"
 }
