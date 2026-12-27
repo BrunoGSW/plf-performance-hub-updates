@@ -27,8 +27,16 @@
       }
       const quadro = $('[data-bancada]');
       if (quadro) {
-        const liga = () => { if (!quadro.src) quadro.src = quadro.dataset.bancada + (parado ? '' : '?mexe=1'); };
-        new IntersectionObserver(([e], io) => { if (e.isIntersecting) { io.disconnect(); liga(); } }, { rootMargin: '1200px 0px' }).observe(quadro);
+        // No computador, o 3D se prepara com a página parada, logo depois de abrir: assim ele não trava a rolagem.
+        let rolou = 0;
+        addEventListener('scroll', () => { rolou = performance.now(); }, { passive: true });
+        const liga = () => {
+          if (quadro.src) return;
+          if (performance.now() - rolou < 300) { setTimeout(liga, 150); return; }
+          quadro.src = quadro.dataset.bancada + (parado ? '' : '?mexe=1');
+        };
+        new IntersectionObserver(([e], io) => { if (e.isIntersecting) { io.disconnect(); liga(); } }, { rootMargin: '600px 0px' }).observe(quadro);
+        if (!cel) addEventListener('load', () => setTimeout(liga, 700), { once: true });
       }
       if (!parado) {
         const io = new IntersectionObserver((l) => l.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('chegou'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
