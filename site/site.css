@@ -656,3 +656,4 @@ section { position: relative; }
 .aviso-mov { position: fixed; left: 50%; top: calc(var(--bar) - 4px); z-index: 40; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; width: max-content; max-width: calc(100vw - 28px); padding: 14px 16px 14px 20px; transform: translateX(-50%); background: rgba(8, 8, 9, 0.97); border: 1px solid var(--red); color: var(--text); font-size: 1.05rem; }
 .aviso-mov p { flex: 1 1 260px; }
 .aviso-mov[hidden] { display: none; }
+@media (max-width: 900px) { .aviso-mov { top: auto; bottom: 12px; } }
