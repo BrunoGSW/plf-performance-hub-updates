@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Windows avisou? Veja o que fazer · PLF Performance Hub</title>
+<meta name="description" content="Por que o Windows, o navegador ou o antivírus avisam ao instalar o PLF Hub, o que fazer em cada caso e como conferir se o arquivo é o oficial.">
+<link rel="canonical" href="https://hub.plfpvp.com.br/aviso">
+<meta property="og:title" content="O Windows avisou? Veja o que fazer">
+<meta property="og:description" content="O que pode aparecer ao instalar o PLF Hub e como conferir se o arquivo é o oficial.">
+<meta property="og:url" content="https://hub.plfpvp.com.br/aviso">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#030303">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="pg-aviso">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="bar fr is-solid">
+  <a class="brand" href="/" aria-label="PLF Performance Hub, início"><img src="img/simbolo.svg" alt="" width="34" height="30"><span>PLF Hub</span></a>
+  <nav class="bar-nav" aria-label="Seções"><a href="#avisos">O que aparece</a><a href="#conferir">Conferir o arquivo</a><a href="/discord">Suporte</a></nav>
+  <a class="btn btn-sm" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a>
+</header>
+
+<main id="conteudo">
+
+<section class="av-topo">
+  <div>
+    <p class="eyebrow">Instalação</p>
+    <h1>O Windows avisou? <em>É esperado.</em></h1>
+    <p class="av-lead">O PLF Hub ainda não tem o certificado digital que diz ao Windows quem fez o programa. Sem ele, o Windows avisa antes de abrir, mesmo sem ter encontrado nada de errado no arquivo.</p>
+    <p class="av-lead">Baixe sempre por <b>hub.plfpvp.com.br</b>. Arquivo que alguém mandou na conversa não é nosso.</p>
+  </div>
+  <figure class="fr av-video"><video controls playsinline preload="none" poster="img/w/aviso-poster.webp" src="media/aviso.mp4" width="1920" height="1080" aria-label="Vídeo de 24 segundos: o que fazer em cada aviso"></video></figure>
+</section>
+
+<section class="av-lista" id="avisos">
+  <h2>O que pode <em>aparecer</em></h2>
+  <ol>
+    <li>
+      <div><h3>O navegador segurou o arquivo</h3><p>Diz que o arquivo é pouco baixado ou suspeito.</p></div>
+      <ol class="av-faz"><li>Abra a lista de downloads.</li><li>Escolha <b>Manter</b>. No Edge, a opção fica nos três pontinhos.</li></ol>
+    </li>
+    <li>
+      <div><h3>"O Windows protegeu o computador"</h3><p>É o SmartScreen, que não conhece o programa ainda.</p></div>
+      <ol class="av-faz"><li>Clique em <b>Mais informações</b>.</li><li>Clique em <b>Executar assim mesmo</b>.</li></ol>
+    </li>
+    <li>
+      <div><h3>O antivírus bloqueou ou apagou</h3><p>Programa novo, sem certificado e que muda ajustes do Windows pode disparar alarme falso.</p></div>
+      <ol class="av-faz"><li><b>Não desligue o antivírus.</b></li><li><a href="#conferir">Confira o código do arquivo</a>. Igual ao daqui, é o nosso e você pode liberar só ele. Diferente, apague.</li><li>Mande o print em um <a href="/discord">ticket</a> e a equipe olha com você.</li></ol>
+    </li>
+    <li>
+      <div><h3>"Deseja permitir que este aplicativo faça alterações?"</h3><p>Aparece com fornecedor desconhecido, porque alguns ajustes precisam de administrador.</p></div>
+      <ol class="av-faz"><li>Você clicou para aplicar algo no Hub? Escolha <b>Sim</b>.</li><li>Apareceu sem você clicar? Escolha <b>Não</b> e fale com a gente.</li></ol>
+    </li>
+    <li>
+      <div><h3>O Windows 11 bloqueou, sem opção de abrir</h3><p>É o Controle Inteligente de Aplicativos. Ele não deixa liberar um programa só.</p></div>
+      <ol class="av-faz"><li>Nesse PC, o Hub só abre depois de ter o certificado. Não pedimos para você desligar essa proteção.</li><li>Instale o FREE antes de comprar: se ele abre no seu PC, o PRO também abre.</li></ol>
+    </li>
+    <li>
+      <div><h3>O PC é da empresa ou da escola</h3><p>O administrador pode proibir programas sem certificado.</p></div>
+      <ol class="av-faz"><li>Peça a liberação a quem cuida do computador.</li></ol>
+    </li>
+  </ol>
+  <p class="note">O texto dos avisos muda um pouco conforme a versão do Windows e do navegador. Ele pode voltar a aparecer quando você baixar uma versão nova.</p>
+</section>
+
+<section class="av-conf" id="conferir">
+  <div>
+    <h2>Confira se é <em>o nosso</em></h2>
+    <p>Cada versão tem um código único, o SHA-256. Se qualquer parte do arquivo mudar, o código muda inteiro.</p>
+    <ol class="av-faz"><li>No menu Iniciar, abra o <b>PowerShell</b>.</li><li>Cole o comando e aperte Enter.</li><li>Compare com o código da versão <span data-version>atual</span>.</li></ol>
+  </div>
+  <div class="av-cod">
+    <p class="av-rot" id="rot-cmd">Comando</p>
+    <div class="av-linha"><code id="cmd" aria-labelledby="rot-cmd">Get-FileHash "$HOME\Downloads\PLF-Performance-Hub*.exe" | Format-List</code><button type="button" class="mini" data-copia="cmd">Copiar</button></div>
+    <p class="av-rot" id="rot-sha">Código da versão <span data-version>atual</span></p>
+    <div class="av-linha"><code id="sha" data-sha aria-labelledby="rot-sha" aria-live="polite">Carregando…</code><button type="button" class="mini is-red" data-copia="sha" hidden>Copiar</button></div>
+  </div>
+</section>
+
+<section class="av-seg">
+  <h2>Por que dá para <em>confiar</em></h2>
+  <dl class="reqs">
+    <div><dt>Não mexe na segurança</dt><dd>Defender, Firewall e Windows Update ficam como estão.</dd></div>
+    <div><dt>Não mexe no jogo</dt><dd>Não lê a memória, não injeta código e não altera arquivos do FiveM.</dd></div>
+    <div><dt>Cada ajuste tem volta</dt><dd>O app mostra o que vai mudar, guarda o valor de antes e desfaz.</dd></div>
+    <div><dt>Atualização conferida</dt><dd>O app só instala uma versão nova se a assinatura dela bater com a nossa chave.</dd></div>
+  </dl>
+  <div class="ajuda">
+    <div><h3>Ainda na dúvida?</h3><p>Não instale com dúvida. Abra um ticket, mande o print e a equipe olha com você.</p></div>
+    <a class="btn btn-xl" href="/discord">Abrir ticket no Discord</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot"><p class="legal"><b>PLF Performance Hub</b> é um produto da <b>PRO LEAGUE FIVEM LTDA</b> · CNPJ 60.340.112/0001-13 · Florianópolis/SC · proleaguef.contato@gmail.com<br>Windows, Microsoft Defender, SmartScreen e Edge são marcas da Microsoft. Sem afiliação.</p></footer>
+<script src="aviso.js" defer></script>
+</body>
+</html>

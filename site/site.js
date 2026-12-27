@@ -674,6 +674,15 @@ function motionNotice() {
   $("[data-mov-nao]", box).addEventListener("click", () => { keep("0"); box.hidden = true; });
 }
 
+// Depois do clique em baixar: o que fazer se o Windows avisar, bem na hora em que o aviso aparece.
+function afterDownload() {
+  const box = $("[data-pos-baixar]");
+  if (!box) return;
+  for (const link of $$("[data-download]")) link.addEventListener("click", () => { setTimeout(() => { box.hidden = false; }, 700); });
+  $("[data-pos-fechar]", box).addEventListener("click", () => { box.hidden = true; });
+}
+
+afterDownload();
 motionNotice();
 watchBar();
 heroVideo();

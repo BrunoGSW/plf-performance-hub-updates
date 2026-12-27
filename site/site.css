@@ -558,6 +558,52 @@ section { position: relative; }
 .ajuda h3 { font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 1.05; margin: 0 0 8px; }
 .ajuda p { margin: 0; color: var(--text); font-size: 1.08rem; max-width: 52ch; }
 
+/* Aviso do Windows: a linha do download, a caixa depois do clique e a página /aviso. */
+.dl-aviso { display: inline-block; margin-top: 18px; color: var(--text-2); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 4px; }
+.dl-aviso b { color: var(--white); }
+.reqs dd a, .passos-lista p a { color: inherit; text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 4px; }
+.pos-baixar { position: fixed; left: 50%; bottom: 18px; z-index: 45; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; width: max-content; max-width: min(860px, calc(100vw - 28px)); padding: 16px 18px 16px 22px; transform: translateX(-50%); background: rgba(8, 8, 9, 0.98); border: 1px solid var(--red); font-size: 1.05rem; }
+.pos-baixar p { flex: 1 1 340px; }
+.pos-baixar b { color: var(--white); }
+.pos-baixar a { display: inline-flex; align-items: center; text-decoration: none; }
+.pos-baixar[hidden] { display: none; }
+.pg-aviso code { user-select: all; -webkit-user-select: all; }
+.pg-aviso .bar .btn { margin-left: auto; }
+.av-topo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(28px, 4vw, 70px); align-items: center; padding: calc(var(--bar) + clamp(40px, 7vh, 80px)) var(--pad) clamp(50px, 8vh, 90px); background: radial-gradient(60% 70% at 90% 20%, rgba(243, 32, 40, 0.16), transparent 70%), var(--grade), #070707; }
+.av-topo h1 { font-size: clamp(2.7rem, 5vw, 4.9rem); }
+.av-lead { margin-top: 20px; max-width: 52ch; font-size: 1.12rem; color: var(--text-2); }
+.av-lead b { color: var(--white); }
+.av-video { margin: 0; background: #000; border: 1px solid var(--line); }
+.av-video video { width: 100%; aspect-ratio: 16 / 9; }
+.av-lista, .av-conf, .av-seg { padding: clamp(56px, 9vh, 100px) var(--pad); }
+.av-lista > ol { margin: 34px 0 0; padding: 0; list-style: none; counter-reset: av; }
+.av-lista > ol > li { counter-increment: av; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 14px clamp(24px, 4vw, 70px); padding: 28px 0 30px 78px; border-top: 1px solid var(--line); }
+.av-lista > ol > li::before { content: counter(av); position: absolute; left: 0; top: 24px; font-family: var(--display); font-size: 3.4rem; line-height: 1; color: var(--red); }
+.av-lista h3 { text-transform: none; font-size: clamp(1.35rem, 2vw, 1.7rem); }
+.av-lista h3 + p { margin-top: 8px; color: var(--text-2); }
+.av-faz { margin: 0; padding: 0; list-style: none; display: grid; align-content: start; gap: 10px; }
+.pg-aviso .foot { padding-block: 0 34px; }
+.pg-aviso .foot .legal { margin-top: 0; border-top: 0; }
+.av-faz li { position: relative; padding-left: 24px; }
+.av-faz li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 9px; height: 9px; background: var(--red); }
+.av-faz b { color: var(--white); }
+.av-faz a { color: var(--white); text-decoration-color: var(--red); text-underline-offset: 4px; }
+.av-conf { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 34px clamp(28px, 4vw, 70px); align-items: center; background: #0b0a0c; border-block: 1px solid var(--line-soft); scroll-margin-top: var(--bar); }
+.av-conf h2, .av-lista h2, .av-seg h2 { font-size: clamp(2.2rem, 4.2vw, 3.9rem); }
+.av-conf > div > p:not(.av-rot) { margin: 16px 0 20px; color: var(--text-2); }
+.av-rot { margin: 0 0 8px; font-family: var(--ui); font-weight: 700; font-size: 1.1rem; color: var(--white); }
+.av-linha { display: flex; align-items: stretch; margin-bottom: 24px; border: 1px solid var(--line); background: #000; }
+.av-linha code { flex: 1; min-width: 0; padding: 14px 16px; font-family: var(--mono); font-size: 0.95rem; line-height: 1.55; overflow-wrap: anywhere; color: var(--text); }
+.av-linha .mini { flex: none; border-width: 0 0 0 1px; }
+.av-seg .reqs { margin: 34px 0 0; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+  .av-topo, .av-conf, .av-lista > ol > li, .av-seg .reqs { grid-template-columns: minmax(0, 1fr); }
+  .av-lista > ol > li { padding-left: 54px; }
+  .av-lista > ol > li::before { font-size: 2.5rem; }
+  .av-linha { flex-direction: column; }
+  .av-linha .mini { border-width: 1px 0 0; }
+}
+
 /* 13. Encerramento. */
 .final { height: 260vh; --p: 0; }
 .final-sticky { position: sticky; top: 0; display: grid; place-items: center; min-height: 100svh; overflow: hidden; padding: var(--bar) var(--pad) 40px; }

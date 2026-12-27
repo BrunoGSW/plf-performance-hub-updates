@@ -38,7 +38,7 @@
     <a href="#planos">Planos</a>
     <a href="#duvidas">Dúvidas</a><a href="#suporte">Suporte</a>
   </nav>
-  <span class="bar-live">Versão <span data-version>0.76.1</span></span>
+  <span class="bar-live">Versão <span data-version>0.77.0</span></span>
   <a class="btn btn-line btn-sm bar-buy" href="#planos">PRO</a>
   <a class="btn btn-sm" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a>
 </header>
@@ -568,7 +568,7 @@
   </div>
   <div class="passos-grid">
     <ol class="passos-lista">
-      <li><h3>Baixe e instale</h3><p>O app começa no FREE, sem cadastro.</p><a class="seta" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar o PLF Hub</a></li>
+      <li><h3>Baixe e instale</h3><p>O app começa no FREE, sem cadastro. Se o Windows avisar, <a href="/aviso">veja o que fazer</a>.</p><a class="seta" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar o PLF Hub</a></li>
       <li><h3>Compre o PRO</h3><p><span data-sale data-closed="Quando a venda abrir, pelo botão dos planos.">Pix ou cartão, na loja. A KEY chega no chat do pedido.</span></p><a class="seta" data-orders-buy href="/comprar">Comprar o PRO</a></li>
       <li><h3>Ative a KEY</h3><p>No app, abra Conta e licença, entre com o Discord e cole a KEY.</p><a class="seta" data-orders href="/pedidos">Já comprei, pegar a KEY</a></li>
     </ol>
@@ -590,13 +590,14 @@
   <div class="dl-main">
     <p class="eyebrow">Download</p>
     <h2>Baixe o <em>PLF Hub</em></h2>
-    <p>Versão <span data-version>0.76.1</span> para Windows. Instalador de cerca de 14 MB.</p>
+    <p>Versão <span data-version>0.77.0</span> para Windows. Instalador de cerca de 14 MB.</p>
     <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
+    <a class="dl-aviso" href="/aviso"><b>O Windows avisou ao abrir?</b> É esperado. Veja o que fazer</a>
   </div>
   <dl class="reqs">
     <div><dt>Sistema</dt><dd>Windows 10 ou 11, de 64 bits.</dd></div>
     <div><dt>Instalação</dt><dd>Só na sua conta do Windows, sem pedir administrador. Se faltar o WebView2 da Microsoft, o instalador baixa.</dd></div>
-    <div><dt>Aviso do Windows</dt><dd>O Windows pode mostrar "editor desconhecido": o instalador ainda não tem certificado de assinatura de código.</dd></div>
+    <div><dt>Aviso do Windows</dt><dd>O instalador ainda não tem certificado digital. O Windows pede para confirmar e o antivírus pode desconfiar. <a href="/aviso">O que fazer em cada caso</a></dd></div>
     <div><dt>Atualizações</dt><dd>O próprio app avisa, baixa e confere a assinatura antes de instalar.</dd></div>
   </dl>
 </section>
@@ -606,6 +607,8 @@
   <p class="eyebrow">Dúvidas</p>
   <h2>Ficou alguma <em>dúvida?</em></h2>
   <details><summary>Vai aumentar o meu FPS?</summary><p>Depende do seu computador. O app não promete número: ele mede antes e depois para você ver o que mudou na sua máquina.</p></details>
+  <details><summary>O Windows avisou. É vírus?</summary><p>O aviso aparece porque o instalador ainda não tem certificado digital, não porque acharam algo no arquivo. Baixe só por este site, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. <a href="/aviso">Veja todos os avisos</a>.</p></details>
+  <details><summary>O antivírus bloqueou. E agora?</summary><p>Não desligue o antivírus. Compare o código do arquivo com o do site: se for igual, é o nosso, e pode ser alarme falso. Se for diferente, apague. <a href="/aviso#conferir">Conferir o arquivo</a>.</p></details>
   <details><summary>Usar o app pode dar problema no FiveM?</summary><p>O app não altera arquivos do FiveM, não lê a memória do jogo e não injeta código. Os ajustes são do Windows e dos seus dispositivos, e cada um pode ser desfeito.</p></details>
   <details><summary>Ele desliga antivírus ou atualizações?</summary><p>Não. Defender, Firewall e Windows Update ficam como estão.</p></details>
   <details><summary>Ele mexe na BIOS?</summary><p>Só se você quiser. O app mostra o que importa para jogos e abre a BIOS para você. Em alguns modelos da Dell, HP e Lenovo, dá para mudar opções por ele: você escolhe, confirma, e o valor de antes fica guardado. Dá também para escolher por onde o PC inicia. Secure Boot, TPM, senhas e voltagem ficam trancados, e ele nunca atualiza a BIOS.</p></details>
@@ -656,7 +659,7 @@
     </div>
     <nav aria-label="Aplicativo"><h4>Aplicativo</h4><a data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a><a href="#um-clique">Um clique</a><a href="#explorar">Explorar</a><a href="#antes-depois">Antes e depois</a></nav>
     <nav aria-label="Loja"><h4>Loja</h4><a href="#planos">Planos</a><a href="/comprar">Comprar o PRO</a><a href="/pedidos">Pegar a minha KEY</a></nav>
-    <nav aria-label="Suporte"><h4>Suporte</h4><a href="#duvidas">Perguntas frequentes</a><a href="/discord">Suporte no Discord</a><a href="https://discord.gg/plfpvp">Discord da PLF</a><a href="https://plfpvp.com.br/">Servidor PLF PVP</a></nav>
+    <nav aria-label="Suporte"><h4>Suporte</h4><a href="#duvidas">Perguntas frequentes</a><a href="/aviso">O Windows avisou?</a><a href="/discord">Suporte no Discord</a><a href="https://discord.gg/plfpvp">Discord da PLF</a><a href="https://plfpvp.com.br/">Servidor PLF PVP</a></nav>
   </div>
   <p class="legal"><b>PLF Performance Hub</b> é um produto da <b>PRO LEAGUE FIVEM LTDA</b> · CNPJ 60.340.112/0001-13 · Florianópolis/SC · proleaguef.contato@gmail.com<br>Não é afiliado à Rockstar Games, Take-Two, Cfx.re, Riot Games, Valve ou Epic Games.</p>
   <p class="foot-word" aria-hidden="true">PLF Hub</p>
@@ -666,6 +669,12 @@
   <p>Seu sistema está com as animações desligadas, então o site aparece parado.</p>
   <button type="button" class="mini is-red" data-mov-sim>Ligar aqui</button>
   <button type="button" class="mini" data-mov-nao>Deixar assim</button>
+</div>
+
+<div class="pos-baixar fr" data-pos-baixar role="status" hidden>
+  <p><b>Download iniciado.</b> Se o Windows avisar, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</p>
+  <a class="mini is-red" href="/aviso" target="_blank" rel="noopener">Ver todos os avisos</a>
+  <button type="button" class="mini" data-pos-fechar>Fechar</button>
 </div>
 
 <script src="site.js" defer></script>
