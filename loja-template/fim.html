@@ -53,7 +53,7 @@
           if (pediu) return;
           pediu = true;
           await calma();
-          import('https://plf-performance-hub.vercel.app/3d/palco.js').then((m) => m.mount(lab, calma)).catch(() => lab.classList.add('is-still'));
+          import('https://hub.plfpvp.com.br/3d/palco.js').then((m) => m.mount(lab, calma)).catch(() => lab.classList.add('is-still'));
         };
         new IntersectionObserver(([e], io) => { if (e.isIntersecting) { io.disconnect(); liga(); } }, { rootMargin: '700px 0px' }).observe(lab);
         if (!cel) addEventListener('load', () => setTimeout(liga, 900), { once: true });
