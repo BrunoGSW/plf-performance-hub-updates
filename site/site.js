@@ -696,3 +696,5 @@ liveInput();
 tilt();
 void pointToLatest();
 void showPrice();
+// O Firefox não conhece -webkit-user-drag: segura aqui o arrasto de imagens e links.
+document.addEventListener("dragstart", (e) => e.preventDefault());
