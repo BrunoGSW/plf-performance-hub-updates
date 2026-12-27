@@ -6,6 +6,8 @@
 //    transform e opacity. Movimento reduzido: nada anda sozinho e tudo fica no estado final.
 // 4) Vídeos: o do topo escolhe a versão de celular; os outros só carregam perto da tela e só
 //    tocam quando aparecem.
+// 5) A bancada em 3D mora em 3d/palco.js (fonte em web3d/) e só baixa perto da tela.
+// 6) Testes: monitor, reflexo e mira. Tudo medido no navegador da pessoa; nada é enviado.
 
 document.documentElement.classList.add("js");
 
@@ -136,10 +138,7 @@ function oneClick() {
 
 // Rolagem: --p em cada seção com data-progress.
 function scrollProgress() {
-  if (reduce) {
-    for (const el of $$("[data-steps] [data-step], [data-steps] [data-part]")) el.classList.add("is-on");
-    return;
-  }
+  if (reduce) return;
   const items = $$("[data-progress]");
   let queued = false;
   const update = () => {
@@ -155,12 +154,6 @@ function scrollProgress() {
       else p = -r.top / Math.max(1, r.height - vh);
       p = clamp01(p);
       el.style.setProperty("--p", p.toFixed(4));
-      const steps = Number(el.dataset.steps);
-      if (steps) {
-        const step = Math.min(steps - 1, Math.floor(p * steps));
-        for (const s of $$("[data-step]", el)) s.classList.toggle("is-on", Number(s.dataset.step) === step);
-        for (const s of $$("[data-part]", el)) s.classList.toggle("is-on", Number(s.dataset.part) === step);
-      }
       if (el.classList.contains("final")) el.classList.toggle("is-done", p > 0.62);
     }
   };
@@ -192,13 +185,15 @@ function counters() {
   for (const el of els) io.observe(el);
 }
 
-// Gráfico ilustrativo do tempo de cada quadro (desenhado em pixels, sem distorção).
+// Gráfico do tempo de cada quadro. Cada clique cria uma travada, e a média e o 1% low são refeitos na hora,
+// com a mesma conta do aplicativo (1% low = média do 1% de quadros mais lentos).
 function frameGraph() {
   const svg = $(".ft-graph");
   if (!svg) return;
   const line = $(".ft-line", svg);
   const grid = $(".ft-grid", svg);
   const spikesG = $(".ft-spikes", svg);
+  const out = $("[data-ft]");
   const N = 140;
   const SPIKES = { 24: 26, 25: 14, 61: 31, 62: 19, 98: 22, 121: 28 };
   let seed = 7;
@@ -209,12 +204,25 @@ function frameGraph() {
     const h = svg.clientHeight || 160;
     svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
     svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
-    const y = (v) => h - 6 - (v / 34) * (h - 14);
+    const y = (v) => h - 6 - (v / 44) * (h - 14);
     grid.innerHTML = [4.2, 6.9, 16.7, 33.3].map((v) => `<line x1="0" x2="${w}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}"/>`).join("");
     line.setAttribute("d", ms.map((v, i) => `${i ? "L" : "M"}${((i / (N - 1)) * w).toFixed(1)} ${y(v).toFixed(1)}`).join(""));
-    spikesG.innerHTML = Object.keys(SPIKES).filter((i) => SPIKES[i] > 20).map((i) => `<circle cx="${((i / (N - 1)) * w).toFixed(1)}" cy="${y(SPIKES[i]).toFixed(1)}" r="11"/>`).join("");
+    spikesG.innerHTML = ms.map((v, i) => (v > 20 ? `<circle cx="${((i / (N - 1)) * w).toFixed(1)}" cy="${y(v).toFixed(1)}" r="11"/>` : "")).join("");
     svg.style.setProperty("--len", Math.ceil(line.getTotalLength()));
   };
+  const numbers = () => {
+    const avg = (ms.length * 1000) / ms.reduce((a, b) => a + b, 0);
+    const slow = [...ms].sort((a, b) => b - a).slice(0, Math.max(1, Math.round(ms.length * 0.01)));
+    const low = (slow.length * 1000) / slow.reduce((a, b) => a + b, 0);
+    out.innerHTML = `FPS médio <b>${Math.round(avg)}</b>, 1% low <b class="is-bad">${Math.round(low)}</b>.`;
+  };
+  svg.addEventListener("pointerdown", (e) => {
+    const r = svg.getBoundingClientRect();
+    const i = Math.min(N - 1, Math.max(0, Math.round(((e.clientX - r.left) / r.width) * (N - 1))));
+    ms[i] = ms[i] > 20 ? 6.9 : 36 + Math.random() * 6;
+    draw();
+    numbers();
+  });
   draw();
   window.addEventListener("resize", draw);
   const heights = [62, 70, 58, 66, 72, 64, 60, 68, 74, 57, 63, 71, 22, 65, 69, 61, 67, 18, 73, 59];
@@ -307,29 +315,230 @@ function compare() {
   });
 }
 
-// Partículas discretas no topo (só em telas grandes e sem movimento reduzido).
+// Fagulhas no topo: fogem do ponteiro, e o clique solta um punhado. Só em telas grandes e com movimento.
 function embers() {
   const canvas = $(".embers");
+  const hero = $(".hero");
   if (!canvas || reduce || small) return;
   const ctx = canvas.getContext("2d");
   const dpr = Math.min(1.5, window.devicePixelRatio || 1);
   let w = 0, h = 0, on = false;
-  const parts = Array.from({ length: 44 }, () => ({ x: Math.random(), y: Math.random(), v: 0.0006 + Math.random() * 0.0016, s: 0.6 + Math.random() * 1.8, a: 0.25 + Math.random() * 0.6, d: Math.random() * 6.28 }));
+  const hand = { x: -999, y: -999 };
+  const born = (x, y, kick) => ({ x, y, vx: kick ? (Math.random() - 0.5) * 9 : 0, vy: kick ? -Math.random() * 8 - 1 : 0, rise: 0.4 + Math.random() * 1.1, s: 0.8 + Math.random() * 2, a: 0.3 + Math.random() * 0.6, d: Math.random() * 6.28, life: kick ? 90 : Infinity });
+  let parts = [];
   const size = () => { w = canvas.clientWidth; h = canvas.clientHeight; canvas.width = w * dpr; canvas.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
   const frame = () => {
     if (!on) return;
     ctx.clearRect(0, 0, w, h);
+    parts = parts.filter((p) => p.life > 0);
     for (const p of parts) {
-      p.y -= p.v; p.d += 0.01;
-      if (p.y < -0.02) { p.y = 1.02; p.x = Math.random(); }
-      ctx.fillStyle = `rgba(255, ${60 + Math.round(p.s * 30)}, 40, ${p.a * (0.5 + 0.5 * Math.sin(p.d))})`;
-      ctx.fillRect(p.x * w + Math.sin(p.d) * 6, p.y * h, p.s, p.s);
+      const dx = p.x - hand.x, dy = p.y - hand.y, d2 = dx * dx + dy * dy;
+      if (d2 < 19600) { const d = Math.sqrt(d2) || 1, f = (1 - d / 140) * 1.5; p.vx += (dx / d) * f; p.vy += (dy / d) * f; }
+      p.vx *= 0.94; p.vy *= 0.94; p.d += 0.02; p.life -= 1;
+      p.x += p.vx + Math.sin(p.d) * 0.3; p.y += p.vy - p.rise;
+      if (p.y < -10 && p.life === Infinity) { p.y = h + 10; p.x = Math.random() * w; }
+      const glow = Math.min(1, Math.hypot(p.vx, p.vy) / 4);
+      const alpha = p.a * (0.55 + 0.45 * Math.sin(p.d)) + glow * 0.5;
+      ctx.fillStyle = `rgba(255, ${70 + Math.round(glow * 130)}, ${40 + Math.round(glow * 70)}, ${Math.min(1, alpha) * Math.min(1, p.life / 30)})`;
+      ctx.fillRect(p.x, p.y, p.s + glow * 1.6, p.s + glow * 1.6);
     }
     requestAnimationFrame(frame);
   };
   size();
+  parts = Array.from({ length: 130 }, () => born(Math.random() * w, Math.random() * h, false));
   window.addEventListener("resize", size);
+  const at = (e) => { const r = canvas.getBoundingClientRect(); hand.x = e.clientX - r.left; hand.y = e.clientY - r.top; };
+  hero.addEventListener("pointermove", at);
+  hero.addEventListener("pointerleave", () => { hand.x = -999; });
+  hero.addEventListener("pointerdown", (e) => { at(e); if (parts.length < 600) for (let i = 0; i < 40; i += 1) parts.push(born(hand.x, hand.y, true)); });
   new IntersectionObserver(([entry]) => { const was = on; on = entry.isIntersecting; if (on && !was) requestAnimationFrame(frame); }).observe(canvas);
+}
+
+// A bancada em 3D só baixa quando a pessoa chega perto dela.
+function lab() {
+  const root = $("[data-lab]");
+  if (!root) return;
+  new IntersectionObserver(([entry], io) => {
+    if (!entry.isIntersecting) return;
+    io.disconnect();
+    import("./3d/palco.js").then((m) => m.mount(root)).catch(() => root.classList.add("is-still"));
+  }, { rootMargin: "900px 0px" }).observe(root);
+}
+
+const mean = (list) => Math.round(list.reduce((a, b) => a + b, 0) / list.length);
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const results = {};
+
+// Teste do monitor: conta quantos quadros o navegador desenha por segundo. As três pistas andam na mesma
+// velocidade; só muda quantas vezes por segundo cada uma é redesenhada.
+function screenTest() {
+  const box = $("[data-pistas]");
+  if (!box) return;
+  const runners = $$("[data-corre]", box).map((el) => ({ el, fps: Number(el.dataset.corre), last: 0 }));
+  const num = $("[data-hz]"), text = $("[data-hz-texto]"), short = $("[data-hz-curto]");
+  let on = false, last = 0, gaps = [], shown = 0;
+  const read = () => {
+    // A mediana dos intervalos ignora um quadro perdido aqui e ali.
+    const sorted = [...gaps].sort((a, b) => a - b);
+    const hz = Math.round(1000 / sorted[Math.floor(sorted.length / 2)]);
+    const near = [30, 48, 50, 60, 75, 90, 100, 120, 144, 165, 170, 180, 200, 240, 280, 300, 360, 480, 500, 540].reduce((a, b) => (Math.abs(b - hz) < Math.abs(a - hz) ? b : a));
+    const value = Math.abs(near - hz) <= near * 0.03 ? near : hz;
+    if (value === shown) return;
+    shown = value;
+    num.textContent = value;
+    short.textContent = `${value}`;
+    text.textContent = value < 75
+      ? "Se o seu monitor é de 120 Hz ou mais, o Windows pode estar em uma taxa menor. O Hub confere e leva você ao ajuste."
+      : "Sua tela está rápida. Compare as três linhas: a de baixo é a sua.";
+  };
+  const frame = (now) => {
+    if (!on) return;
+    requestAnimationFrame(frame);
+    if (last && now - last < 200) { gaps.push(now - last); if (gaps.length > 240) gaps.shift(); if (gaps.length >= 60 && gaps.length % 30 === 0) read(); }
+    last = now;
+    if (reduce) return;
+    const w = box.clientWidth;
+    for (const r of runners) {
+      if (r.fps && now - r.last < 1000 / r.fps - 1) continue;
+      r.last = now;
+      r.el.style.transform = `translateX(${((now * 0.42) % (w + 90)) - 90}px)`;
+    }
+  };
+  new IntersectionObserver(([e]) => { const was = on; on = e.isIntersecting; if (on && !was) { last = 0; gaps = []; requestAnimationFrame(frame); } }, { threshold: 0.2 }).observe(box);
+}
+
+// Teste de reflexo: do quadro vermelho ao clique. 5 tentativas, média de todas.
+function reflexTest() {
+  const pad = $("[data-reflexo]");
+  if (!pad) return;
+  const title = $("[data-reflexo-t]"), sub = $("[data-reflexo-s]"), num = $("[data-reflexo-n]"), text = $("[data-reflexo-r]"), copy = $("[data-copiar='reflexo']");
+  let state = "idle", timer = 0, since = 0, tries = [];
+  const set = (s, t, u) => { state = s; pad.dataset.estado = s; title.textContent = t; sub.textContent = u; };
+  const arm = () => {
+    set("wait", "Espere…", `Tentativa ${tries.length + 1} de 5`);
+    timer = setTimeout(() => requestAnimationFrame((now) => { since = now; set("go", "Agora!", ""); }), 1200 + Math.random() * 2600);
+  };
+  const press = (when) => {
+    if (state === "idle" || state === "done") { tries = []; num.textContent = "--"; copy.hidden = true; text.textContent = "5 tentativas. O tempo inclui o atraso do mouse e da tela."; return arm(); }
+    if (state === "wait") { clearTimeout(timer); return set("early", "Cedo demais", "Clique para tentar de novo."); }
+    if (state === "early" || state === "hit") return arm();
+    const ms = Math.max(1, Math.round(when - since));
+    tries.push(ms);
+    num.textContent = mean(tries);
+    if (tries.length < 5) return set("hit", `${ms} ms`, "Clique para a próxima.");
+    set("done", `${mean(tries)} ms`, "Clique para começar de novo.");
+    text.textContent = `Melhor: ${Math.min(...tries)} ms. Pior: ${Math.max(...tries)} ms.`;
+    results.reflexo = `Fiz ${mean(tries)} ms de média no teste de reflexo do PLF Hub (melhor: ${Math.min(...tries)} ms). Faz o seu:`;
+    copy.hidden = false;
+  };
+  // pointerdown conta o instante do aperto; o teclado usa o clique.
+  pad.addEventListener("pointerdown", (e) => { if (e.button === 0) press(e.timeStamp); });
+  pad.addEventListener("click", (e) => { if (e.detail === 0) press(e.timeStamp); });
+}
+
+// Teste de mira: 20 alvos, um por vez, dentro da arena.
+function aimTest() {
+  const box = $("[data-mira]");
+  if (!box) return;
+  const go = $("[data-mira-go]"), num = $("[data-mira-n]"), text = $("[data-mira-r]"), copy = $("[data-copiar='mira']");
+  const TOTAL = 20;
+  let hits = [], miss = 0, since = 0, target = null;
+  const place = () => {
+    target?.remove();
+    target = document.createElement("i");
+    target.className = "alvo";
+    const size = Math.max(34, Math.min(60, box.clientWidth * 0.06));
+    target.style.cssText = `width:${size}px;height:${size}px;left:${Math.random() * (box.clientWidth - size)}px;top:${Math.random() * (box.clientHeight - size)}px`;
+    box.append(target);
+    since = performance.now();
+  };
+  const end = () => {
+    target?.remove();
+    target = null;
+    box.classList.remove("is-on");
+    go.hidden = false;
+    $("b", go).textContent = "De novo";
+    const rate = Math.round((TOTAL / (TOTAL + miss)) * 100);
+    num.textContent = mean(hits);
+    text.textContent = `Precisão de ${rate}%. ${miss === 0 ? "Nenhum clique fora." : miss === 1 ? "1 clique fora." : `${miss} cliques fora.`}`;
+    results.mira = `Fiz ${mean(hits)} ms por alvo com ${rate}% de precisão no teste de mira do PLF Hub. Faz o seu:`;
+    copy.hidden = false;
+  };
+  go.addEventListener("click", () => {
+    hits = []; miss = 0; copy.hidden = true;
+    num.textContent = "0/20";
+    text.textContent = "Clique fora do alvo conta como erro.";
+    go.hidden = true;
+    box.classList.add("is-on");
+    place();
+  });
+  box.addEventListener("pointerdown", (e) => {
+    if (!target || e.button !== 0) return;
+    e.preventDefault();
+    const r = box.getBoundingClientRect();
+    const x = e.clientX - r.left, y = e.clientY - r.top;
+    const shot = document.createElement("i");
+    const good = e.target === target;
+    shot.className = good ? "tiro is-bom" : "tiro";
+    shot.style.cssText = `left:${x}px;top:${y}px`;
+    shot.addEventListener("animationend", () => shot.remove());
+    box.append(shot);
+    if (!good) { miss += 1; return; }
+    hits.push(performance.now() - since);
+    num.textContent = `${hits.length}/20`;
+    if (hits.length >= TOTAL) end(); else place();
+  });
+}
+
+function copyResult() {
+  for (const b of $$("[data-copiar]")) {
+    b.addEventListener("click", async () => {
+      const said = b.textContent;
+      try { await navigator.clipboard.writeText(`${results[b.dataset.copiar]} ${location.origin}/#teste`); b.textContent = "Copiado"; }
+      catch { b.textContent = "Não deu para copiar"; }
+      await wait(1600);
+      b.textContent = said;
+    });
+  }
+}
+
+// O teclado e o mouse do visitante acendem o desenho da seção Input.
+function liveInput() {
+  const section = $(".input");
+  if (!section) return;
+  let on = false;
+  new IntersectionObserver(([e]) => { on = e.isIntersecting; }, { threshold: 0.1 }).observe(section);
+  const keys = Object.fromEntries($$(".keys [data-tecla]", section).map((k) => [k.dataset.tecla, k]));
+  const light = (e, down) => {
+    if (!on) return;
+    const k = keys[e.code];
+    if (!k) return;
+    if (down) $(".keys", section).classList.add("is-live");
+    k.classList.toggle("is-down", down);
+  };
+  window.addEventListener("keydown", (e) => light(e, true));
+  window.addEventListener("keyup", (e) => light(e, false));
+  const mouse = $(".mouse-art", section);
+  section.addEventListener("pointerdown", (e) => mouse.classList.add(e.button === 2 ? "is-r" : "is-l"));
+  window.addEventListener("pointerup", () => mouse.classList.remove("is-l", "is-r"));
+  section.addEventListener("wheel", (e) => mouse.style.setProperty("--roda", `${Math.sign(e.deltaY) * 7}px`), { passive: true });
+}
+
+// O cartão do PRO inclina com o ponteiro, e a luz acompanha.
+function tilt() {
+  if (reduce || !window.matchMedia("(hover: hover)").matches) return;
+  for (const card of $$(".plan-pro, .ficha figure")) {
+    card.classList.add("inclina");
+    card.addEventListener("pointermove", (e) => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      card.style.setProperty("--rx", `${(0.5 - y) * 7}deg`);
+      card.style.setProperty("--ry", `${(x - 0.5) * 9}deg`);
+      card.style.setProperty("--mx", `${x * 100}%`);
+      card.style.setProperty("--my", `${y * 100}%`);
+    });
+    card.addEventListener("pointerleave", () => { card.style.setProperty("--rx", "0deg"); card.style.setProperty("--ry", "0deg"); });
+  }
 }
 
 watchBar();
@@ -342,5 +551,12 @@ counters();
 tabs();
 compare();
 embers();
+lab();
+screenTest();
+reflexTest();
+aimTest();
+copyResult();
+liveInput();
+tilt();
 void pointToLatest();
 void showPrice();

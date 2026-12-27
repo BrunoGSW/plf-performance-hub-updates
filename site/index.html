@@ -31,7 +31,8 @@
     <span>PLF Hub</span>
   </a>
   <nav class="bar-nav" aria-label="Seções">
-    <a href="#um-clique">Um clique</a>
+    <a href="#em-3d">Em 3D</a>
+    <a href="#teste">Testes</a>
     <a href="#explorar">Explorar</a>
     <a href="#planos">Planos</a>
     <a href="#duvidas">Dúvidas</a>
@@ -60,7 +61,7 @@
     <ul class="chips"><li>Grátis</li><li>Mostra antes, desfaz depois</li><li>Não toca nos arquivos do jogo</li></ul>
     <div class="hero-actions">
       <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
-      <a class="btn btn-line btn-xl" href="#um-clique">Conhecer o aplicativo</a>
+      <a class="btn btn-line btn-xl" href="#em-3d">Mexer no PC em 3D</a>
     </div>
   </div>
   <dl class="strip">
@@ -74,6 +75,98 @@
   </button>
 </section>
 
+<!-- 2. A bancada: o PC em 3D do próprio aplicativo, para girar, abrir e desmontar (web3d/ → 3d/palco.js). -->
+<section class="lab" id="em-3d" data-lab data-cena="pecas" aria-labelledby="lab-t">
+  <div class="lab-view">
+    <img class="lab-still" data-lab-still src="img/w/lab-pc.webp" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <div class="lab-canvas" data-lab-canvas tabindex="0" role="img" aria-label="PC em 3D. Arraste ou use as setas para girar. A lista ao lado abre cada peça."></div>
+    <div class="lab-veil" data-lab-veil></div>
+    <div class="lab-tags" data-lab-tags></div>
+    <p class="lab-line" data-lab-line></p>
+    <p class="lab-load" data-lab-load role="status"></p>
+    <p class="lab-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M3 12h18"/></svg>Arraste para girar</p>
+  </div>
+  <div class="lab-ui">
+    <p class="eyebrow">Mexa à vontade</p>
+    <h2 id="lab-t">Abra o PC<br><em>com a mão</em></h2>
+
+    <div class="lab-panel" role="tabpanel" id="m-pecas" aria-labelledby="c-pecas">
+      <div data-lab-parts class="lab-parts">
+        <p class="lab-lead">Clique em uma peça.</p>
+        <button type="button" data-part="cpu">Processador</button>
+        <button type="button" data-part="gpu">Placa de vídeo</button>
+        <button type="button" data-part="memory">Memória</button>
+        <button type="button" data-part="storage">SSD</button>
+        <button type="button" data-part="motherboard">Placa-mãe</button>
+        <button type="button" data-part="cooling">Refrigeração</button>
+        <button type="button" data-part="battery" hidden>Bateria</button>
+      </div>
+      <div class="seg" data-lab-kind role="group" aria-label="Tipo de computador">
+        <button type="button" data-kind="pc" aria-pressed="true">PC</button>
+        <button type="button" data-kind="notebook" aria-pressed="false">Notebook</button>
+      </div>
+      <div class="lab-part" data-lab-part hidden>
+        <h3 data-part-name></h3>
+        <p class="lab-tagline" data-part-tagline></p>
+        <p data-part-text></p>
+        <p class="lab-hub"><b>O Hub lê</b> <span data-part-hub></span></p>
+        <div class="lab-nav"><button type="button" class="mini" data-part-back>Voltar</button><button type="button" class="mini is-red" data-part-next>Próxima peça</button></div>
+      </div>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-abrir" aria-labelledby="c-abrir" hidden>
+      <p class="lab-lead">Puxe o controle. Arraste para girar.</p>
+      <label class="slide"><span>Montado</span><input type="range" min="0" max="100" value="100" data-explode aria-label="Quanto o PC está desmontado"><span>Desmontado</span></label>
+      <p>No aplicativo, essa cena é montada com as peças que o Windows informa do seu PC.</p>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-quadros" aria-labelledby="c-quadros" hidden>
+      <p class="lab-lead">Aumente as travadas. A média nem se mexe.</p>
+      <div class="seg" role="group" aria-label="FPS médio">
+        <button type="button" data-fps="60" aria-pressed="false">60</button><button type="button" data-fps="144" aria-pressed="true">144</button><button type="button" data-fps="240" aria-pressed="false">240</button>
+      </div>
+      <label class="slide"><span>Liso</span><input type="range" min="0" max="100" value="0" data-rough aria-label="Travadas"><span>Travando</span></label>
+      <dl class="lab-nums"><div><dt>FPS médio</dt><dd data-avg>144</dd></div><div><dt>1% low</dt><dd data-low></dd></div><div><dt>Pior quadro</dt><dd><span data-worst></span> <small>ms</small></dd></div></dl>
+      <p class="lab-note">Simulação: cada placa é um quadro. No jogo, o Hub mede os seus.</p>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-mouse" aria-labelledby="c-mouse" hidden>
+      <p class="lab-lead">Mexa rápido em cima do tapete.</p>
+      <p class="lab-big"><b data-motion>0</b> <span>movimentos por segundo</span></p>
+      <p data-motion-best>Medido agora, no seu mouse.</p>
+      <p class="lab-note">É o que chega a esta página. O navegador pode mostrar menos do que o mouse manda.</p>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-console" aria-labelledby="c-console" hidden>
+      <p class="lab-lead">Aperte uma tecla e puxe a alavanca.</p>
+      <div class="lab-keys">
+        <button type="button" data-key="0" aria-pressed="true">Windows</button><button type="button" data-key="1" aria-pressed="false">Gráficos</button><button type="button" data-key="2" aria-pressed="false">NVIDIA</button><button type="button" data-key="3" aria-pressed="false">FiveM</button><button type="button" data-key="4" aria-pressed="false">Inicialização</button><button type="button" data-key="5" aria-pressed="false">Diagnóstico</button>
+      </div>
+      <p data-key-text></p>
+      <ol class="lab-loop"><li data-loop>Lê</li><li data-loop>Recomenda</li><li data-loop>Você decide</li><li data-loop>Confere</li></ol>
+      <button type="button" class="mini is-red" data-loop-act>Analisar</button>
+      <p class="lab-note">Demonstração. Nada muda no seu PC.</p>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-rede" aria-labelledby="c-rede" hidden>
+      <p class="lab-lead">Escolha um problema e olhe o adversário.</p>
+      <div class="lab-keys">
+        <button type="button" data-mood="stable" aria-pressed="true">Estável</button><button type="button" data-mood="jitter" aria-pressed="false">Oscilando</button><button type="button" data-mood="loss" aria-pressed="false">Perdendo pacotes</button><button type="button" data-mood="ping" aria-pressed="false">Ping alto</button>
+      </div>
+      <p data-mood-text>Os pacotes chegam no mesmo ritmo. O que você vê é quase onde o adversário está.</p>
+      <p class="lab-note">Simulação. Contorno: onde ele está. Cheio: o que você vê.</p>
+    </div>
+  </div>
+  <div class="lab-dock" role="tablist" aria-label="Cenas em 3D" data-lab-dock>
+    <button role="tab" id="c-pecas" aria-controls="m-pecas" aria-selected="true" data-cena="pecas" data-titulo="Abra o PC|com a mão">Peças</button>
+    <button role="tab" id="c-abrir" aria-controls="m-abrir" aria-selected="false" tabindex="-1" data-cena="abrir" data-titulo="Desmonte|peça por peça">Desmontar</button>
+    <button role="tab" id="c-quadros" aria-controls="m-quadros" aria-selected="false" tabindex="-1" data-cena="quadros" data-titulo="Crie uma|travada">Quadros</button>
+    <button role="tab" id="c-mouse" aria-controls="m-mouse" aria-selected="false" tabindex="-1" data-cena="mouse" data-titulo="Meça o|seu mouse">Mouse</button>
+    <button role="tab" id="c-console" aria-controls="m-console" aria-selected="false" tabindex="-1" data-cena="console" data-titulo="Você|no controle">Console</button>
+    <button role="tab" id="c-rede" aria-controls="m-rede" aria-selected="false" tabindex="-1" data-cena="rede" data-titulo="Estrague|a conexão">Internet</button>
+  </div>
+</section>
+
 <!-- 2. Números que ganham vida: só conta, nenhum ganho inventado. -->
 <section class="perf" id="performance" data-progress>
   <div class="perf-sticky">
@@ -85,7 +178,7 @@
         <path class="ft-line" d=""/>
         <g class="ft-spikes"></g>
       </svg>
-      <figcaption>Ilustração: o tempo de cada quadro. Os picos são as travadas que o FPS médio esconde e que o 1% low mostra.</figcaption>
+      <figcaption><b>Clique no gráfico para criar uma travada.</b> <span data-ft>FPS médio e 1% low mudam na hora.</span></figcaption>
     </figure>
     <div class="meters">
       <article class="meter">
@@ -118,6 +211,38 @@
       </article>
     </div>
     <p class="perf-foot">O PLF Hub mede o seu PC antes e depois. Nenhum número aqui é promessa: o resultado que vale é o da sua máquina.</p>
+  </div>
+</section>
+
+<!-- Teste agora: três medições de verdade, feitas no navegador do visitante. -->
+<section class="teste" id="teste">
+  <div class="sec-head">
+    <p class="eyebrow">Teste agora</p>
+    <h2>Seu setup<br><em>está pronto?</em></h2>
+    <p>Três testes de verdade, aqui na página. Sem instalar nada.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Testes" data-testes>
+    <button role="tab" id="t-tela" aria-controls="p-tela" aria-selected="true">Monitor</button>
+    <button role="tab" id="t-reflexo" aria-controls="p-reflexo" aria-selected="false" tabindex="-1">Reflexo</button>
+    <button role="tab" id="t-mira" aria-controls="p-mira" aria-selected="false" tabindex="-1">Mira</button>
+  </div>
+  <div class="arena fr">
+    <div role="tabpanel" id="p-tela" aria-labelledby="t-tela" class="arena-in">
+      <div class="pistas" data-pistas>
+        <div class="pista"><span>30</span><i data-corre="30"></i></div>
+        <div class="pista"><span>60</span><i data-corre="60"></i></div>
+        <div class="pista is-sua"><span data-hz-curto>Sua tela</span><i data-corre="0"></i></div>
+      </div>
+      <div class="arena-res"><p class="arena-num"><b data-hz>--</b> <span>Hz na sua tela</span></p><p data-hz-texto>Medindo…</p></div>
+    </div>
+    <div role="tabpanel" id="p-reflexo" aria-labelledby="t-reflexo" class="arena-in" hidden>
+      <button type="button" class="reflexo" data-reflexo><b data-reflexo-t>Clique para começar</b><span data-reflexo-s>Quando ficar vermelho, clique o mais rápido que puder.</span></button>
+      <div class="arena-res"><p class="arena-num"><b data-reflexo-n>--</b> <span>ms, sua média</span></p><p data-reflexo-r>5 tentativas. O tempo inclui o atraso do mouse e da tela.</p><button type="button" class="mini" data-copiar="reflexo" hidden>Copiar resultado</button></div>
+    </div>
+    <div role="tabpanel" id="p-mira" aria-labelledby="t-mira" class="arena-in" hidden>
+      <div class="mira" data-mira><button type="button" class="mira-go" data-mira-go><b>Começar</b><span>20 alvos. Acerte todos.</span></button></div>
+      <div class="arena-res"><p class="arena-num"><b data-mira-n>--</b> <span>ms por alvo</span></p><p data-mira-r>No Hub, o Treino de mira guarda a sua evolução.</p><button type="button" class="mini" data-copiar="mira" hidden>Copiar resultado</button></div>
+    </div>
   </div>
 </section>
 
@@ -325,6 +450,7 @@
     <div class="input-scene" aria-hidden="true">
       <svg class="mouse-art" viewBox="0 0 200 300">
         <path class="m-body" d="M100 18c-44 0-70 36-70 92v74c0 62 32 98 70 98s70-36 70-98v-74c0-56-26-92-70-92z"/>
+        <path class="m-l" d="M97 20c-40 2-66 36-67 90v4h67z"/><path class="m-r" d="M103 20c40 2 66 36 67 90v4h-67z"/>
         <path class="m-split" d="M100 18v96M30 114h140"/>
         <rect class="m-wheel" x="93" y="54" width="14" height="34" rx="7"/>
         <path class="m-glow" d="M46 236c14 30 34 42 54 42s40-12 54-42"/>
@@ -334,15 +460,16 @@
         <div class="pulse-row" style="--gap: 1"><span>1000 Hz</span><div class="pulse-track"><i></i></div></div>
       </div>
       <div class="keys">
-        <i></i><i></i><i class="k-w"></i><i></i><i></i><i></i>
-        <i></i><i class="k-a"></i><i class="k-s"></i><i class="k-d"></i><i></i><i></i>
-        <i></i><i></i><i></i><i></i><i></i><i></i>
-        <i class="k-space"></i>
+        <i data-tecla="Tab">Tab</i><i data-tecla="KeyQ">Q</i><i class="k-w" data-tecla="KeyW">W</i><i data-tecla="KeyE">E</i><i data-tecla="KeyR">R</i><i data-tecla="KeyT">T</i>
+        <i data-tecla="CapsLock">Caps</i><i class="k-a" data-tecla="KeyA">A</i><i class="k-s" data-tecla="KeyS">S</i><i class="k-d" data-tecla="KeyD">D</i><i data-tecla="KeyF">F</i><i data-tecla="KeyG">G</i>
+        <i data-tecla="ShiftLeft">Shift</i><i data-tecla="KeyZ">Z</i><i data-tecla="KeyX">X</i><i data-tecla="KeyC">C</i><i data-tecla="KeyV">V</i><i data-tecla="KeyB">B</i>
+        <i class="k-space" data-tecla="Space"></i>
       </div>
     </div>
     <div class="input-copy">
       <p class="eyebrow">Mouse e teclado</p>
       <h2>Cada <em>milissegundo</em> importa</h2>
+      <p class="lab-lead">Aperte W, A, S, D e clique: o desenho responde.</p>
       <ul>
         <li><b>Mira 1:1.</b> Desliga a aceleração do Windows: o mouse responde direto.</li>
         <li><b>Taxa do mouse.</b> O app lê os Hz que o aparelho informa e avisa se está baixa. Não troca sozinho para a maior.</li>
@@ -385,34 +512,6 @@
     </article>
   </div>
   <p class="note">Gameplay de FiveM enviado pela PLF. Os nomes dos jogos só indicam compatibilidade: não há parceria com os estúdios. O app não altera arquivos dos jogos, não lê a memória deles e não injeta nada.</p>
-</section>
-
-<!-- 9. Por dentro: a placa-mãe acende peça por peça com a rolagem. -->
-<section class="inside" id="dentro" data-progress data-steps="6">
-  <div class="inside-sticky">
-    <div class="inside-copy">
-      <p class="eyebrow">Peça por peça</p>
-      <h2>Por dentro do <em>PLF Hub</em></h2>
-      <ol class="inside-list">
-        <li data-step="0"><b>CPU</b> Uso por núcleo, frequência agora e o plano de energia. Marca o possível gargalo.</li>
-        <li data-step="1"><b>GPU</b> Driver com versão e data, temperatura, memória de vídeo e as chaves do driver.</li>
-        <li data-step="2"><b>RAM</b> Velocidade de fábrica contra a velocidade em uso, canais e quanto o jogo ocupa.</li>
-        <li data-step="3"><b>SSD</b> Espaço livre e o que pode sair com segurança.</li>
-        <li data-step="4"><b>Monitor</b> Frequência em uso contra a máxima, resolução e HDR.</li>
-        <li data-step="5"><b>Input</b> Mouse e teclado identificados, taxa do mouse e aceleração do Windows.</li>
-      </ol>
-    </div>
-    <div class="board-view" aria-hidden="true">
-      <div class="board">
-        <div class="part p-io" data-part="4"><span>Monitor</span></div>
-        <div class="part p-usb" data-part="5"><span>Input</span></div>
-        <div class="part p-cpu" data-part="0"><span>CPU</span></div>
-        <div class="part p-ram" data-part="2"><i></i><i></i><i></i><i></i><span>RAM</span></div>
-        <div class="part p-ssd" data-part="3"><span>SSD</span></div>
-        <div class="part p-gpu" data-part="1"><span>GPU</span></div>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- 10. Planos. Preço vem de config.json; a compra só abre quando o fluxo real existir. -->
