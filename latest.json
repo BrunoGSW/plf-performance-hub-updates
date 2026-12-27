@@ -1,11 +1,11 @@
 {
-  "notes": "O Hub diz de onde vem o problema: raio-x do servidor FiveM, erro de hardware com endereço, ping com a internet ocupada, ligação com o roteador e memória de vídeo que transborda. Tudo só de leitura.",
+  "notes": "O PRO está à venda: compre pela loja da PLF e receba a KEY no chat do pedido.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDhxRXFSTjUzTVl6QTErc0ZSYnZqakJwbmxNSzQ0dStwSFhrVHRXMjhCZjUwVGdqL0pCczRycWNPcHd1TDA5cnRwNHY1L29LQXJ3ZWFSajFUalJNeWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwODcxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzUuMApETWxkWjNXdW51ZEtoZUhScER0SDhzNGlyWk43SzErRDhENDFuWVptWCtpU2grL0hTZXVyZittdU9xcy9VSUs0YWttZmZaWnVyQi8xRWFPQWM4WGpBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.75.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDczMEZwMitaQjFwSERmbHk1MHJYOG9zdkdtc2Z1SXkxREdqeVRPcXlXVUlNdTJNelVWWER1dXdHL25zd2d1RFA1b2toSjdyeVFBSGNsdi82bUxyNXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQwNDE1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzYuMAp6U0gycS9zUG96ak11RTg1UVo0bVc0YmNrT0VlRFdsT01tZ0hrU2tVTElzbEliTXRnRDNnLzRwWThIUGxGaWJtYS9KcmM5RFFpWXJyRnJUc0pQM2xCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.76.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-27T00:28:25Z",
-  "version": "0.75.0"
+  "pub_date": "2026-12-27T03:00:26Z",
+  "version": "0.76.0"
 }
