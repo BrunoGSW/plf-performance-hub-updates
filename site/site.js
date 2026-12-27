@@ -45,7 +45,7 @@ async function showPrice() {
     const checkout = https(pro?.checkout_url);
     const orders = https(pro?.orders_url);
     if (pro?.sale_open === true && checkout) {
-      for (const buy of $$("[data-buy]")) buy.href = checkout;
+      for (const buy of $$("[data-buy], [data-orders-buy]")) buy.href = checkout;
       if (orders) for (const link of $$("[data-orders]")) link.href = orders;
     } else if (pro?.sale_open === false) {
       for (const buy of $$("[data-buy]")) {
@@ -53,7 +53,7 @@ async function showPrice() {
         buy.setAttribute("aria-disabled", "true");
         buy.textContent = "Venda abre em breve";
       }
-      for (const link of $$("[data-orders]")) link.hidden = true;
+      for (const link of $$("[data-orders], [data-orders-buy]")) link.hidden = true;
       for (const el of $$("[data-sale]")) el.textContent = el.dataset.closed ?? "";
     }
   } catch {

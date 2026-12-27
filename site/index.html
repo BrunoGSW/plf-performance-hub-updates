@@ -6,7 +6,7 @@
 <title>PLF Performance Hub: seu PC pode muito mais</title>
 <meta name="description" content="O PLF Performance Hub mostra o seu PC em 3D, aponta o que está segurando o desempenho e otimiza em um clique, com lista antes e desfazer depois. Grátis para Windows 10 e 11. Feito pela Pro League para quem joga FiveM.">
 <meta name="claude:search" content="Página de vendas e download do PLF Performance Hub, aplicativo de desempenho para Windows da Pro League (FiveM PvP). Vídeo no topo, demonstração do um clique com telas reais, exploração por categoria, comparação antes e depois arrastável, PCs de entrada a topo de linha, mouse e teclado, jogos, placa-mãe em 3D, planos FREE e PRO, dúvidas e encerramento com monitor em 3D. Também chamada de landing page ou site do PLF Hub.">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#030303">
 <meta property="og:type" content="website">
 <meta property="og:title" content="PLF Performance Hub: seu PC pode muito mais">
 <meta property="og:description" content="Seu PC. Seu desempenho. Seu controle. Grátis para Windows.">
@@ -15,7 +15,8 @@
 <link rel="canonical" href="https://plf-performance-hub.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/saira-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/w/hero-poster-1280.webp" as="image" media="(min-width: 721px)">
 <link rel="preload" href="img/w/hero-m-poster-720.webp" as="image" media="(max-width: 720px)">
 <link rel="stylesheet" href="site.css">
@@ -24,10 +25,10 @@
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="bar">
+<header class="bar fr">
   <a class="brand" href="#topo" aria-label="PLF Performance Hub, início">
-    <img src="img/simbolo.svg" alt="" width="32" height="32">
-    <span>Performance<br>Hub</span>
+    <img src="img/simbolo.svg" alt="" width="34" height="30">
+    <span>PLF Hub</span>
   </a>
   <nav class="bar-nav" aria-label="Seções">
     <a href="#um-clique">Um clique</a>
@@ -35,6 +36,8 @@
     <a href="#planos">Planos</a>
     <a href="#duvidas">Dúvidas</a>
   </nav>
+  <span class="bar-live">Versão <span data-version>0.76.0</span></span>
+  <a class="btn btn-line btn-sm bar-buy" href="#planos">PRO</a>
   <a class="btn btn-sm" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a>
 </header>
 
@@ -49,30 +52,33 @@
       data-src="media/hero.mp4" data-src-mobile="media/hero-m.mp4"></video>
     <div class="hero-shade"></div>
     <canvas class="embers" aria-hidden="true"></canvas>
-    <svg class="hud" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M2 14V2h12M86 2h12v12M98 86v12H86M14 98H2V86"/>
-    </svg>
   </div>
   <div class="hero-copy">
-    <p class="hero-brand"><img src="img/simbolo.svg" alt="" width="40" height="40"> PLF Performance Hub</p>
-    <h1>Seu PC pode<br>muito mais.</h1>
-    <p class="hero-lead">Transforme seu computador em uma máquina preparada para entregar o máximo desempenho.</p>
+    <p class="eyebrow">O aplicativo da Pro League</p>
+    <h1>Seu PC pode<br><mark>muito mais</mark></h1>
+    <p class="hero-lead"><b>Deixe o seu computador pronto para jogar.</b> O Hub mostra o que está segurando o seu PC e arruma em um clique.</p>
+    <ul class="chips"><li>Grátis</li><li>Mostra antes, desfaz depois</li><li>Não toca nos arquivos do jogo</li></ul>
     <div class="hero-actions">
       <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
       <a class="btn btn-line btn-xl" href="#um-clique">Conhecer o aplicativo</a>
     </div>
-    <p class="hero-facts">Grátis para Windows 10 e 11. Versão <span data-version>0.76.0</span>.</p>
   </div>
+  <dl class="strip">
+    <div><dt>Versão</dt><dd data-version>0.76.0</dd></div>
+    <div><dt>Windows</dt><dd>10 e 11</dd></div>
+    <div><dt>FREE</dt><dd>R$ 0</dd></div>
+    <div><dt>PRO, uma vez só</dt><dd data-price>Ver na loja</dd></div>
+  </dl>
   <button class="video-toggle" type="button" data-video-toggle aria-label="Pausar o vídeo">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-pause" d="M5 3h3v14H5zM12 3h3v14h-3z"/><path class="i-play" d="M6 3l11 7-11 7z"/></svg>
   </button>
-  <a class="scroll-cue" href="#performance" aria-label="Rolar para a próxima seção"><span></span></a>
 </section>
 
 <!-- 2. Números que ganham vida: só conta, nenhum ganho inventado. -->
 <section class="perf" id="performance" data-progress>
   <div class="perf-sticky">
-    <h2 class="perf-title"><span>Performance não é acaso.</span> <span>É configuração.</span></h2>
+    <p class="eyebrow">Performance</p>
+    <h2 class="perf-title"><span>Performance não é acaso</span> <span>É configuração</span></h2>
     <figure class="ft">
       <svg class="ft-graph" viewBox="0 0 1000 240" preserveAspectRatio="none" aria-hidden="true">
         <g class="ft-grid"></g>
@@ -118,11 +124,12 @@
 <!-- 3. Um clique: a gravação real do app, com a reação ao clique por cima. -->
 <section class="oneclick" id="um-clique">
   <div class="sec-head">
-    <h2>Um clique muda tudo.</h2>
+    <p class="eyebrow">Demonstração</p>
+    <h2>Um clique<br><em>muda tudo</em></h2>
     <p>O app de verdade: a Central com o PC em 3D, a placa de vídeo de perto e o botão Otimizar meu PC. Ele analisa, mostra a lista e só mexe com a sua autorização.</p>
   </div>
   <div class="device-wrap" data-progress="enter">
-    <div class="device">
+    <div class="device fr">
       <video class="oc-video" muted playsinline preload="none" aria-label="Demonstração gravada do aplicativo: a Central com o PC em 3D, a placa de vídeo de perto, o clique em Otimizar meu PC, a análise e a lista de mudanças para autorizar"
         poster="img/w/oneclick-poster-1280.webp" data-src="media/oneclick.mp4" data-lazy-video data-oneclick></video>
       <div class="burst" aria-hidden="true">
@@ -134,10 +141,10 @@
     </div>
   </div>
   <ol class="oc-steps">
-    <li><b>Mostra antes.</b> A tela lista cada mudança e o motivo.</li>
-    <li><b>Você autoriza.</b> Nada muda sem o seu clique.</li>
-    <li><b>Confere depois.</b> Lê de novo e só marca como feito o que o Windows confirmou.</li>
-    <li><b>Desfaz.</b> Cada mudança guarda o valor de antes.</li>
+    <li><b>Mostra antes</b> A tela lista cada mudança e o motivo.</li>
+    <li><b>Você autoriza</b> Nada muda sem o seu clique.</li>
+    <li><b>Confere depois</b> Lê de novo e só marca como feito o que o Windows confirmou.</li>
+    <li><b>Desfaz</b> Cada mudança guarda o valor de antes.</li>
   </ol>
   <div class="cta-row">
     <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
@@ -148,7 +155,8 @@
 <!-- 4. Explorar: uma tela grande que muda com a categoria. -->
 <section class="explore" id="explorar">
   <div class="sec-head">
-    <h2>Explore o PLF Hub.</h2>
+    <p class="eyebrow">Por dentro das telas</p>
+    <h2>Explore o <em>PLF Hub</em></h2>
     <p>Cinco jeitos de olhar o mesmo PC. Escolha um.</p>
   </div>
   <div class="tabs explore-tabs" role="tablist" aria-label="Categorias do aplicativo">
@@ -160,7 +168,7 @@
   </div>
   <div class="explore-stage">
     <div class="panel" role="tabpanel" id="p-pc" aria-labelledby="t-pc">
-      <div class="shot-stack">
+      <div class="shot-stack fr">
         <img class="shot-main" src="img/w/optimize-1600.webp" srcset="img/w/optimize-800.webp 800w, img/w/optimize-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Otimizar: o botão Otimizar meu PC e os três caminhos, Desempenho com 18 melhorias, Espaço com 6,3 GB e Problemas com 3 pontos">
         <img class="shot-float f1" src="img/w/health-800.webp" srcset="img/w/health-800.webp 800w, img/w/health-1200.webp 1200w" sizes="30vw" width="1200" height="211" loading="lazy" decoding="async" alt="Problemas: 5 pontos que merecem atenção, com os erros do Windows">
         <img class="shot-float f2" src="img/w/space-800.webp" srcset="img/w/space-800.webp 800w, img/w/space-1200.webp 1200w" sizes="30vw" width="1200" height="211" loading="lazy" decoding="async" alt="Liberar espaço: 6,3 GB podem sair com segurança">
@@ -175,7 +183,7 @@
       </div>
     </div>
     <div class="panel" role="tabpanel" id="p-game" aria-labelledby="t-game" hidden>
-      <div class="shot-stack">
+      <div class="shot-stack fr">
         <img class="shot-main" src="img/w/fivem-1600.webp" srcset="img/w/fivem-800.webp 800w, img/w/fivem-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Tela do FiveM: pronto para otimizar, com o FPS médio e o dos piores momentos da última partida">
         <img class="shot-float f1 wide" src="img/w/framelab-800.webp" srcset="img/w/framelab-800.webp 800w, img/w/framelab-1600.webp 1600w" sizes="34vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Tela Gráficos com o plano do FiveM para este PC">
       </div>
@@ -189,7 +197,7 @@
       </div>
     </div>
     <div class="panel" role="tabpanel" id="p-diag" aria-labelledby="t-diag" hidden>
-      <div class="shot-stack">
+      <div class="shot-stack fr">
         <img class="shot-main" src="img/w/diag-1600.webp" srcset="img/w/diag-800.webp 800w, img/w/diag-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Diagnóstico: 7 pontos que merecem atenção, em frases simples, com as peças marcadas no PC em 3D">
         <img class="shot-float f1" src="img/w/xray-800.webp" srcset="img/w/xray-800.webp 800w, img/w/xray-1200.webp 1200w" sizes="34vw" width="1200" height="392" loading="lazy" decoding="async" alt="Raio-X do servidor: os três passos para gravar no FiveM e ler no Hub">
       </div>
@@ -204,7 +212,7 @@
       </div>
     </div>
     <div class="panel" role="tabpanel" id="p-input" aria-labelledby="t-input" hidden>
-      <div class="shot-stack">
+      <div class="shot-stack fr">
         <img class="shot-main" src="img/w/mouse-1600.webp" srcset="img/w/mouse-800.webp 800w, img/w/mouse-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Mouse e teclado: ajustes no Windows com Mira 1:1, Ponteiro no 1:1, Modo de Jogo e gravação de fundo">
       </div>
       <div class="panel-text">
@@ -217,7 +225,7 @@
       </div>
     </div>
     <div class="panel" role="tabpanel" id="p-3d" aria-labelledby="t-3d" hidden>
-      <div class="shot-stack">
+      <div class="shot-stack fr">
         <video class="shot-main" muted loop playsinline preload="none" width="1440" height="912" poster="img/w/hw3d-poster-1280.webp" data-src="media/hw3d.mp4" data-lazy-video aria-label="O PC em 3D, as peças separadas e o processador de perto, com as leituras ao vivo"></video>
       </div>
       <div class="panel-text">
@@ -240,7 +248,8 @@
 <!-- 5. Antes e depois: duas telas reais do mesmo PC de exemplo. -->
 <section class="compare" id="antes-depois">
   <div class="sec-head">
-    <h2>Antes e depois.</h2>
+    <p class="eyebrow">Compare</p>
+    <h2>Antes e <em>depois</em></h2>
     <p>O mesmo PC de exemplo, antes e depois de seguir três correções que o app aponta. Arraste a divisória.</p>
   </div>
   <div class="tabs compare-tabs" role="tablist" aria-label="Comparações">
@@ -248,7 +257,7 @@
     <button role="tab" aria-selected="false" tabindex="-1" data-ba="mouse">Mouse</button>
     <button role="tab" aria-selected="false" tabindex="-1" data-ba="diag">Diagnóstico</button>
   </div>
-  <figure class="ba" style="--x: 64%; --ratio: 1600 / 912">
+  <figure class="ba fr" style="--x: 64%; --ratio: 1600 / 912">
     <img class="ba-after" src="img/w/setup-depois-1600.webp" srcset="img/w/setup-depois-800.webp 800w, img/w/setup-depois-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="912" loading="lazy" decoding="async" alt="Depois: Minha mesa com o monitor a 144 Hz">
     <div class="ba-before"><img src="img/w/setup-antes-1600.webp" srcset="img/w/setup-antes-800.webp 800w, img/w/setup-antes-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="912" loading="lazy" decoding="async" alt="Antes: Minha mesa com o monitor a 60 Hz"></div>
     <span class="ba-tag ba-tag-l" aria-hidden="true">Antes</span>
@@ -263,7 +272,8 @@
 <!-- 6. De entrada a topo de linha. -->
 <section class="tiers" id="pcs">
   <div class="sec-head">
-    <h2>Não importa seu PC.<br>Importa o que ele pode entregar.</h2>
+    <p class="eyebrow">Do simples ao topo</p>
+    <h2>Não importa seu PC<br>Importa o que ele <em>entrega</em></h2>
     <p>O app lê o hardware que você tem e começa pelo que pesa nele.</p>
   </div>
   <div class="tabs tier-tabs" role="tablist" aria-label="Tipos de PC">
@@ -331,7 +341,8 @@
       </div>
     </div>
     <div class="input-copy">
-      <h2>Cada milissegundo importa.</h2>
+      <p class="eyebrow">Mouse e teclado</p>
+      <h2>Cada <em>milissegundo</em> importa</h2>
       <ul>
         <li><b>Mira 1:1.</b> Desliga a aceleração do Windows: o mouse responde direto.</li>
         <li><b>Taxa do mouse.</b> O app lê os Hz que o aparelho informa e avisa se está baixa. Não troca sozinho para a maior.</li>
@@ -345,10 +356,11 @@
 
 <!-- 8. Jogos. -->
 <section class="games" id="jogos">
-  <div class="games-hero">
+  <div class="games-hero fr">
     <video class="games-video" muted loop playsinline preload="none" aria-hidden="true" poster="img/w/fivem-poster-1280.webp" data-src="media/fivem.mp4" data-lazy-video></video>
     <div class="games-shade"></div>
-    <h2>Prepare seu PC para o próximo nível.</h2>
+    <i class="listras" aria-hidden="true"></i>
+    <h2>Prepare seu PC para o <em>próximo nível</em></h2>
   </div>
   <div class="games-grid">
     <article class="game game-main">
@@ -379,7 +391,8 @@
 <section class="inside" id="dentro" data-progress data-steps="6">
   <div class="inside-sticky">
     <div class="inside-copy">
-      <h2>Por dentro do PLF Hub.</h2>
+      <p class="eyebrow">Peça por peça</p>
+      <h2>Por dentro do <em>PLF Hub</em></h2>
       <ol class="inside-list">
         <li data-step="0"><b>CPU</b> Uso por núcleo, frequência agora e o plano de energia. Marca o possível gargalo.</li>
         <li data-step="1"><b>GPU</b> Driver com versão e data, temperatura, memória de vídeo e as chaves do driver.</li>
@@ -405,7 +418,8 @@
 <!-- 10. Planos. Preço vem de config.json; a compra só abre quando o fluxo real existir. -->
 <section class="plans" id="planos">
   <div class="sec-head">
-    <h2>FREE para começar.<br>PRO para competir.</h2>
+    <p class="eyebrow">Planos</p>
+    <h2>FREE para começar<br><em>PRO para competir</em></h2>
     <p>O FREE mede, descobre e arruma. O PRO deixa pronto para competir, em um clique.</p>
   </div>
   <div class="plan-grid">
@@ -426,7 +440,7 @@
       </ul>
       <a class="btn btn-line" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a>
     </article>
-    <article class="plan plan-pro">
+    <article class="plan plan-pro fr">
       <p class="plan-flag">Recomendado para FiveM PvP</p>
       <h3>PRO</h3>
       <p class="price" data-price>Ver na loja</p>
@@ -438,22 +452,44 @@
         <li>Um clique para cada problema: FPS baixo, travadas, atraso, mouse e rede</li>
         <li>FiveM em um clique: o Hub lê seu PC, monta o plano e aplica<span data-sale data-closed=", livre até a venda abrir"></span></li>
       </ul>
-      <a class="btn" data-buy href="https://proleague.com.br/package/plf-hub-pro-vitalicio" rel="noopener">Comprar PRO</a>
-      <p class="plan-sale" data-sale data-closed="A venda ainda não abriu. O FREE já funciona completo.">Pix ou cartão, na loja da PLF. Vale para 1 PC, para sempre.</p>
-      <a class="plan-orders" data-orders href="https://proleague.com.br/account/orders" rel="noopener">Já comprou? Entrar na loja e pegar a KEY</a>
+      <a class="btn" data-buy href="/comprar" rel="noopener">Comprar PRO</a>
+      <p class="plan-sale" data-sale data-closed="A venda ainda não abriu. O FREE já funciona completo.">Pix ou cartão, na loja do Hub. Vale para 1 PC, para sempre.</p>
+      <a class="plan-orders" data-orders href="/pedidos" rel="noopener">Já comprou? Entrar na loja e pegar a KEY</a>
     </article>
   </div>
-  <ol class="activate">
-    <li><b>Baixe e instale.</b> O app começa no FREE.</li>
-    <li><b>Compre o PRO.</b> <span data-sale data-closed="Quando a venda abrir, pelo botão acima.">Pelo botão acima, na loja da PLF. A KEY chega no chat do pedido.</span></li>
-    <li><b>Ative a KEY.</b> A licença só é liberada depois que o pagamento é aprovado. No app, abra Conta e licença, entre com o Discord e cole a KEY.</li>
-  </ol>
 </section>
 
-<!-- 11. Download e requisitos. -->
+<!-- 11. Três passos, na faixa clara, como o "Do zero ao PvP" do site da PLF. -->
+<section class="passos" id="passos">
+  <div class="sec-head">
+    <p class="eyebrow">Como funciona</p>
+    <h2>Do zero ao <em>PRO</em><br>em 3 passos</h2>
+    <p>Baixe, compre e cole a KEY. Sem enrolação.</p>
+  </div>
+  <div class="passos-grid">
+    <ol class="passos-lista">
+      <li><h3>Baixe e instale</h3><p>O app começa no FREE, sem cadastro.</p><a class="seta" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar o PLF Hub</a></li>
+      <li><h3>Compre o PRO</h3><p><span data-sale data-closed="Quando a venda abrir, pelo botão dos planos.">Pix ou cartão, na loja. A KEY chega no chat do pedido.</span></p><a class="seta" data-orders-buy href="/comprar">Comprar o PRO</a></li>
+      <li><h3>Ative a KEY</h3><p>No app, abra Conta e licença, entre com o Discord e cole a KEY.</p><a class="seta" data-orders href="/pedidos">Já comprei, pegar a KEY</a></li>
+    </ol>
+    <div class="ficha">
+      <figure class="fr"><img src="img/w/planos-1600.webp" srcset="img/w/planos-800.webp 800w, img/w/planos-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw" width="1600" height="1000" loading="lazy" decoding="async" alt="Tela Sua conta do aplicativo, com os planos FREE e PRO lado a lado"></figure>
+      <dl>
+        <div><dt>Sistema</dt><dd>Windows 10 e 11</dd></div>
+        <div><dt>Instalador</dt><dd>14 MB</dd></div>
+        <div><dt>Licença</dt><dd>1 PC, para sempre</dd></div>
+        <div><dt>Pagamento</dt><dd>Pix ou cartão</dd></div>
+        <div><dt>Desistência</dt><dd>7 dias</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 12. Download e requisitos. -->
 <section class="download" id="download">
   <div class="dl-main">
-    <h2>Baixe o PLF Hub.</h2>
+    <p class="eyebrow">Download</p>
+    <h2>Baixe o <em>PLF Hub</em></h2>
     <p>Versão <span data-version>0.76.0</span> para Windows. Instalador de cerca de 14 MB.</p>
     <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
   </div>
@@ -467,7 +503,8 @@
 
 <!-- 12. Dúvidas. -->
 <section class="faq" id="duvidas">
-  <h2>Dúvidas.</h2>
+  <p class="eyebrow">Dúvidas</p>
+  <h2>Ficou alguma <em>dúvida?</em></h2>
   <details><summary>Vai aumentar o meu FPS?</summary><p>Depende do seu computador. O app não promete número: ele mede antes e depois para você ver o que mudou na sua máquina.</p></details>
   <details><summary>Usar o app pode dar problema no FiveM?</summary><p>O app não altera arquivos do FiveM, não lê a memória do jogo e não injeta código. Os ajustes são do Windows e dos seus dispositivos, e cada um pode ser desfeito.</p></details>
   <details><summary>Ele desliga antivírus ou atualizações?</summary><p>Não. Defender, Firewall e Windows Update ficam como estão.</p></details>
@@ -475,10 +512,10 @@
   <details><summary>Dá para voltar ao que era?</summary><p>Sim. Cada mudança tem o próprio desfazer, e Restaurar o original devolve tudo o que o app mudou.</p></details>
   <details><summary>Ter o PLF Hub prova que meu PC está limpo?</summary><p>Não. O PLF Hub é um app de desempenho, não um anti-cheat, e instalar ele não comprova nada sobre o computador.</p></details>
   <details><summary>Como funciona a licença do PRO?</summary><p>Você ativa a KEY dentro do app, em Conta e licença. Ela vale para um computador; para trocar de PC, remova no antigo e ative no novo. Sem internet, a licença continua valendo por até 7 dias.</p></details>
-  <details><summary>Quanto custa o PRO?</summary><p><span data-price>Ver na loja</span>, em pagamento único, sem mensalidade. <span data-sale data-closed="A venda ainda não abriu.">A compra é na loja da PLF.</span></p></details>
-  <details><summary>Comprei. E agora?</summary><p>Assim que o pagamento é aprovado, a KEY chega no chat do seu pedido, na loja da PLF. No app, abra Conta e licença, entre com o Discord e cole a KEY. Se ela não chegar em 5 minutos, responda no próprio chat.</p></details>
+  <details><summary>Quanto custa o PRO?</summary><p><span data-price>Ver na loja</span>, em pagamento único, sem mensalidade. <span data-sale data-closed="A venda ainda não abriu.">A compra é na loja do Hub.</span></p></details>
+  <details><summary>Comprei. E agora?</summary><p>Assim que o pagamento é aprovado, a KEY chega no chat do seu pedido, na loja do Hub. No app, abra Conta e licença, entre com o Discord e cole a KEY. Se ela não chegar em 5 minutos, responda no próprio chat.</p></details>
   <details><summary>E se eu desistir da compra?</summary><p>Você tem 7 dias para pedir o dinheiro de volta, no chat do pedido. A KEY deixa de valer.</p></details>
-  <details><summary>Quais dados saem do meu PC?</summary><p>As leituras de desempenho e o histórico ficam no seu PC.</p><p><b>Se você entrar com o Discord,</b> o servidor da PLF guarda seu Discord ID, seu nome de usuário e de exibição, se você está no Discord da PLF, se usa a tag, as datas de entrada e de último uso e a versão do app. Ninguém pede sua senha, seu e-mail nem suas mensagens.</p><p><b>Se você ativar uma KEY,</b> vai também a KEY e um resumo embaralhado de até cinco identificadores do computador, nunca o número de série.</p><p><b>Se você comprar o PRO,</b> o pagamento acontece na loja da PLF, que usa a Central Cart. O servidor do Hub recebe só o número do pedido, a data, o método, o valor, o nome e o ID no servidor. Não recebe cartão, CPF, e-mail nem telefone.</p><p>O endereço IP de quem fala com o servidor fica guardado só como um código embaralhado. Os testes de internet falam com Cloudflare, Google e outros servidores de DNS, e as atualizações vêm do GitHub.</p><p>Para apagar seu Discord do servidor: no app, Conta e licença, Apagar conta.</p></details>
+  <details><summary>Quais dados saem do meu PC?</summary><p>As leituras de desempenho e o histórico ficam no seu PC.</p><p><b>Se você entrar com o Discord,</b> o servidor da PLF guarda seu Discord ID, seu nome de usuário e de exibição, se você está no Discord da PLF, se usa a tag, as datas de entrada e de último uso e a versão do app. Ninguém pede sua senha, seu e-mail nem suas mensagens.</p><p><b>Se você ativar uma KEY,</b> vai também a KEY e um resumo embaralhado de até cinco identificadores do computador, nunca o número de série.</p><p><b>Se você comprar o PRO,</b> o pagamento acontece na loja do Hub, que usa a Central Cart. O servidor do Hub recebe só o número do pedido, a data, o método, o valor, o nome e o usuário do Discord que você digitou na compra. Não recebe cartão, CPF, e-mail nem telefone.</p><p>O endereço IP de quem fala com o servidor fica guardado só como um código embaralhado. Os testes de internet falam com Cloudflare, Google e outros servidores de DNS, e as atualizações vêm do GitHub.</p><p>Para apagar seu Discord do servidor: no app, Conta e licença, Apagar conta.</p></details>
   <details><summary>Funciona em notebook?</summary><p>Sim. O app reconhece notebooks, desenha um notebook no lugar do gabinete e tem um modo para quando está na bateria.</p></details>
 </section>
 
@@ -494,7 +531,7 @@
       <div class="rig-desk"></div>
     </div>
     <div class="final-copy">
-      <h2>Seu PC. Seu desempenho. Seu controle.</h2>
+      <h2>Seu PC. Seu desempenho. <em>Seu controle.</em></h2>
       <p>Descubra o potencial do seu computador com o PLF Performance Hub.</p>
       <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Quero meu PLF Hub</a>
     </div>
@@ -504,17 +541,17 @@
 </main>
 
 <footer class="foot">
-  <p class="foot-tag">Take control. Unlock your performance.</p>
-  <div class="foot-row">
-    <a class="brand" href="#topo" aria-label="PLF Performance Hub, voltar ao início"><img src="img/simbolo.svg" alt="" width="28" height="28"><span>Performance<br>Hub</span></a>
-    <p>Um produto da Pro League, a mesma equipe do servidor PLF PVP.</p>
-    <nav aria-label="PLF PVP">
-      <a href="https://plfpvp.com.br/">plfpvp.com.br</a>
-      <a href="https://discord.gg/plfpvp">Discord</a>
-      <a href="https://proleague.com.br/?ref=site">Loja</a>
-    </nav>
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#topo" aria-label="PLF Performance Hub, voltar ao início"><img src="img/simbolo.svg" alt="" width="46" height="40"><span>PLF Hub<small>Pro League</small></span></a>
+      <p>Feito pela equipe do servidor PLF PVP. <b>Seu PC. Seu controle.</b></p>
+    </div>
+    <nav aria-label="Aplicativo"><h4>Aplicativo</h4><a data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a><a href="#um-clique">Um clique</a><a href="#explorar">Explorar</a><a href="#antes-depois">Antes e depois</a></nav>
+    <nav aria-label="Loja"><h4>Loja</h4><a href="#planos">Planos</a><a href="/comprar">Comprar o PRO</a><a href="/pedidos">Pegar a minha KEY</a></nav>
+    <nav aria-label="Suporte"><h4>Suporte</h4><a href="#duvidas">Perguntas frequentes</a><a href="https://discord.gg/plfpvp">Discord da PLF</a><a href="mailto:proleaguef.contato@gmail.com">E-mail</a><a href="https://plfpvp.com.br/">Servidor PLF PVP</a></nav>
   </div>
-  <p class="legal">© PLF PVP. Não é afiliado à Rockstar Games, Take-Two, Cfx.re, Riot Games, Valve ou Epic Games.</p>
+  <p class="legal"><b>PLF Performance Hub</b> é um produto da <b>PRO LEAGUE FIVEM LTDA</b> · CNPJ 60.340.112/0001-13 · Florianópolis/SC · proleaguef.contato@gmail.com<br>Não é afiliado à Rockstar Games, Take-Two, Cfx.re, Riot Games, Valve ou Epic Games.</p>
+  <p class="foot-word" aria-hidden="true">PLF Hub</p>
 </footer>
 
 <script src="site.js" defer></script>
