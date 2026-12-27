@@ -1,11 +1,11 @@
 {
-  "notes": "O código do setup agora é do PRO: criar o seu, comparar e usar o de um amigo. No FREE, os mesmos ajustes continuam um por um, e desfazer segue livre.",
+  "notes": "Mira fixa por cima do FiveM, com formato e cor do seu jeito, sensibilidade gravada direto no jogo e Angle Snap à vista. Confira a regra do servidor antes de ligar.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDgyYythUHNyZGhJby8zSGZaRXJzOUxyY2xreSszRytPSHBWc0R1VG5mMldoQUJHYXVOMlBEelM0bTVKdmNXU29IRlQxL1J6TGQzUGJRa0VObVRXalEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg4NjM2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc4LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzguMgpUVDNDK3Y2TmVYQjVZRllCaWs4TTY4ekxKUFh6TDl4enBxbXk0SGt6R25pV3d5V1RRMEJwUk1OOXh0MW9VcVdQQkFNNW5YVDN4M1RHcmdyZVo1eGFBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.78.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHl3dXJRd3E5MGJDMSt4WHNxQllMK2dzWUdpZ0tHY2RkV1NHVWYrUGtnZTdHRFdpVTB6a0dmOW5hMytuUG8xeWM5TGp1aWRGd2MxWXhadXBqYzFndVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkwOTczCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzkuMApYeTU5ZEp2VWhZTXhsaWR3bm41bThqOHE4WmRpNjNma2pKeUdzRWF1VzJYSnRCcG1xZmYxZnhLdWxyeDVSNmxkT1p5NjdDUGd3ZTFPL2FOTG83OVlEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.79.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-27T16:24:12Z",
-  "version": "0.78.2"
+  "pub_date": "2026-12-27T17:02:59Z",
+  "version": "0.79.0"
 }
