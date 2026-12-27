@@ -1,7 +1,8 @@
 // Site do PLF Performance Hub. Sem bibliotecas.
 // 1) Download: aponta para a versão mais recente publicada (o mesmo latest.json que o app usa).
 // 2) Preço e compra do PRO: vêm de config.json. A compra só vira link quando a venda está aberta
-//    e existe um endereço real de checkout; até lá o botão fica "Venda abre em breve".
+//    e existe um endereço real de checkout; até lá o botão fica "Venda abre em breve". O texto que muda
+//    junto mora em data-open, ao lado do texto de venda fechada.
 // 3) Movimento: a rolagem põe --p (0 a 1) nas seções com data-progress; o CSS faz o resto só com
 //    transform e opacity. Movimento reduzido: nada anda sozinho e tudo fica no estado final.
 // 4) Vídeos: o do topo escolhe a versão de celular; os outros só carregam perto da tela e só
@@ -49,7 +50,7 @@ async function showPrice() {
         buy.removeAttribute("aria-disabled");
         buy.textContent = "Comprar PRO";
       }
-      for (const el of $$("[data-sale]")) el.textContent = "";
+      for (const el of $$("[data-sale]")) el.textContent = el.dataset.open ?? "";
     }
   } catch {
     // Sem o arquivo, a página continua dizendo "Em breve".
