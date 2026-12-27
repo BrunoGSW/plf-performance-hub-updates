@@ -163,3 +163,4 @@ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select { m
 .centralcart-content p + p, .centralcart-content p + ul, .centralcart-content ul + p, .centralcart-content ol + p { margin-top: 12px; }
 .centralcart-content { max-width: 78ch; }
 main > .container p + p { margin-top: 12px; }
+.btn-primary, .btn-outline { display: flex; }
