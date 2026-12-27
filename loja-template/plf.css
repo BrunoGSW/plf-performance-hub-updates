@@ -45,7 +45,7 @@ body > main:has(.p-topo) { padding-top: 0; }
 .p-topo h1, .p-secao h2, .p-passos h2, .p-fim h2 { position: relative; width: fit-content; margin: 0; font-family: "Anton", Impact, sans-serif; font-weight: 400; line-height: 1.13; text-transform: uppercase; color: var(--p-branco); }
 .p-secao h2 em, .p-passos h2 em, .p-fim h2 em { font-style: normal; color: var(--p-verm); }
 .p-secao h2, .p-passos h2 { font-size: clamp(2.6rem, 6vw, 5.4rem); }
-.p-topo h1::after, .p-secao h2::after, .p-passos h2::after, .p-fim h2::after { content: ""; position: absolute; inset: 0; background: var(--p-listra); pointer-events: none; }
+.p-topo h1::after, .p-secao h2::after, .p-fim h2::after { content: ""; position: absolute; inset: 0; background: var(--p-listra); pointer-events: none; }
 .p-rotulo { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; font-family: "JetBrains Mono", monospace; font-weight: 500; font-size: 0.86rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-verm); }
 .p-rotulo::before { content: ""; width: 22px; height: 2px; background: currentColor; }
 
@@ -152,3 +152,14 @@ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select { m
   .p-aviso { top: auto; bottom: 12px; }
   .p-3d iframe { height: 1180px; }
 }
+
+/* Ajustes finos da loja */
+.btn-primary.hidden, .btn-outline.hidden { display: none; }
+.package-wrapper .bg-primary.rounded-full { display: none; }
+.package-wrapper .btn-outline { flex: 1 1 0; }
+.centralcart-content ul { list-style: square; padding-left: 1.2em; }
+.centralcart-content ol { list-style: decimal; padding-left: 1.4em; }
+.centralcart-content li + li { margin-top: 6px; }
+.centralcart-content p + p, .centralcart-content p + ul, .centralcart-content ul + p, .centralcart-content ol + p { margin-top: 12px; }
+.centralcart-content { max-width: 78ch; }
+main > .container p + p { margin-top: 12px; }
