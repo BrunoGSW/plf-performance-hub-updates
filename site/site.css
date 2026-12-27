@@ -672,3 +672,8 @@ html.desliza { scroll-behavior: auto; }
 .lab-view { will-change: transform; }
 /* Animações sem fim só andam com a seção por perto. */
 .js .input:not(.perto) *, .js .final:not(.perto) * { animation-play-state: paused; }
+
+/* Nada de texto selecionado nem imagem arrastada na página. Campos continuam normais. */
+body { user-select: none; -webkit-user-select: none; }
+input, textarea { user-select: text; -webkit-user-select: text; }
+img, a, svg { -webkit-user-drag: none; }
