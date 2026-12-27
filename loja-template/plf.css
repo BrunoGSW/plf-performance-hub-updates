@@ -317,7 +317,7 @@ main > .container p + p { margin-top: 12px; }
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --scan: repeating-linear-gradient(0deg, rgba(3, 3, 3, 0.2) 0 1px, transparent 1px 4px);
   --bar: 84px; color: var(--text); font-size: 17px; }
-.lab h2 { position: relative; width: fit-content; margin: 0; font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: 1.13; color: var(--white); }
+.lab h2 { position: relative; width: fit-content; margin-block: 0; font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: 1.13; color: var(--white); }
 .lab h2::after { content: ""; position: absolute; inset: 0; background: var(--scan); pointer-events: none; }
 .lab h2 em { font-style: normal; color: var(--red); }
 .lab h3 { margin: 0; line-height: 1.1; text-transform: uppercase; color: var(--white); }
