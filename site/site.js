@@ -117,7 +117,7 @@ function oneClick() {
   const video = $("[data-oneclick]");
   const device = video?.closest(".device");
   if (!video || !device) return;
-  const CLICK = 8.1, CALM = 11.4, AUTH = 12.65;
+  const CLICK = 7.57, CALM = 10.8, AUTH = 11.2;
   let running = false;
   const tick = () => {
     const t = video.currentTime;
@@ -254,9 +254,9 @@ function compare() {
   const SETS = {
     setup: { ratio: "1600 / 912", x: 64, b: "Antes: Minha mesa com o monitor a 60 Hz", a: "Depois: Minha mesa com o monitor a 144 Hz",
       cap: "Antes: monitor de 144 Hz rodando a 60 Hz. Depois: na frequência máxima. O app aponta e leva você ao ajuste do Windows." },
-    mouse: { ratio: "1600 / 887", x: 50, b: "Antes: 2 de 4 ajustes do mouse ligados e a aceleração do Windows ligada", a: "Depois: os 4 ajustes ligados e sem aceleração",
+    mouse: { ratio: "1600 / 864", x: 50, b: "Antes: 2 de 4 ajustes do mouse ligados e a aceleração do Windows ligada", a: "Depois: os 4 ajustes ligados e sem aceleração",
       cap: "Antes: aceleração do Windows ligada e Mira 1:1 desligada. Depois: Mira 1:1 ligada, o mouse responde direto." },
-    diag: { ratio: "1600 / 390", x: 50, b: "Antes: Diagnóstico com 7 pontos encontrados e nota 86 de 100", a: "Depois: 4 pontos encontrados e nota 93 de 100",
+    diag: { ratio: "1600 / 873", x: 50, b: "Antes: Diagnóstico com 7 pontos e nota 86 de 100", a: "Depois: 4 pontos e nota 93 de 100",
       cap: "Antes: 7 pontos, nota 86. Depois das três correções: 4 pontos, nota 93. Os 4 que sobram pedem ação sua, como atualizar driver e ligar o XMP na BIOS." },
   };
   const setX = (v) => fig.style.setProperty("--x", `${v}%`);

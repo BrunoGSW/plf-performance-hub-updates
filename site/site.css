@@ -185,7 +185,7 @@ section { position: relative; }
 
 /* 5. Antes e depois. */
 .compare { padding: clamp(80px, 12vh, 150px) var(--pad); }
-.ba { position: relative; max-width: 1160px; margin: 26px auto 0; aspect-ratio: var(--ratio); overflow: hidden; background: #000; border: 1px solid var(--line); touch-action: pan-y; user-select: none; }
+.ba { position: relative; max-width: 1160px; margin: 60px auto 0; aspect-ratio: var(--ratio); background: #000; border: 1px solid var(--line); touch-action: pan-y; user-select: none; }
 .ba img { width: 100%; height: 100%; object-fit: cover; }
 .ba-after { position: absolute; inset: 0; }
 .ba-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--x)) 0 0); }
@@ -193,16 +193,10 @@ section { position: relative; }
 .ba-handle::after { content: ""; position: absolute; top: 50%; left: 50%; width: 38px; height: 38px; margin: -19px 0 0 -19px; background: var(--red-fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center / 20px no-repeat; clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px); }
 .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
 .ba-range:focus-visible + .ba-handle, .ba:focus-within .ba-handle { box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.4), 0 0 16px var(--red); }
-.ba-tag { position: absolute; top: 12px; padding: 4px 10px; background: rgba(0, 0, 0, 0.75); font-weight: 700; font-stretch: 76%; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; pointer-events: none; }
-.ba-tag-l { left: 12px; border-left: 3px solid var(--yellow); }
-.ba-tag-r { right: 12px; border-right: 3px solid var(--red); }
-/* No celular a imagem é pequena: as etiquetas ficam em cima dela, não por cima do texto. */
-@media (max-width: 760px) {
-  .ba { overflow: visible; margin-top: 60px; }
-  .ba-tag { top: -36px; }
-  .ba-tag-l { left: 0; }
-  .ba-tag-r { right: 0; }
-}
+/* As etiquetas ficam em cima da imagem, nunca por cima do que ela mostra. */
+.ba-tag { position: absolute; top: -36px; padding: 4px 10px; background: rgba(0, 0, 0, 0.75); font-weight: 700; font-stretch: 76%; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; pointer-events: none; }
+.ba-tag-l { left: 0; border-left: 3px solid var(--yellow); }
+.ba-tag-r { right: 0; border-right: 3px solid var(--red); }
 .ba-caption { max-width: 1160px; margin: 16px auto 0; color: var(--text); }
 .compare .note { margin-left: auto; margin-right: auto; max-width: 1160px; }
 .compare-tabs { justify-content: center; }

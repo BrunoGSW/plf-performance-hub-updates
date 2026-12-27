@@ -61,7 +61,7 @@
       <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
       <a class="btn btn-line btn-xl" href="#um-clique">Conhecer o aplicativo</a>
     </div>
-    <p class="hero-facts">Grátis para Windows 10 e 11. Versão <span data-version>0.73.1</span>.</p>
+    <p class="hero-facts">Grátis para Windows 10 e 11. Versão <span data-version>0.75.0</span>.</p>
   </div>
   <button class="video-toggle" type="button" data-video-toggle aria-label="Pausar o vídeo">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-pause" d="M5 3h3v14H5zM12 3h3v14h-3z"/><path class="i-play" d="M6 3l11 7-11 7z"/></svg>
@@ -119,11 +119,11 @@
 <section class="oneclick" id="um-clique">
   <div class="sec-head">
     <h2>Um clique muda tudo.</h2>
-    <p>O app de verdade: a Central, o PC em 3D, a placa de vídeo aberta e o botão Otimizar meu PC. Antes de mexer em qualquer coisa, ele mostra a lista e pede a sua autorização.</p>
+    <p>O app de verdade: a Central com o PC em 3D, a placa de vídeo de perto e o botão Otimizar meu PC. Ele analisa, mostra a lista e só mexe com a sua autorização.</p>
   </div>
   <div class="device-wrap" data-progress="enter">
     <div class="device">
-      <video class="oc-video" muted playsinline preload="none" aria-label="Demonstração gravada do aplicativo: navegação até a Central, o PC em 3D, o clique em Otimizar meu PC e a lista de mudanças para autorizar"
+      <video class="oc-video" muted playsinline preload="none" aria-label="Demonstração gravada do aplicativo: a Central com o PC em 3D, a placa de vídeo de perto, o clique em Otimizar meu PC, a análise e a lista de mudanças para autorizar"
         poster="img/w/oneclick-poster-1280.webp" data-src="media/oneclick.mp4" data-lazy-video data-oneclick></video>
       <div class="burst" aria-hidden="true">
         <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
@@ -149,26 +149,27 @@
 <section class="explore" id="explorar">
   <div class="sec-head">
     <h2>Explore o PLF Hub.</h2>
-    <p>Quatro jeitos de olhar o mesmo PC. Escolha um.</p>
+    <p>Cinco jeitos de olhar o mesmo PC. Escolha um.</p>
   </div>
   <div class="tabs explore-tabs" role="tablist" aria-label="Categorias do aplicativo">
     <button role="tab" id="t-pc" aria-controls="p-pc" aria-selected="true">PC Performance</button>
     <button role="tab" id="t-game" aria-controls="p-game" aria-selected="false" tabindex="-1">Gaming</button>
+    <button role="tab" id="t-diag" aria-controls="p-diag" aria-selected="false" tabindex="-1">Diagnóstico</button>
     <button role="tab" id="t-input" aria-controls="p-input" aria-selected="false" tabindex="-1">Input Performance</button>
     <button role="tab" id="t-3d" aria-controls="p-3d" aria-selected="false" tabindex="-1">Hardware 3D</button>
   </div>
   <div class="explore-stage">
     <div class="panel" role="tabpanel" id="p-pc" aria-labelledby="t-pc">
       <div class="shot-stack">
-        <img class="shot-main" src="img/w/flow-1600.webp" srcset="img/w/flow-800.webp 800w, img/w/flow-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Otimizar meu PC: 18 mudanças prontas, com a escolha entre Jogos, Dia a dia e Criação e o botão Autorizar e otimizar">
-        <img class="shot-float f1" src="img/w/health-800.webp" srcset="img/w/health-800.webp 800w, img/w/health-1200.webp 1200w" sizes="30vw" width="1200" height="211" loading="lazy" decoding="async" alt="Problemas: 3 pontos para ver, com os erros do Windows">
+        <img class="shot-main" src="img/w/optimize-1600.webp" srcset="img/w/optimize-800.webp 800w, img/w/optimize-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Otimizar: o botão Otimizar meu PC e os três caminhos, Desempenho com 18 melhorias, Espaço com 6,3 GB e Problemas com 3 pontos">
+        <img class="shot-float f1" src="img/w/health-800.webp" srcset="img/w/health-800.webp 800w, img/w/health-1200.webp 1200w" sizes="30vw" width="1200" height="211" loading="lazy" decoding="async" alt="Problemas: 5 pontos que merecem atenção, com os erros do Windows">
         <img class="shot-float f2" src="img/w/space-800.webp" srcset="img/w/space-800.webp 800w, img/w/space-1200.webp 1200w" sizes="30vw" width="1200" height="211" loading="lazy" decoding="async" alt="Liberar espaço: 6,3 GB podem sair com segurança">
       </div>
       <div class="panel-text">
         <h3>Otimização inteligente, correção de problemas e manutenção.</h3>
         <ul>
+          <li><b>Três caminhos.</b> Desempenho, Espaço e Problemas, cada um com o número do seu PC.</li>
           <li><b>Otimizar meu PC.</b> Escolhe pelo seu uso (Jogos, Dia a dia ou Criação) e mostra cada mudança antes.</li>
-          <li><b>Corrigir problemas.</b> Windows, drivers e o que mudou no PC nos últimos 7 dias.</li>
           <li><b>Liberar espaço.</b> Mostra o que pode sair com segurança antes de apagar.</li>
         </ul>
       </div>
@@ -181,9 +182,24 @@
       <div class="panel-text">
         <h3>FPS, estabilidade, FiveM e perfis de jogos.</h3>
         <ul>
-          <li><b>FiveM.</b> Veredito, gráficos sugeridos para a sua placa e o seu monitor, e limpeza do cache.</li>
+          <li><b>FiveM pelo problema.</b> "O jogo está travando" ou "O FPS está baixo", com o que fazer do lado.</li>
           <li><b>Gráficos.</b> Limite de FPS, baixa latência, V-Sync e energia do driver NVIDIA, gravados e lidos de volta.</li>
           <li><b>Perfis e Piloto automático.</b> Competitivo, Mais desempenho e Menos atraso <span class="pro">PRO</span>. O Piloto automático prepara o PC quando o jogo abre.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-diag" aria-labelledby="t-diag" hidden>
+      <div class="shot-stack">
+        <img class="shot-main" src="img/w/diag-1600.webp" srcset="img/w/diag-800.webp 800w, img/w/diag-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Diagnóstico: 7 pontos que merecem atenção, em frases simples, com as peças marcadas no PC em 3D">
+        <img class="shot-float f1" src="img/w/xray-800.webp" srcset="img/w/xray-800.webp 800w, img/w/xray-1200.webp 1200w" sizes="34vw" width="1200" height="392" loading="lazy" decoding="async" alt="Raio-X do servidor: os três passos para gravar no FiveM e ler no Hub">
+      </div>
+      <div class="panel-text">
+        <h3>De onde vem o problema.</h3>
+        <ul>
+          <li><b>Em português claro.</b> Cada ponto diz o que é, o que fazer e como o Hub sabe.</li>
+          <li><b>Raio-X do servidor.</b> Lê a gravação do próprio FiveM e mostra qual script pesa no seu jogo.</li>
+          <li><b>Internet ocupada.</b> Comece um download e veja quanto o seu ping sobe.</li>
+          <li><b>Erros de hardware.</b> Diz se o Windows aponta para o processador, a memória ou a placa de vídeo.</li>
         </ul>
       </div>
     </div>
@@ -202,12 +218,12 @@
     </div>
     <div class="panel" role="tabpanel" id="p-3d" aria-labelledby="t-3d" hidden>
       <div class="shot-stack">
-        <video class="shot-main" muted loop playsinline preload="none" width="1280" height="810" poster="img/w/hw3d-poster-1280.webp" data-src="media/hw3d.mp4" data-lazy-video aria-label="O PC em 3D girando, a placa de vídeo aberta e a vista Explodida"></video>
+        <video class="shot-main" muted loop playsinline preload="none" width="1440" height="912" poster="img/w/hw3d-poster-1280.webp" data-src="media/hw3d.mp4" data-lazy-video aria-label="O PC em 3D, as peças separadas e o processador de perto, com as leituras ao vivo"></video>
       </div>
       <div class="panel-text">
         <h3>Os componentes do seu computador em 3D.</h3>
         <ul>
-          <li><b>Montado como o seu.</b> Gire, aproxime e abra a vista Explodida.</li>
+          <li><b>Montado como o seu.</b> Gire, aproxime e separe as peças.</li>
           <li><b>Clique na peça.</b> Leituras ao vivo e os alertas presos a ela.</li>
           <li><b>Notebook é notebook.</b> O app reconhece e desenha o seu formato.</li>
         </ul>
@@ -402,10 +418,11 @@
         <li>Otimizar meu PC em um clique, com desfazer</li>
         <li>Medir FPS e provar o antes e depois</li>
         <li>Limpar o cache do FiveM e liberar espaço</li>
-        <li>Corrigir problemas, drivers e diagnóstico com nota</li>
-        <li>Teste de internet: rota, DNS e comparação de servidores</li>
+        <li>Diagnóstico em frases simples, com o que fazer</li>
+        <li>Raio-X do servidor FiveM: qual script pesa no seu jogo</li>
+        <li>Teste de internet: rota, DNS, servidores e ping com download</li>
         <li>Mouse, teclado e Treino de mira</li>
-        <li>Histórico e volta ao original</li>
+        <li>Linha do tempo do que mudou, com desfazer</li>
       </ul>
       <a class="btn btn-line" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar grátis</a>
     </article>
@@ -436,7 +453,7 @@
 <section class="download" id="download">
   <div class="dl-main">
     <h2>Baixe o PLF Hub.</h2>
-    <p>Versão <span data-version>0.73.1</span> para Windows. Instalador de cerca de 14 MB.</p>
+    <p>Versão <span data-version>0.75.0</span> para Windows. Instalador de cerca de 14 MB.</p>
     <a class="btn btn-xl" data-download href="https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe">Baixar PLF Hub</a>
   </div>
   <dl class="reqs">
