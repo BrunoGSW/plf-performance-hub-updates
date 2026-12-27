@@ -86,7 +86,7 @@ section { position: relative; }
 .cta-row p { color: var(--text-2); }
 
 /* Barra flutuante, emoldurada, como a do site da PLF. */
-.bar { position: fixed; top: 10px; left: var(--pad); right: var(--pad); z-index: 30; display: flex; align-items: center; gap: 18px; height: 62px; padding: 0 12px 0 18px; background: rgba(6, 6, 7, 0.72); border: 1px solid var(--line-soft); backdrop-filter: blur(10px); transition: background 240ms ease; }
+.bar { position: fixed; top: 10px; left: var(--pad); right: var(--pad); z-index: 30; display: flex; align-items: center; gap: 18px; height: 62px; padding: 0 12px 0 18px; background: rgba(6, 6, 7, 0.86); border: 1px solid var(--line-soft); transition: background 240ms ease; }
 .bar.is-solid { background: rgba(6, 6, 7, 0.94); }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
 .brand span { font-family: var(--ui); font-weight: 700; font-size: 1.02rem; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; color: var(--white); }
@@ -106,8 +106,8 @@ section { position: relative; }
   radial-gradient(40% 40% at 92% 8%, rgba(240, 29, 37, 0.18), transparent 70%),
   linear-gradient(90deg, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.35) 55%, rgba(0, 0, 0, 0.2) 100%),
   linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0%, transparent 28%, transparent 60%, #000 100%); }
-.hero-shade::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 3px); mix-blend-mode: multiply; }
-.embers { position: absolute; inset: 0; width: 100%; height: 100%; mix-blend-mode: screen; pointer-events: none; }
+.hero-shade::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 3px); }
+.embers { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .hero-copy { position: relative; z-index: 2; padding: 0 var(--pad) clamp(30px, 6vh, 64px); transform: translateY(calc(var(--p) * -60px)); opacity: calc(1 - var(--p) * 1.4); }
 .hero h1 { font-size: clamp(3.4rem, min(9.4vw, 13.6vh), 9rem); line-height: 1.04; }
 .hero .eyebrow { color: var(--white); }
@@ -138,7 +138,7 @@ section { position: relative; }
 .ft { margin: clamp(20px, 3vh, 36px) 0 0; }
 .ft-graph { width: 100%; height: clamp(80px, 12vh, 150px); overflow: visible; }
 .ft-grid line { stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.ft-line { fill: none; stroke: var(--red); stroke-width: 2.2; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-dasharray: var(--len, 4000) var(--len, 4000); stroke-dashoffset: calc(var(--len, 4000) * (1 - clamp(0, (var(--p) - 0.08) * 2.6, 1))); filter: drop-shadow(0 0 6px rgba(240, 29, 37, 0.6)); }
+.ft-line { fill: none; stroke: var(--red); stroke-width: 2.2; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-dasharray: var(--len, 4000) var(--len, 4000); stroke-dashoffset: calc(var(--len, 4000) * (1 - clamp(0, (var(--p) - 0.08) * 2.6, 1))); }
 .ft-spikes circle { fill: none; stroke: var(--yellow); stroke-width: 2; vector-effect: non-scaling-stroke; opacity: clamp(0, (var(--p) - 0.5) * 8, 1); }
 .ft figcaption { margin-top: 8px; font-size: 0.85rem; color: var(--text-3); }
 .meters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: clamp(14px, 2.4vh, 30px); }
@@ -451,7 +451,9 @@ section { position: relative; }
 .input { height: 240vh; --p: 0; }
 .input-sticky { position: sticky; top: 0; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 70px); align-items: center; min-height: 100svh; padding: calc(var(--bar) + 10px) var(--pad) 30px; overflow: hidden; }
 .input-scene { position: relative; display: grid; gap: 26px; justify-items: center; }
-.mouse-art { width: clamp(150px, 20vw, 260px); overflow: visible; transform: scale(calc(0.8 + var(--p) * 0.35)) rotate(calc((1 - var(--p)) * -10deg)); filter: drop-shadow(0 0 30px rgba(240, 29, 37, calc(0.2 + var(--p) * 0.6))); }
+.mouse-art { width: clamp(150px, 20vw, 260px); overflow: visible; transform: scale(calc(0.8 + var(--p) * 0.35)) rotate(calc((1 - var(--p)) * -10deg)); }
+.input-scene::before { content: ""; position: absolute; left: 50%; top: 0; width: min(70vw, 560px); aspect-ratio: 1; translate: -50% -6%; background: radial-gradient(closest-side, rgba(240, 29, 37, 0.42), transparent); opacity: calc(0.25 + var(--p) * 0.75); pointer-events: none; }
+.input-scene > * { position: relative; }
 .m-body { fill: #0e0f12; stroke: #3a3b42; stroke-width: 2; }
 .m-split { fill: none; stroke: #2b2c32; stroke-width: 2; }
 .m-wheel { fill: var(--red); }
@@ -468,7 +470,7 @@ section { position: relative; }
 .keys .k-space { grid-column: 2 / 6; }
 .keys .k-w, .keys .k-a, .keys .k-s, .keys .k-d { animation: key 2.4s ease-in-out infinite; }
 .keys .k-a { animation-delay: 0.3s; } .keys .k-s { animation-delay: 0.6s; } .keys .k-d { animation-delay: 0.9s; }
-@keyframes key { 0%, 30%, 100% { background: #111215; box-shadow: none; } 10% { background: var(--red-fill); box-shadow: 0 0 16px var(--red); } }
+@keyframes key { 0%, 30%, 100% { background: #111215; } 10% { background: var(--red-fill); } }
 .input-copy ul { margin: 26px 0 0; padding: 0; list-style: none; display: grid; gap: 14px; }
 .input-copy li { --t: clamp(0, (var(--p) - var(--at, 0.2)) * 8, 1); padding-left: 18px; border-left: 2px solid var(--red); color: var(--text-2); opacity: var(--t); transform: translateX(calc((1 - var(--t)) * 24px)); }
 .input-copy li:nth-child(1) { --at: 0.2; } .input-copy li:nth-child(2) { --at: 0.3; } .input-copy li:nth-child(3) { --at: 0.4; } .input-copy li:nth-child(4) { --at: 0.5; }
@@ -553,7 +555,8 @@ section { position: relative; }
 
 /* 13. Encerramento. */
 .final { height: 260vh; --p: 0; }
-.final-sticky { position: sticky; top: 0; display: grid; place-items: center; min-height: 100svh; overflow: hidden; padding: var(--bar) var(--pad) 40px; background: radial-gradient(55% 40% at 50% 78%, rgba(240, 29, 37, calc(0.1 + var(--p) * 0.3)), transparent 70%); }
+.final-sticky { position: sticky; top: 0; display: grid; place-items: center; min-height: 100svh; overflow: hidden; padding: var(--bar) var(--pad) 40px; }
+.final-sticky::before { content: ""; position: absolute; inset: 0; background: radial-gradient(55% 40% at 50% 78%, rgba(240, 29, 37, 0.4), transparent 70%); opacity: calc(0.25 + var(--p) * 0.75); }
 .rig { position: relative; display: grid; justify-items: center; perspective: 1700px; width: 100%; }
 .rig-monitor { position: relative; z-index: 2; width: min(76vw, 1060px); padding: clamp(6px, 0.9vw, 14px); background: linear-gradient(160deg, #2a2b30, #0b0b0d 50%, #18191d); clip-path: polygon(18px 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%, 0 18px); transform: translateY(calc((1 - var(--p)) * 12vh)) rotateY(calc((1 - var(--p)) * -30deg)) rotateX(calc((1 - var(--p)) * 10deg)) scale(calc(0.6 + var(--p) * 0.44)); box-shadow: 0 50px 140px rgba(240, 29, 37, 0.3); }
 .rig-screen { position: relative; overflow: hidden; background: #000; }
@@ -657,3 +660,15 @@ section { position: relative; }
 .aviso-mov p { flex: 1 1 260px; }
 .aviso-mov[hidden] { display: none; }
 @media (max-width: 900px) { .aviso-mov { top: auto; bottom: 12px; } }
+
+/* Fluidez: o que a rolagem move ganha camada própria só enquanto está perto da tela, e só com transform e opacity. */
+html.desliza { scroll-behavior: auto; }
+.perto .hero-copy, .perto .perf-title span, .perto .meter, .perto .perf-foot, .perto .input-copy li, .perto .mouse-art, .perto .keys, .perto .pulse-rows, .perto .rig-tower, .perto .rig-monitor, .perto .rig-stand, .perto .rig-desk, .perto .final-copy, .perto.device-wrap .device { will-change: transform, opacity; }
+.perto .input-scene::before, .perto .final-sticky::before, .perto .rig-screen::after { will-change: opacity; }
+.perto .ft-graph { will-change: transform; }
+.bar { will-change: transform; }
+.chega { opacity: 0; transform: translateY(46px); transition: opacity 800ms ease, transform 900ms var(--ease); }
+.chega.chegou { opacity: 1; transform: none; }
+.lab-view { will-change: transform; }
+/* Animações sem fim só andam com a seção por perto. */
+.js .input:not(.perto) *, .js .final:not(.perto) * { animation-play-state: paused; }

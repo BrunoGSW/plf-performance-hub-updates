@@ -20,6 +20,7 @@ const small = window.matchMedia("(max-width: 760px)").matches;
 const saveData = Boolean(navigator.connection && navigator.connection.saveData);
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
 async function pointToLatest() {
@@ -139,31 +140,140 @@ function oneClick() {
   video.addEventListener("pause", () => { running = false; });
 }
 
-// Rolagem: --p em cada seção com data-progress.
+// Rolagem macia. O Windows com as animações desligadas também desliga a rolagem suave do navegador: cada clique da
+// roda salta 100 pixels de uma vez. Aqui a roda leva até um destino, e a página desliza até ele no ritmo do monitor.
+// Touchpad e toque já são contínuos: ficam com o navegador.
+const glide = { on: false, calm: 0 };
+window.addEventListener("scroll", () => { glide.calm = performance.now(); }, { passive: true });
+/** Espera a página parar de rolar (e o navegador ficar à toa) antes de um trabalho pesado. */
+const whenCalm = async (patience = 60000) => {
+  const since = performance.now();
+  while (performance.now() - glide.calm < 260 && performance.now() - since < patience) await wait(120);
+  await new Promise((r) => ("requestIdleCallback" in window ? requestIdleCallback(r, { timeout: 500 }) : setTimeout(r, 30)));
+};
+
+function softScroll() {
+  if (reduce || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  document.documentElement.classList.add("desliza");
+  const root = document.scrollingElement;
+  let now = 0, to = 0, last = 0, mine = 0, trip = null;
+  const limit = (y) => Math.min(root.scrollHeight - window.innerHeight, Math.max(0, y));
+  const stop = () => { glide.on = false; trip = null; };
+  const step = (t) => {
+    if (!glide.on) return;
+    // Outra coisa rolou a página (barra lateral, busca do navegador): ela manda.
+    if (Math.abs(window.scrollY - mine) > 3) return stop();
+    const dt = Math.min(0.05, (t - last) / 1000);
+    last = t;
+    if (trip) {
+      trip.time += dt;
+      const k = Math.min(1, trip.time / trip.length);
+      now = trip.from + (to - trip.from) * (k < 0.5 ? 4 * k * k * k : 1 - (-2 * k + 2) ** 3 / 2);
+      if (k >= 1) now = to;
+    } else {
+      now += (to - now) * (1 - Math.exp(-dt * 10));
+      if (Math.abs(to - now) < 0.4) now = to;
+    }
+    window.scrollTo({ top: now, behavior: "instant" });
+    mine = window.scrollY;
+    if (now === to) return stop();
+    requestAnimationFrame(step);
+  };
+  const go = (y, length = 0) => {
+    if (!glide.on) now = mine = window.scrollY;
+    to = limit(y);
+    trip = length ? { from: now, time: 0, length } : null;
+    if (glide.on) return;
+    glide.on = true;
+    last = performance.now();
+    requestAnimationFrame(step);
+  };
+  const by = (d) => go((glide.on && !trip ? to : window.scrollY) + d);
+  window.addEventListener("wheel", (e) => {
+    if (e.ctrlKey || e.shiftKey || e.defaultPrevented || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    // Roda de clique: múltiplos de 120. O resto é touchpad, já contínuo.
+    if (e.deltaMode === 0 && (!e.wheelDeltaY || e.wheelDeltaY % 120 !== 0)) return stop();
+    const line = e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? window.innerHeight * 0.9 : 1;
+    e.preventDefault();
+    by(e.deltaY * line);
+    // Na captura: a bancada em 3D segura a roda antes de ela subir.
+  }, { passive: false, capture: true });
+  window.addEventListener("keydown", (e) => {
+    if (e.defaultPrevented || e.ctrlKey || e.altKey || e.metaKey) return;
+    if (e.target instanceof Element && e.target.closest("input, textarea, select, button, a, summary, [tabindex]")) return;
+    const page = window.innerHeight * 0.86;
+    const d = { ArrowDown: 90, ArrowUp: -90, PageDown: page, PageUp: -page, " ": e.shiftKey ? -page : page, Home: -1e7, End: 1e7 }[e.key];
+    if (d === undefined) return;
+    e.preventDefault();
+    if (Math.abs(d) > 1e6) go(d, 1.2); else by(d);
+  });
+  window.addEventListener("pointerdown", () => { if (glide.on && !trip) stop(); }, { passive: true });
+  // Links da própria página: a viagem dura de 0,7 a 1,5 s, conforme a distância.
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest?.("a[href^='#']");
+    if (!link || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const id = link.getAttribute("href").slice(1);
+    const target = id === "topo" ? document.body : document.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    history.pushState(null, "", `#${id}`);
+    const margin = target === document.body || target.matches("[data-lab]") ? 0 : 88;
+    const y = limit(target.getBoundingClientRect().top + window.scrollY - margin);
+    go(y, Math.min(1.5, 0.7 + Math.abs(y - window.scrollY) / 9000));
+    if (link.classList.contains("skip")) { target.tabIndex = -1; target.focus({ preventScroll: true }); }
+  });
+}
+
+// Rolagem: --p em cada seção com data-progress. A posição das seções é medida só quando a página muda de tamanho, e
+// --p persegue a rolagem com uma folga curta: as cenas deslizam em vez de pular junto com a roda.
 function scrollProgress() {
   if (reduce) return;
-  const items = $$("[data-progress]");
-  let queued = false;
-  const update = () => {
-    queued = false;
-    const vh = window.innerHeight;
-    for (const el of items) {
-      const r = el.getBoundingClientRect();
-      if (r.bottom < -vh || r.top > vh * 2) continue;
-      const mode = el.dataset.progress;
-      let p;
-      if (mode === "leave") p = -r.top / r.height;
-      else if (mode === "enter") p = (vh - r.top) / (vh * 0.85);
-      else p = -r.top / Math.max(1, r.height - vh);
-      p = clamp01(p);
-      el.style.setProperty("--p", p.toFixed(4));
-      if (el.classList.contains("final")) el.classList.toggle("is-done", p > 0.62);
-    }
+  const items = $$("[data-progress]").map((el) => ({ el, mode: el.dataset.progress, final: el.classList.contains("final"), top: 0, height: 1, p: -1, near: false }));
+  let vh = 1, running = false, last = 0;
+  const wish = (it, y) => {
+    const top = it.top - y;
+    if (it.mode === "leave") return clamp01(-top / it.height);
+    if (it.mode === "enter") return clamp01((vh - top) / (vh * 0.85));
+    return clamp01(-top / Math.max(1, it.height - vh));
   };
-  const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+  const update = (t) => {
+    const y = window.scrollY;
+    const dt = Math.min(0.05, Math.max(0.001, (t - last) / 1000));
+    last = t;
+    let moving = false;
+    for (const it of items) {
+      const near = it.top - y < vh * 1.6 && it.top + it.height - y > -vh * 0.6;
+      if (near !== it.near) { it.near = near; it.el.classList.toggle("perto", near); }
+      const to = wish(it, y);
+      if (to === it.p) continue;
+      let p = near && it.p >= 0 ? it.p + (to - it.p) * (1 - Math.exp(-dt * 16)) : to;
+      if (Math.abs(to - p) < 0.0004) p = to; else moving = true;
+      it.p = p;
+      it.el.style.setProperty("--p", p.toFixed(4));
+      if (it.final) it.el.classList.toggle("is-done", p > 0.62);
+    }
+    if (moving) requestAnimationFrame(update); else running = false;
+  };
+  const queue = () => { if (running) return; running = true; last = performance.now(); requestAnimationFrame(update); };
+  const measure = () => {
+    vh = window.innerHeight;
+    for (const it of items) { const r = it.el.getBoundingClientRect(); it.top = r.top + window.scrollY; it.height = r.height; }
+    queue();
+  };
+  new ResizeObserver(measure).observe(document.body);
+  window.addEventListener("resize", measure);
   window.addEventListener("scroll", queue, { passive: true });
-  window.addEventListener("resize", queue);
-  update();
+  measure();
+}
+
+// As seções chegam de leve quando entram na tela. A animação é do navegador (transform e opacity), não da rolagem.
+function reveal() {
+  if (reduce) return;
+  const els = $$(".sec-head, .arena, .oc-steps, .explore-stage, .ba, .tier-panels, .games-hero, .games-grid, .plan-grid, .passos-grid, .dl-main, .reqs");
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add("chegou"); io.unobserve(e.target); }
+  }, { rootMargin: "0px 0px -12% 0px" });
+  for (const el of els) if (el.getBoundingClientRect().top > window.innerHeight) { el.classList.add("chega"); io.observe(el); }
 }
 
 // Números: contam quando aparecem. Só contas (ms por quadro, ms por envio), nenhum ganho.
@@ -330,8 +440,13 @@ function embers() {
   const born = (x, y, kick) => ({ x, y, vx: kick ? (Math.random() - 0.5) * 9 : 0, vy: kick ? -Math.random() * 8 - 1 : 0, rise: 0.4 + Math.random() * 1.1, s: 0.8 + Math.random() * 2, a: 0.3 + Math.random() * 0.6, d: Math.random() * 6.28, life: kick ? 90 : Infinity });
   let parts = [];
   const size = () => { w = canvas.clientWidth; h = canvas.clientHeight; canvas.width = w * dpr; canvas.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
-  const frame = () => {
+  let drawn = 0;
+  const frame = (now) => {
     if (!on) return;
+    requestAnimationFrame(frame);
+    // 60 por segundo bastam: o monitor rápido fica para a rolagem.
+    if (now - drawn < 14) return;
+    drawn = now;
     ctx.clearRect(0, 0, w, h);
     parts = parts.filter((p) => p.life > 0);
     for (const p of parts) {
@@ -345,7 +460,6 @@ function embers() {
       ctx.fillStyle = `rgba(255, ${70 + Math.round(glow * 130)}, ${40 + Math.round(glow * 70)}, ${Math.min(1, alpha) * Math.min(1, p.life / 30)})`;
       ctx.fillRect(p.x, p.y, p.s + glow * 1.6, p.s + glow * 1.6);
     }
-    requestAnimationFrame(frame);
   };
   size();
   parts = Array.from({ length: 130 }, () => born(Math.random() * w, Math.random() * h, false));
@@ -357,19 +471,23 @@ function embers() {
   new IntersectionObserver(([entry]) => { const was = on; on = entry.isIntersecting; if (on && !was) requestAnimationFrame(frame); }).observe(canvas);
 }
 
-// A bancada em 3D só baixa quando a pessoa chega perto dela.
+// A bancada em 3D. No computador ela se prepara com a página parada, logo depois de abrir: montar o PC no meio da
+// rolagem travava a página por alguns quadros. No celular, só quando a pessoa chega perto.
 function lab() {
   const root = $("[data-lab]");
   if (!root) return;
-  new IntersectionObserver(([entry], io) => {
-    if (!entry.isIntersecting) return;
-    io.disconnect();
-    import("./3d/palco.js").then((m) => m.mount(root)).catch(() => root.classList.add("is-still"));
-  }, { rootMargin: "900px 0px" }).observe(root);
+  let asked = false;
+  const load = async () => {
+    if (asked) return;
+    asked = true;
+    await whenCalm();
+    import("./3d/palco.js").then((m) => m.mount(root, whenCalm)).catch(() => root.classList.add("is-still"));
+  };
+  new IntersectionObserver(([entry], io) => { if (entry.isIntersecting) { io.disconnect(); load(); } }, { rootMargin: "700px 0px" }).observe(root);
+  if (!small && !saveData) window.addEventListener("load", () => setTimeout(load, 900), { once: true });
 }
 
 const mean = (list) => Math.round(list.reduce((a, b) => a + b, 0) / list.length);
-const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const results = {};
 
 // Teste do monitor: conta quantos quadros o navegador desenha por segundo. As três pistas andam na mesma
@@ -562,7 +680,9 @@ heroVideo();
 lazyVideos();
 oneClick();
 frameGraph();
+softScroll();
 scrollProgress();
+reveal();
 counters();
 tabs();
 compare();
