@@ -12,7 +12,10 @@
 document.documentElement.classList.add("js");
 
 const LATEST = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/latest.json";
-const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Muita gente desliga as animações do Windows para jogar, e o navegador entende como "reduzir movimento".
+// O site respeita, e um aviso oferece ligar o movimento só aqui (classe "mexe", posta no cabeçalho da página).
+const calmSystem = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduce = calmSystem && !document.documentElement.classList.contains("mexe");
 const small = window.matchMedia("(max-width: 760px)").matches;
 const saveData = Boolean(navigator.connection && navigator.connection.saveData);
 const $ = (s, root = document) => root.querySelector(s);
@@ -541,6 +544,19 @@ function tilt() {
   }
 }
 
+function motionNotice() {
+  const box = $("[data-aviso-mov]");
+  if (!box || !reduce) return;
+  let said = null;
+  try { said = localStorage.getItem("plf.movimento"); } catch { /* sem armazenamento, o aviso aparece de novo */ }
+  if (said === "0") return;
+  box.hidden = false;
+  const keep = (v) => { try { localStorage.setItem("plf.movimento", v); } catch { /* vale só nesta visita */ } };
+  $("[data-mov-sim]", box).addEventListener("click", () => { keep("1"); location.reload(); });
+  $("[data-mov-nao]", box).addEventListener("click", () => { keep("0"); box.hidden = true; });
+}
+
+motionNotice();
 watchBar();
 heroVideo();
 lazyVideos();

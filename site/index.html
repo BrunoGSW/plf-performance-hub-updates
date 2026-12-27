@@ -19,6 +19,7 @@
 <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/w/hero-poster-1280.webp" as="image" media="(min-width: 721px)">
 <link rel="preload" href="img/w/hero-m-poster-720.webp" as="image" media="(max-width: 720px)">
+<script>try { if (localStorage.getItem("plf.movimento") === "1") document.documentElement.classList.add("mexe"); } catch (e) {}</script>
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PLF Performance Hub","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","publisher":{"@type":"Organization","name":"Pro League","url":"https://plfpvp.com.br/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL","description":"Plano FREE"}}</script>
 </head>
@@ -652,6 +653,12 @@
   <p class="legal"><b>PLF Performance Hub</b> é um produto da <b>PRO LEAGUE FIVEM LTDA</b> · CNPJ 60.340.112/0001-13 · Florianópolis/SC · proleaguef.contato@gmail.com<br>Não é afiliado à Rockstar Games, Take-Two, Cfx.re, Riot Games, Valve ou Epic Games.</p>
   <p class="foot-word" aria-hidden="true">PLF Hub</p>
 </footer>
+
+<div class="aviso-mov fr" data-aviso-mov role="region" aria-label="Animações do site" hidden>
+  <p>Seu Windows está com as animações desligadas, então o site aparece parado.</p>
+  <button type="button" class="mini is-red" data-mov-sim>Ligar aqui</button>
+  <button type="button" class="mini" data-mov-nao>Deixar assim</button>
+</div>
 
 <script src="site.js" defer></script>
 </body>

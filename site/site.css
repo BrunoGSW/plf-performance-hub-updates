@@ -349,7 +349,7 @@ section { position: relative; }
   .arena-res { border-left: 0; border-top: 1px solid var(--line); padding: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .lab-pin i::after, .lab-hint svg, .keys i { animation: none; }
+  html:not(.mexe) .lab-pin i::after, html:not(.mexe) .lab-hint svg, html:not(.mexe) .keys i { animation: none; }
 }
 
 /* 3. Um clique. */
@@ -643,11 +643,16 @@ section { position: relative; }
 
 /* Movimento reduzido: tudo no estado final, sem vídeo andando sozinho. */
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-  [data-progress] { --p: 1 !important; }
-  .hero { --p: 0 !important; }
-  .perf, .input, .final { height: auto; }
-  .perf-sticky, .input-sticky, .final-sticky { position: static; }
-  .final-copy { position: relative; left: auto; right: auto; bottom: auto; margin-top: 30px; pointer-events: auto; }
+  html:not(.mexe) { scroll-behavior: auto; }
+  html:not(.mexe) *, html:not(.mexe) *::before, html:not(.mexe) *::after { animation: none !important; transition: none !important; }
+  html:not(.mexe) [data-progress] { --p: 1 !important; }
+  html:not(.mexe) .hero { --p: 0 !important; }
+  html:not(.mexe) .perf, html:not(.mexe) .input, html:not(.mexe) .final { height: auto; }
+  html:not(.mexe) .perf-sticky, html:not(.mexe) .input-sticky, html:not(.mexe) .final-sticky { position: static; }
+  html:not(.mexe) .final-copy { position: relative; left: auto; right: auto; bottom: auto; margin-top: 30px; pointer-events: auto; }
 }
+
+/* Quem desligou as animações do Windows vê o site parado. O aviso oferece ligar só aqui. */
+.aviso-mov { position: fixed; left: 50%; top: calc(var(--bar) - 4px); z-index: 40; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; width: max-content; max-width: calc(100vw - 28px); padding: 14px 16px 14px 20px; transform: translateX(-50%); background: rgba(8, 8, 9, 0.97); border: 1px solid var(--red); color: var(--text); font-size: 1.05rem; }
+.aviso-mov p { flex: 1 1 260px; }
+.aviso-mov[hidden] { display: none; }
