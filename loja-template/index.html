@@ -47,8 +47,95 @@
   <div class="p-acoes"><a class="p-btn p-grande" href="<%= compra %>"><%= chama %></a></div>
 </section>
 
-<section class="p-3d" id="em-3d" aria-label="PC em 3D para girar, abrir e desmontar">
-  <iframe data-bancada="<%= site %>/bancada" title="PC em 3D: arraste para girar e clique nas peças" allow="fullscreen"></iframe>
+<section class="lab" id="em-3d" data-lab data-cena="pecas" aria-labelledby="lab-t">
+  <div class="lab-view">
+    <img class="lab-still" data-lab-still src="https://plf-performance-hub.vercel.app/img/w/lab-pc.webp" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <div class="lab-canvas" data-lab-canvas tabindex="0" role="img" aria-label="PC em 3D. Arraste ou use as setas para girar. A lista ao lado abre cada peça."></div>
+    <div class="lab-veil" data-lab-veil></div>
+    <div class="lab-tags" data-lab-tags></div>
+    <p class="lab-line" data-lab-line></p>
+    <p class="lab-load" data-lab-load role="status"></p>
+    <p class="lab-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M3 12h18"/></svg>Arraste para girar</p>
+  </div>
+  <div class="lab-ui">
+    <p class="eyebrow">Mexa à vontade</p>
+    <h2 id="lab-t">Abra o PC<br><em>com a mão</em></h2>
+
+    <div class="lab-panel" role="tabpanel" id="m-pecas" aria-labelledby="c-pecas">
+      <div data-lab-parts class="lab-parts">
+        <p class="lab-lead">Clique em uma peça.</p>
+        <button type="button" data-part="cpu">Processador</button>
+        <button type="button" data-part="gpu">Placa de vídeo</button>
+        <button type="button" data-part="memory">Memória</button>
+        <button type="button" data-part="storage">SSD</button>
+        <button type="button" data-part="motherboard">Placa-mãe</button>
+        <button type="button" data-part="cooling">Refrigeração</button>
+        <button type="button" data-part="battery" hidden>Bateria</button>
+      </div>
+      <div class="seg" data-lab-kind role="group" aria-label="Tipo de computador">
+        <button type="button" data-kind="pc" aria-pressed="true">PC</button>
+        <button type="button" data-kind="notebook" aria-pressed="false">Notebook</button>
+      </div>
+      <div class="lab-part" data-lab-part hidden>
+        <h3 data-part-name></h3>
+        <p class="lab-tagline" data-part-tagline></p>
+        <p data-part-text></p>
+        <p class="lab-hub"><b>O Hub lê</b> <span data-part-hub></span></p>
+        <div class="lab-nav"><button type="button" class="mini" data-part-back>Voltar</button><button type="button" class="mini is-red" data-part-next>Próxima peça</button></div>
+      </div>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-abrir" aria-labelledby="c-abrir" hidden>
+      <p class="lab-lead">Puxe o controle. Arraste para girar.</p>
+      <label class="slide"><span>Montado</span><input type="range" min="0" max="100" value="100" data-explode aria-label="Quanto o PC está desmontado"><span>Desmontado</span></label>
+      <p>No aplicativo, essa cena é montada com as peças que o Windows informa do seu PC.</p>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-quadros" aria-labelledby="c-quadros" hidden>
+      <p class="lab-lead">Aumente as travadas. A média nem se mexe.</p>
+      <div class="seg" role="group" aria-label="FPS médio">
+        <button type="button" data-fps="60" aria-pressed="false">60</button><button type="button" data-fps="144" aria-pressed="true">144</button><button type="button" data-fps="240" aria-pressed="false">240</button>
+      </div>
+      <label class="slide"><span>Liso</span><input type="range" min="0" max="100" value="0" data-rough aria-label="Travadas"><span>Travando</span></label>
+      <dl class="lab-nums"><div><dt>FPS médio</dt><dd data-avg>144</dd></div><div><dt>1% low</dt><dd data-low></dd></div><div><dt>Pior quadro</dt><dd><span data-worst></span> <small>ms</small></dd></div></dl>
+      <p class="lab-note">Simulação: cada placa é um quadro. No jogo, o Hub mede os seus.</p>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-mouse" aria-labelledby="c-mouse" hidden>
+      <p class="lab-lead">Mexa rápido em cima do tapete.</p>
+      <p class="lab-big"><b data-motion>0</b> <span>movimentos por segundo</span></p>
+      <p data-motion-best>Medido agora, no seu mouse.</p>
+      <p class="lab-note">É o que chega a esta página. O navegador pode mostrar menos do que o mouse manda.</p>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-console" aria-labelledby="c-console" hidden>
+      <p class="lab-lead">Aperte uma tecla e puxe a alavanca.</p>
+      <div class="lab-keys">
+        <button type="button" data-key="0" aria-pressed="true">Windows</button><button type="button" data-key="1" aria-pressed="false">Gráficos</button><button type="button" data-key="2" aria-pressed="false">NVIDIA</button><button type="button" data-key="3" aria-pressed="false">FiveM</button><button type="button" data-key="4" aria-pressed="false">Inicialização</button><button type="button" data-key="5" aria-pressed="false">Diagnóstico</button>
+      </div>
+      <p data-key-text></p>
+      <ol class="lab-loop"><li data-loop>Lê</li><li data-loop>Recomenda</li><li data-loop>Você decide</li><li data-loop>Confere</li></ol>
+      <button type="button" class="mini is-red" data-loop-act>Analisar</button>
+      <p class="lab-note">Demonstração. Nada muda no seu PC.</p>
+    </div>
+
+    <div class="lab-panel" role="tabpanel" id="m-rede" aria-labelledby="c-rede" hidden>
+      <p class="lab-lead">Escolha um problema e olhe o adversário.</p>
+      <div class="lab-keys">
+        <button type="button" data-mood="stable" aria-pressed="true">Estável</button><button type="button" data-mood="jitter" aria-pressed="false">Oscilando</button><button type="button" data-mood="loss" aria-pressed="false">Perdendo pacotes</button><button type="button" data-mood="ping" aria-pressed="false">Ping alto</button>
+      </div>
+      <p data-mood-text>Os pacotes chegam no mesmo ritmo. O que você vê é quase onde o adversário está.</p>
+      <p class="lab-note">Simulação. Contorno: onde ele está. Cheio: o que você vê.</p>
+    </div>
+  </div>
+  <div class="lab-dock" role="tablist" aria-label="Cenas em 3D" data-lab-dock>
+    <button role="tab" id="c-pecas" aria-controls="m-pecas" aria-selected="true" data-cena="pecas" data-titulo="Abra o PC|com a mão">Peças</button>
+    <button role="tab" id="c-abrir" aria-controls="m-abrir" aria-selected="false" tabindex="-1" data-cena="abrir" data-titulo="Desmonte|peça por peça">Desmontar</button>
+    <button role="tab" id="c-quadros" aria-controls="m-quadros" aria-selected="false" tabindex="-1" data-cena="quadros" data-titulo="Crie uma|travada">Quadros</button>
+    <button role="tab" id="c-mouse" aria-controls="m-mouse" aria-selected="false" tabindex="-1" data-cena="mouse" data-titulo="Meça o|seu mouse">Mouse</button>
+    <button role="tab" id="c-console" aria-controls="m-console" aria-selected="false" tabindex="-1" data-cena="console" data-titulo="Você|no controle">Console</button>
+    <button role="tab" id="c-rede" aria-controls="m-rede" aria-selected="false" tabindex="-1" data-cena="rede" data-titulo="Estrague|a conexão">Internet</button>
+  </div>
 </section>
 
 <section class="p-passos" id="passos">

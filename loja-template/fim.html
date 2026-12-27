@@ -12,6 +12,7 @@
       let disse = null; try { disse = localStorage.getItem('plf.movimento'); } catch (e) {}
       const parado = matchMedia('(prefers-reduced-motion: reduce)').matches && disse !== '1';
       const cel = matchMedia('(max-width: 760px)').matches;
+      if (disse === '1') html.classList.add('mexe');
       if (parado && disse !== '0' && $('.p-topo')) {
         $('[data-aviso]').hidden = false;
         $('[data-sim]').onclick = () => { guarda('1'); location.reload(); };
@@ -25,18 +26,37 @@
           new IntersectionObserver(([e]) => { if (e.isIntersecting) video.play().catch(() => {}); else video.pause(); }).observe(video);
         }
       }
-      const quadro = $('[data-bancada]');
-      if (quadro) {
-        // No computador, o 3D se prepara com a página parada, logo depois de abrir: assim ele não trava a rolagem.
-        let rolou = 0;
-        addEventListener('scroll', () => { rolou = performance.now(); }, { passive: true });
-        const liga = () => {
-          if (quadro.src) return;
-          if (performance.now() - rolou < 300) { setTimeout(liga, 150); return; }
-          quadro.src = quadro.dataset.bancada + (parado ? '' : '?mexe=1');
+      // Bancada em 3D: as abas ficam aqui, e a cena vem do site do PLF Hub.
+      const lab = $('[data-lab]');
+      if (lab) {
+        const lista = lab.querySelector('[role=tablist]'), abas = [...lista.querySelectorAll('[role=tab]')];
+        const abre = (aba, foco) => {
+          for (const t of abas) { const on = t === aba; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; document.getElementById(t.getAttribute('aria-controls')).hidden = !on; }
+          if (foco) aba.focus();
+          lista.dispatchEvent(new CustomEvent('tabchange', { detail: aba }));
         };
-        new IntersectionObserver(([e], io) => { if (e.isIntersecting) { io.disconnect(); liga(); } }, { rootMargin: '600px 0px' }).observe(quadro);
-        if (!cel) addEventListener('load', () => setTimeout(liga, 700), { once: true });
+        lista.addEventListener('click', (e) => { const t = e.target.closest('[role=tab]'); if (t) abre(t, false); });
+        lista.addEventListener('keydown', (e) => {
+          const i = abas.indexOf(document.activeElement), n = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: abas.length - 1 }[e.key];
+          if (i < 0 || n === undefined) return;
+          e.preventDefault(); abre(abas[(n + abas.length) % abas.length], true);
+        });
+        // Nada pesado durante a rolagem: cada passo espera a página parar.
+        let rolou = -999, pediu = false;
+        addEventListener('scroll', () => { rolou = performance.now(); }, { passive: true });
+        const calma = async () => {
+          const desde = performance.now();
+          while (performance.now() - rolou < 260 && performance.now() - desde < 60000) await new Promise((r) => setTimeout(r, 120));
+          await new Promise((r) => ('requestIdleCallback' in window ? requestIdleCallback(r, { timeout: 500 }) : setTimeout(r, 30)));
+        };
+        const liga = async () => {
+          if (pediu) return;
+          pediu = true;
+          await calma();
+          import('https://plf-performance-hub.vercel.app/3d/palco.js').then((m) => m.mount(lab, calma)).catch(() => lab.classList.add('is-still'));
+        };
+        new IntersectionObserver(([e], io) => { if (e.isIntersecting) { io.disconnect(); liga(); } }, { rootMargin: '700px 0px' }).observe(lab);
+        if (!cel) addEventListener('load', () => setTimeout(liga, 900), { once: true });
       }
       if (!parado) {
         const io = new IntersectionObserver((l) => l.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('chegou'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
@@ -67,15 +87,14 @@
         if (e.ctrlKey || e.shiftKey || e.defaultPrevented || Math.abs(e.deltaX) > Math.abs(e.deltaY) || presa(e.target)) return;
         if (e.deltaMode === 0 && (!e.wheelDeltaY || e.wheelDeltaY % 120 !== 0)) { ligado = false; return; }
         e.preventDefault(); roda(e.deltaY * (e.deltaMode === 1 ? 33 : 1));
-      }, { passive: false });
-      addEventListener('message', (e) => { if (quadro && e.source === quadro.contentWindow && e.data && e.data.plf === 'roda' && Number.isFinite(e.data.d)) roda(Math.max(-1200, Math.min(1200, e.data.d))); });
+      }, { passive: false, capture: true });
       document.addEventListener('click', (e) => {
         const a = e.target.closest && e.target.closest('a[href*="#"]');
         if (!a || a.host !== location.host || a.pathname !== location.pathname || e.ctrlKey || e.metaKey) return;
         const s = a.hash && document.getElementById(a.hash.slice(1));
         if (!s) return;
         e.preventDefault(); history.pushState(null, '', a.hash);
-        vai(s.getBoundingClientRect().top + scrollY - (s.classList.contains('p-3d') ? 0 : 60));
+        vai(s.getBoundingClientRect().top + scrollY - (s.hasAttribute('data-lab') ? 0 : 60));
       });
     })();
   </script>
