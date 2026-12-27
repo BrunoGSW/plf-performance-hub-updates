@@ -1,0 +1,81 @@
+<% layout "layouts/layout", page_title: 'PLF Hub PRO' %>
+<% assign site = 'https://plf-performance-hub.vercel.app' %>
+<% load "packages", page: 1, limit: 12 %>
+<% for item in packages.data %><% if item.slug == 'plf-hub-pro-vitalicio' %><% assign pro = item %><% endif %><% endfor %>
+<% if pro %>
+  <% assign compra = '/package/plf-hub-pro-vitalicio' %><% assign chama = 'Comprar o PRO' %>
+<% else %>
+  <% assign compra = site | append: '/#planos' %><% assign chama = 'Conhecer o PRO' %>
+<% endif %>
+
+<section class="p-topo" id="topo">
+  <video class="p-topo-video" muted loop playsinline preload="none" aria-hidden="true" poster="<%= site %>/img/w/hero-poster-1280.webp" data-video="<%= site %>/media/hero.mp4" data-video-cel="<%= site %>/media/hero-m.mp4" data-poster-cel="<%= site %>/img/w/hero-m-poster-720.webp"></video>
+  <div class="p-topo-sombra"></div>
+  <div class="p-topo-texto">
+    <p class="p-rotulo">Loja oficial do PLF Hub</p>
+    <h1>Entre pronto<br><mark>para competir</mark></h1>
+    <p class="p-frase"><b>O PRO deixa o seu PC pronto em um clique.</b> Pague uma vez e use para sempre.</p>
+    <ul class="p-chips"><li>Pix ou cartão</li><li>KEY no chat do pedido</li><li>7 dias para desistir</li></ul>
+    <div class="p-acoes">
+      <a class="p-btn p-grande" href="<%= compra %>"><%= chama %></a>
+      <a class="p-btn p-linha p-grande" href="<%= site %>/">Baixar o Hub grátis</a>
+    </div>
+  </div>
+  <dl class="p-faixa">
+    <% if pro %><div><dt>PRO, uma vez só</dt><dd><%= pro.pricing.price | format_price %></dd></div><% else %><div><dt>FREE</dt><dd>R$ 0</dd></div><% endif %>
+    <div><dt>Licença</dt><dd>1 PC</dd></div>
+    <div><dt>Mensalidade</dt><dd>Nenhuma</dd></div>
+    <div><dt>Windows</dt><dd>10 e 11</dd></div>
+  </dl>
+</section>
+
+<section class="p-secao p-grade" id="pro">
+  <div class="p-cabeca p-surge">
+    <p class="p-rotulo">O que vem no PRO</p>
+    <h2>Tudo do FREE<br><em>e mais isto</em></h2>
+    <p>O FREE mede, descobre e arruma. O PRO deixa pronto para competir.</p>
+  </div>
+  <div class="p-pro">
+    <figure class="p-fr p-surge"><img src="<%= site %>/img/w/fivem-1600.webp" srcset="<%= site %>/img/w/fivem-800.webp 800w, <%= site %>/img/w/fivem-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 56vw" width="1600" height="1013" loading="lazy" decoding="async" alt="Tela do FiveM no PLF Hub, com o FPS médio e o dos piores momentos da última partida"></figure>
+    <ul class="p-lista p-surge">
+      <li><b>FiveM em um clique</b>O Hub lê o seu PC, monta o plano e aplica.</li>
+      <li><b>PLF Overlay</b>FPS e leituras por cima do jogo.</li>
+      <li><b>Perfis prontos</b>Competitivo, Mais desempenho, Menos atraso e outros.</li>
+      <li><b>Um clique por problema</b>FPS baixo, travadas, atraso, mouse e rede.</li>
+    </ul>
+  </div>
+  <div class="p-acoes"><a class="p-btn p-grande" href="<%= compra %>"><%= chama %></a></div>
+</section>
+
+<section class="p-3d" id="em-3d" aria-label="PC em 3D para girar, abrir e desmontar">
+  <iframe data-bancada="<%= site %>/bancada" title="PC em 3D: arraste para girar e clique nas peças" allow="fullscreen"></iframe>
+</section>
+
+<section class="p-passos" id="passos">
+  <div class="p-cabeca p-surge">
+    <p class="p-rotulo">Como funciona</p>
+    <h2>Da compra ao <em>PRO</em><br>em 3 passos</h2>
+  </div>
+  <ol class="p-surge">
+    <li><h3>Compre aqui</h3><p>Pix ou cartão. Você escreve seu usuário do Discord na compra.</p></li>
+    <li><h3>Pegue a KEY</h3><p>Pagamento aprovado, a KEY chega no chat do seu pedido.</p></li>
+    <li><h3>Ative no Hub</h3><p>Abra Conta e licença, entre com o Discord e cole a KEY.</p></li>
+  </ol>
+</section>
+
+<section class="p-secao" id="duvidas">
+  <p class="p-rotulo">Dúvidas</p>
+  <h2>Antes de <em>comprar</em></h2>
+  <div class="p-duvidas">
+    <details><summary>Vai aumentar o meu FPS?</summary><p>Depende do seu computador. O app não promete número: ele mede antes e depois para você ver o que mudou na sua máquina.</p></details>
+    <details><summary>Vale para quantos PCs?</summary><p>Um. Para trocar de computador, remova a licença no antigo e ative no novo.</p></details>
+    <details><summary>E se a KEY não chegar?</summary><p>Ela chega no chat do pedido assim que o pagamento é aprovado. Se passar de 5 minutos, responda no próprio chat.</p></details>
+    <details><summary>Posso desistir da compra?</summary><p>Sim. Você tem 7 dias para pedir o dinheiro de volta, no chat do pedido. A KEY deixa de valer.</p></details>
+    <details><summary>Usar o app dá problema no FiveM?</summary><p>O app não altera arquivos do FiveM, não lê a memória do jogo e não injeta código. Os ajustes são do Windows e dos seus dispositivos, e cada um pode ser desfeito.</p></details>
+  </div>
+</section>
+
+<section class="p-fim">
+  <h2 class="p-surge">Seu PC. Seu desempenho. <em>Seu controle.</em></h2>
+  <a class="p-btn p-grande" href="<%= compra %>"><%= chama %></a>
+</section>

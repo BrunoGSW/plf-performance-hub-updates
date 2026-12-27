@@ -1,0 +1,73 @@
+  <div class="p-aviso p-fr" data-aviso role="region" aria-label="Animações da loja" hidden>
+    <p>Seu sistema está com as animações desligadas, então a loja aparece parada.</p>
+    <button type="button" class="p-btn p-mini" data-sim>Ligar aqui</button>
+    <button type="button" class="p-btn p-linha p-mini" data-nao>Deixar assim</button>
+  </div>
+  <script>
+    // Movimento da loja: o mesmo comportamento do site do PLF Hub, sem bibliotecas.
+    (() => {
+      const html = document.documentElement;
+      const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+      const guarda = (v) => { try { localStorage.setItem('plf.movimento', v); } catch (e) {} };
+      let disse = null; try { disse = localStorage.getItem('plf.movimento'); } catch (e) {}
+      const parado = matchMedia('(prefers-reduced-motion: reduce)').matches && disse !== '1';
+      const cel = matchMedia('(max-width: 760px)').matches;
+      if (parado && disse !== '0' && $('.p-topo')) {
+        $('[data-aviso]').hidden = false;
+        $('[data-sim]').onclick = () => { guarda('1'); location.reload(); };
+        $('[data-nao]').onclick = () => { guarda('0'); $('[data-aviso]').hidden = true; };
+      }
+      const video = $('[data-video]');
+      if (video) {
+        if (cel) video.poster = video.dataset.posterCel;
+        if (!parado) {
+          video.src = cel ? video.dataset.videoCel : video.dataset.video;
+          new IntersectionObserver(([e]) => { if (e.isIntersecting) video.play().catch(() => {}); else video.pause(); }).observe(video);
+        }
+      }
+      const quadro = $('[data-bancada]');
+      if (quadro) {
+        const liga = () => { if (!quadro.src) quadro.src = quadro.dataset.bancada + (parado ? '' : '?mexe=1'); };
+        new IntersectionObserver(([e], io) => { if (e.isIntersecting) { io.disconnect(); liga(); } }, { rootMargin: '1200px 0px' }).observe(quadro);
+      }
+      if (!parado) {
+        const io = new IntersectionObserver((l) => l.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('chegou'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
+        $$('.p-surge').forEach((el) => { if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('espera'); io.observe(el); } });
+      }
+      // Rolagem macia para a roda de clique (o Windows sem animações desliga a do navegador).
+      if (parado || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+      html.classList.add('desliza');
+      let agora = 0, alvo = 0, antes = 0, meu = 0, ligado = false;
+      const fim = () => document.scrollingElement.scrollHeight - innerHeight;
+      const passo = (t) => {
+        if (!ligado) return;
+        if (Math.abs(scrollY - meu) > 3) { ligado = false; return; }
+        const dt = Math.min(0.05, (t - antes) / 1000); antes = t;
+        agora += (alvo - agora) * (1 - Math.exp(-dt * 10));
+        if (Math.abs(alvo - agora) < 0.4) agora = alvo;
+        scrollTo({ top: agora, behavior: 'instant' }); meu = scrollY;
+        if (agora === alvo) ligado = false; else requestAnimationFrame(passo);
+      };
+      const vai = (y) => {
+        if (!ligado) agora = meu = scrollY;
+        alvo = Math.min(fim(), Math.max(0, y));
+        if (!ligado) { ligado = true; antes = performance.now(); requestAnimationFrame(passo); }
+      };
+      const roda = (d) => vai((ligado ? alvo : scrollY) + d);
+      const presa = (el) => { for (; el && el !== document.body; el = el.parentElement) if (el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY)) return true; return false; };
+      addEventListener('wheel', (e) => {
+        if (e.ctrlKey || e.shiftKey || e.defaultPrevented || Math.abs(e.deltaX) > Math.abs(e.deltaY) || presa(e.target)) return;
+        if (e.deltaMode === 0 && (!e.wheelDeltaY || e.wheelDeltaY % 120 !== 0)) { ligado = false; return; }
+        e.preventDefault(); roda(e.deltaY * (e.deltaMode === 1 ? 33 : 1));
+      }, { passive: false });
+      addEventListener('message', (e) => { if (quadro && e.source === quadro.contentWindow && e.data && e.data.plf === 'roda' && Number.isFinite(e.data.d)) roda(Math.max(-1200, Math.min(1200, e.data.d))); });
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest && e.target.closest('a[href*="#"]');
+        if (!a || a.host !== location.host || a.pathname !== location.pathname || e.ctrlKey || e.metaKey) return;
+        const s = a.hash && document.getElementById(a.hash.slice(1));
+        if (!s) return;
+        e.preventDefault(); history.pushState(null, '', a.hash);
+        vai(s.getBoundingClientRect().top + scrollY - (s.classList.contains('p-3d') ? 0 : 60));
+      });
+    })();
+  </script>

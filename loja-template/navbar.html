@@ -1,0 +1,27 @@
+<% assign site = 'https://plf-performance-hub.vercel.app' %>
+<header class="p-barra p-fr">
+  <a class="p-marca" href="/"><img src="<%= site %>/img/simbolo.svg" alt="" width="34" height="30"><span>PLF Hub</span></a>
+  <nav aria-label="Loja">
+    <a href="/#pro">O PRO</a>
+    <a href="/#em-3d">Em 3D</a>
+    <a href="/#passos">Como funciona</a>
+    <a href="/#duvidas">Dúvidas</a>
+  </nav>
+  <div class="p-barra-fim">
+    <% if store.auth %>
+      <% if user %>
+        <% render 'components/profile-dropdown' %>
+      <% else %>
+        <a class="p-btn p-linha p-mini" href="/login">Entrar</a>
+      <% endif %>
+    <% endif %>
+    <button type="button" class="p-icone open-cart" onclick="openCart()" aria-label="Abrir o carrinho"><i data-lucide="shopping-cart"></i></button>
+    <a class="p-btn p-mini p-so-largo" href="<%= site %>/">Baixar grátis</a>
+  </div>
+</header>
+<div style="display: none" aria-hidden="true">
+  <input id="search-bar" tabindex="-1"><div id="search-result"></div>
+  <div id="mobile-search-container"><input id="search-bar-mobile" tabindex="-1"><div id="search-result-mobile"></div></div>
+  <button type="button" id="mobile-mega-trigger" tabindex="-1"></button>
+  <button type="button" id="theme-toggle" tabindex="-1"></button>
+</div>

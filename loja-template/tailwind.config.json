@@ -1,0 +1,21 @@
+{
+  "darkMode": ["selector", "[data-theme=\"dark\"]"],
+  "theme": {
+    "container": { "center": true, "padding": "1.15rem", "screens": { "xl": "1280px" } },
+    "extend": {
+      "colors": {
+        "primary": "hsl(var(--primary))",
+        "secondary": "hsl(var(--secondary))",
+        "background": "rgb(var(--background))",
+        "card": "rgb(var(--card))",
+        "foreground": "rgb(var(--foreground))",
+        "border": "rgb(var(--border))",
+        "muted": "rgb(var(--muted))",
+        "muted-foreground": "rgb(var(--muted-foreground))",
+        "muted-solid": "rgb(var(--muted-solid))",
+        "muted-contrast": "rgb(var(--muted-contrast))"
+      },
+      "borderRadius": { "cc": "var(--radius)", "DEFAULT": "0", "sm": "0", "md": "0", "lg": "0", "xl": "0", "2xl": "0", "3xl": "0" }
+    }
+  }
+}
