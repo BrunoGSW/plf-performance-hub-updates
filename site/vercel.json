@@ -1,4 +1,14 @@
 {
   "cleanUrls": true,
-  "headers": [{ "source": "/config.json", "headers": [{ "key": "Cache-Control", "value": "no-store" }] }]
+  "headers": [
+    {
+      "source": "/config.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
 }
