@@ -728,3 +728,18 @@ html.desliza { scroll-behavior: auto; }
 body { user-select: none; -webkit-user-select: none; }
 input, textarea { user-select: text; -webkit-user-select: text; }
 img, a, svg { -webkit-user-drag: none; }
+
+/* No celular: texto de um lado, o filme em pé do outro. */
+.cel { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(28px, 6vw, 96px); align-items: center; padding: clamp(72px, 10vw, 140px) var(--pad); }
+.cel-lead { margin-top: 18px; max-width: 44ch; font-size: clamp(1.05rem, 1.3vw, 1.18rem); color: var(--text-2); }
+.cel-passos { margin: 26px 0 0; padding: 0; list-style: none; counter-reset: p; display: grid; gap: 12px; max-width: 46ch; }
+.cel-passos li { counter-increment: p; position: relative; padding-left: 36px; }
+.cel-passos li::before { content: counter(p); position: absolute; left: 0; top: 0.08em; font: 400 1.35rem/1 var(--display); color: var(--red); }
+.cel-passos b, .cel-aviso b { color: var(--white); font-weight: 600; }
+.cel-aviso { margin-top: 26px; max-width: 50ch; padding: 14px 18px; border-left: 2px solid var(--yellow); background: rgba(255, 194, 26, 0.06); }
+.cel-tela { justify-self: end; width: min(100%, 400px); margin: 0; }
+.cel-tela video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #000; }
+@media (max-width: 900px) {
+  .cel { grid-template-columns: minmax(0, 1fr); }
+  .cel-tela { justify-self: center; width: min(78vw, 360px); }
+}
