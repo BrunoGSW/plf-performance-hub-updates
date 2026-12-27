@@ -165,6 +165,11 @@ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select { m
 main > .container p + p { margin-top: 12px; }
 .btn-primary, .btn-outline { display: flex; }
 
+/* Vitrine sem seleção de texto nem imagem arrastada. Pedido, Pix, conta e termos continuam copiáveis: a KEY sai de lá. */
+.p-barra, .p-rodape, main:has(.p-topo), main:has(.package-wrapper) { user-select: none; -webkit-user-select: none; }
+.p-barra img, .p-rodape img, main:has(.p-topo) img, main:has(.package-wrapper) img { -webkit-user-drag: none; }
+main input, main textarea { user-select: text; -webkit-user-select: text; }
+
 /* ---------- A bancada em 3D ---------- */
 .lab [hidden] { display: none; }
 .lab { height: max(100svh, 720px); overflow: hidden; background: #000; border-block: 1px solid var(--line-soft); --p: 1; }
