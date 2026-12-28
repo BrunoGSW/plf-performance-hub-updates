@@ -1,11 +1,11 @@
 {
-  "notes": "Vire PRO no Pix sem sair do Hub: o PRO liga sozinho na sua conta.",
+  "notes": "O Hub se atualiza sozinho ao abrir. Resumo no fim da partida, com o que travou. PRO grátis por 1 dia e suporte em um clique.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdwN0ZtSEtaT1ZWbFlGRnVyRmZDYzNPaTg1dWRFZFVybFRFZ1dnUWlxK0dQa3BsdlVtVVJZY1k4a0xVcFhmU01zeVJ1T1FZWkxEWFFFSy96TG53MndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk5NjQwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjgzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODMuMApvaUJHdXluZzdMM0RHZjZkK051K3FQelhIMkN1Z0Z2bkd0ZTM2RWljak43dVhJM0Fsc1l3K01uMTdwb3MrRFBQVTNXaFdJUkVvNXdrTTdkQXRLMk9Cdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.83.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDE1eHNubDZIdXVEQUlrL1c0cHNSenFnOGJvSm1wNGtIWitmalAxQStSU2VsRlNHdnRRdFhZUUhkNGwvSnlVTGtXUk9kbHdCdjVlZGMxQ1FXQnRjWmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAxODIzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODQuMAoyU1hwWEF5c2YvRS9WLzRtWEVSWXdZbUpSQ2N1bWtBb2NwV09lM1FaTnR3REVVZTBUb3hDbDJKemdUNkhiTjJJeGVyVFZNQUx2RGVTeVo0MktDZlBCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.84.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-28T23:14:22Z",
-  "version": "0.83.0"
+  "pub_date": "2026-12-28T23:54:00Z",
+  "version": "0.84.0"
 }
