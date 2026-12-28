@@ -1,11 +1,11 @@
 {
-  "notes": "Mira fixa por cima do FiveM, com formato e cor do seu jeito, sensibilidade gravada direto no jogo e Angle Snap à vista. Confira a regra do servidor antes de ligar.",
+  "notes": "Mouse e teclado ligados no celular: no Android os dois, no iPhone o teclado.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHl3dXJRd3E5MGJDMSt4WHNxQllMK2dzWUdpZ0tHY2RkV1NHVWYrUGtnZTdHRFdpVTB6a0dmOW5hMytuUG8xeWM5TGp1aWRGd2MxWXhadXBqYzFndVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkwOTczCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjc5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzkuMApYeTU5ZEp2VWhZTXhsaWR3bm41bThqOHE4WmRpNjNma2pKeUdzRWF1VzJYSnRCcG1xZmYxZnhLdWxyeDVSNmxkT1p5NjdDUGd3ZTFPL2FOTG83OVlEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.79.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHdIdzAyQ3J6SElDYWxXblM0bm1kaXJ1RkkrdElDS21UbkoramtlVThjNlVVV05mTjZaNHNwWFQwTkxlT0M1RFVmeGpBSnhNYjFxa1UveUdvbEJ2VkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMyNzY5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjgwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODAuMApaWlBhUXhqZ29mbk55Mk9Qd0FRSDk0THFycmY1cE4vaTBOenF5ZGNTRkdLK0NwN1N6ZzQ3Nk91MWVoVDFQTVdIaFVMbnB0VHgwMUxNT1Z5am9oZ3ZEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.80.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-27T17:02:59Z",
-  "version": "0.79.0"
+  "pub_date": "2026-12-28T04:42:44Z",
+  "version": "0.80.0"
 }
