@@ -1,11 +1,11 @@
 {
-  "notes": "Marcou uma travada na partida? Agora dá para rever no PC em 3D o que acontecia segundo a segundo. Todo começo de mês, a Central conta o seu mês com o que foi medido no seu PC. Em Conta, você pode ligar o Hub no seu status do Discord.",
+  "notes": "A aba Social chegou: visite o setup dos seus amigos, compare as peças e monte a sua página, com link para mandar. Nada aparece antes de você publicar. Experimente também os setups prontos da PLF.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdCtLR2Jzczd0SzY0aURIRUY2MEg3TDhNekxiV2pLVXlRNGQvOVBieUlYV1UzTW5UQi9ObTZoVzZnY2laZjBSQWFqNjlyd1lMaW5ocVd5SW9uc29jYUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIwNjY0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODguMAp4YXZ6Tk1nQU1sUlV0SkZxYkNaTWFqZklSVWU3anFkdHhjaU01cVpHQ2praWxQT3gwVW84RGs4RURuU3dEWElYOTFvdXBBYlZ0U2QvRVZmNzJybUJDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.88.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlTV3JrenZreGpyK3dlWHJOdytNcWQzblZIU1FRWGV3RnQxUEd5eDFEaVowWHd1cXRPRGk3TEkva0ZZZlBaQWx1aC9hamluRjlCMUVESTlZUkZxa0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIzMzExCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg4LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODguMQpCbElxK3ZoK2MyZnNxcmJJOTRXTGxRVlF3N1VuOCt5VUd2Z0l6L2xzOHVzaDB3ZXRQZXVpSmVUMnRWT1BOS29rd2I4NGtyc3RLVk1VL2NYU0J1V0VBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.88.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T05:04:36Z",
-  "version": "0.88.0"
+  "pub_date": "2026-12-29T05:48:52Z",
+  "version": "0.88.1"
 }
