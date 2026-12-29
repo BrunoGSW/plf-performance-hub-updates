@@ -1,11 +1,11 @@
 {
-  "notes": "Celular com tela limpa e botões do seu jeito: em Mais, Arrumar. Jogos, Internet mostra o ping até o servidor da PLF.",
+  "notes": "Config do GTA pronta para o seu PC: Jogos, Gráficos. Instale em um clique, salve o arquivo ou faça na mão, opção por opção.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlyblc0ZXFkUGRDbG54UWsvUjQ2VjJkZkVyZWdrNUMvSmRsZFZTd2NMRTZSYW51U1FncWhmZW5mOXN5ZU9Bei9sTFd4cEgwdTFCQkNqNkJCLytRclE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI0OTA5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODkuMAp1N25GWkJoUWlHVGlRN2Y0VWJLdktDNnNUd2VuMy9SZmpwMnpWYm1yUU8rNVBoVE0rcERoK2dJNHBWeU5wdkkwL09zL2RjK1pKd0lnMExwQW1vRG9DQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.89.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdJQWRQVy9EY3VDWVJKNjFaT0tSbmcvTEdaakROYVFLYncxVXFabTZvZHY1SG5reWl2OGloMDJEeHRpUHR4V2NwM1gzQTIxWjRWRUpnbG9vS2xrZ3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI2MDYwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTAuMApjdkJyYzlqS2xRb2hTeXNUSXJRbXNsYWFPa1VlWEVETzhJeUMvT0ZXZnV4akR6b0Y1OGNURFY1VENoVkY4RVM0QXg1OGd0Z3BzSlN5TEp6Z0FzYWhCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.90.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T06:15:10Z",
-  "version": "0.89.0"
+  "pub_date": "2026-12-29T06:34:21Z",
+  "version": "0.90.0"
 }
