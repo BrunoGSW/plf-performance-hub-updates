@@ -628,7 +628,7 @@ section { position: relative; }
 
 /* Rodapé. */
 .foot { position: relative; overflow: hidden; padding: clamp(60px, 9vh, 100px) var(--pad) 0; border-top: 1px solid var(--line-soft); }
-.foot-grid { display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr; gap: 34px clamp(20px, 4vw, 60px); }
+.foot-grid { display: grid; grid-template-columns: 1.5fr repeat(4, 1fr); gap: 34px clamp(18px, 3vw, 44px); }
 .foot-brand p { margin-top: 18px; max-width: 30ch; color: var(--text-2); }
 .foot-brand b { color: var(--white); }
 .foot .brand span { font-size: 1.7rem; }

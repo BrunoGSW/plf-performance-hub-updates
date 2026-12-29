@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mural de resultados · PLF Hub</title>
+<meta name="description" content="O FPS de antes e de depois, medido dentro do jogo no PC de cada jogador, publicado por quem mediu. Procure a sua placa ou o seu processador.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mural de resultados do PLF Hub">
+<meta property="og:description" content="Antes e depois medidos no jogo, publicados por quem mediu.">
+<meta property="og:image" content="https://hub.plfpvp.com.br/img/og.jpg">
+<meta property="og:url" content="https://hub.plfpvp.com.br/resultados">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#030303">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="resultados.css">
+</head>
+<body class="pg-mural">
+<header class="bar fr is-solid">
+  <a class="brand" href="/" aria-label="PLF Performance Hub, início"><img src="img/simbolo.svg" alt="" width="34" height="30"><span>PLF Hub</span></a>
+  <a class="btn btn-sm" href="/">Conhecer o Hub</a>
+</header>
+<main class="mu">
+  <div class="mu-topo">
+    <h1>O que mudou <em>no PC deles</em></h1>
+    <p class="mu-lead">Antes e depois medidos dentro do jogo, publicados por quem mediu. Aparece tudo: o que melhorou, o que ficou igual e o que piorou.</p>
+    <form data-form role="search"><input name="q" type="search" maxlength="40" autocomplete="off" spellcheck="false" placeholder="Sua placa ou processador" aria-label="Procurar por placa ou processador"></form>
+    <p class="mu-conta" data-conta role="status"></p>
+  </div>
+  <ul class="mu-lista" data-lista aria-label="Resultados"></ul>
+  <div class="mu-fim" data-fim></div>
+  <p class="mu-nota">Cada número foi medido pelo PLF Hub no computador de quem publicou, com os quadros que o jogo mostrou. O seu PC pode responder diferente. Quer aparecer aqui? No Hub, abra Histórico, Antes e depois.</p>
+</main>
+<script type="module" src="resultados.js"></script>
+</body>
+</html>

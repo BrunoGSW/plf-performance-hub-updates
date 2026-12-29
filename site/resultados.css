@@ -1,0 +1,32 @@
+.pg-mural .bar .btn { margin-left: auto; }
+.pg-mural button { border: 0; cursor: pointer; }
+.mu { max-width: 1280px; min-height: 100svh; margin: 0 auto; padding: 120px var(--pad) 90px; }
+.mu h1 { font-size: clamp(3rem, 9vw, 5.6rem); }
+.mu-lead { max-width: 56ch; margin-top: 18px; font-size: clamp(1.15rem, 2vw, 1.35rem); line-height: 1.45; color: var(--text-2); }
+.mu form { margin-top: 30px; }
+.mu input { width: min(460px, 100%); height: 56px; padding: 0 16px; border: 0; border-bottom: 2px solid var(--line); border-radius: 0; background: var(--graphite-2); color: var(--white); font: 600 19px/1 "Barlow", sans-serif; }
+.mu input::placeholder { color: var(--text-3); font-weight: 400; }
+.mu input:focus { outline: none; border-bottom-color: var(--red); }
+.mu-conta { min-height: 1.6em; margin-top: 16px; color: var(--text-2); }
+.mu-conta b { color: var(--white); font-weight: 600; }
+.mu-lista { margin: 26px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.mu-lista:empty { display: none; }
+.mu-lista li { display: grid; grid-template-columns: minmax(230px, 300px) minmax(0, 1fr) auto; gap: 8px 44px; align-items: center; padding: 24px 0; border-bottom: 1px solid var(--line-soft); }
+.mu-fps { display: flex; align-items: baseline; gap: 14px; font: 700 50px/1 var(--ui); color: var(--white); font-variant-numeric: tabular-nums; }
+.mu-fps span { color: var(--text-3); }
+.mu-fps i { width: 26px; height: 2px; background: var(--line); translate: 0 -14px; }
+.mu-lista li[data-v="melhor"] .mu-fps b { color: var(--green); }
+.mu-lista li[data-v="pior"] .mu-fps b { color: var(--yellow); }
+.mu-fps b { font-weight: 700; }
+.mu-baixo { margin-top: 8px; color: var(--text-3); font-size: 16px; }
+.mu-pc b { display: block; font: 700 25px/1.15 var(--ui); color: var(--white); }
+.mu-pc span { color: var(--text-2); }
+.mu-pc p { margin-top: 6px; color: var(--text-3); font-size: 16px; }
+.mu-tom { justify-self: end; text-align: right; color: var(--text-2); }
+.mu-tom a { display: block; color: var(--white); }
+.mu-tom small { display: block; color: var(--text-3); font-size: 15px; }
+@media (max-width: 760px) { .mu-lista li { grid-template-columns: 1fr; gap: 12px; } .mu-tom { justify-self: start; text-align: left; } }
+.mu-vazio { max-width: 52ch; padding: 40px 0 10px; font-size: 21px; line-height: 1.45; color: var(--white); }
+.mu-vazio span { display: block; margin-top: 8px; font-size: 18px; color: var(--text-2); }
+.mu-fim { margin-top: 26px; }
+.mu-nota { max-width: 68ch; margin-top: 44px; color: var(--text-3); font-size: 16px; }

@@ -35,13 +35,16 @@ function convite(c) {
       // Fechou a lista de aplicativos: nada a fazer.
     }
   };
+  // Quem já tem o Hub (0.95 ou mais novo) abre direto, com o código escrito.
+  const abrirNoHub = !celular && no("a", "cv-ja", "Já tenho o Hub");
+  if (abrirNoHub) abrirNoHub.href = `plfhub://amigo/${c.codigo}`;
   const passo = (titulo, linha) => no("li", "", "", [no("div", "", "", [no("b", "", titulo), no("span", "", linha)])]);
   return [
     no("section", "", "", [
       no("h1", "", c.nome ? `${c.nome} deu ${dias(c.dias)} de PRO para você` : `Você ganhou ${dias(c.dias)} de PRO`),
       no("p", "cv-lead", "O PLF Hub deixa o seu PC pronto para o FiveM. É grátis, e com este código você usa o PRO inteiro."),
       codigo,
-      no("div", "cv-faz", "", [celular ? mandar : baixar]),
+      no("div", "cv-faz", "", [celular ? mandar : baixar, abrirNoHub]),
     ]),
     no("section", "", "", [
       no("ol", "", "", [

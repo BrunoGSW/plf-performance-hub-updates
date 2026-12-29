@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Config oficial da cidade · PLF Hub</title>
+<meta name="description" content="O dono da cidade de FiveM escolhe a config uma vez. O jogador clica no link e o PLF Hub põe no PC dele, com o antes guardado.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A config oficial da cidade">
+<meta property="og:description" content="Um clique e o jogo fica do jeito que a cidade pede.">
+<meta property="og:image" content="https://hub.plfpvp.com.br/img/og.jpg">
+<meta property="og:url" content="https://hub.plfpvp.com.br/cidade">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#030303">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="cidade.css">
+</head>
+<body class="pg-cidade">
+<header class="bar fr is-solid">
+  <a class="brand" href="/" aria-label="PLF Performance Hub, início"><img src="img/simbolo.svg" alt="" width="34" height="30"><span>PLF Hub</span></a>
+  <a class="btn btn-sm" href="/">Conhecer o Hub</a>
+</header>
+<main class="cd" data-jogador hidden aria-live="polite"><p class="cd-espera" role="status">Procurando a cidade…</p></main>
+<main class="cd-dono" data-dono hidden>
+  <div class="cd-topo">
+    <h1>A config oficial <em>da sua cidade</em></h1>
+    <p class="cd-lead">Você escolhe uma vez. O seu jogador clica no link e o Hub põe no PC dele, com o antes guardado.</p>
+  </div>
+  <form data-form>
+    <label class="cd-campo">Código da sua cidade
+      <input name="codigo" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="cfx.re/join/abc123" maxlength="60">
+      <small data-achou role="status">É o que vem depois de cfx.re/join/.</small>
+    </label>
+    <fieldset class="cd-op"><legend>Como o jogo deve ficar</legend><div data-grupo="jeito"></div></fieldset>
+    <fieldset class="cd-op"><legend>Textura, no máximo</legend><div data-grupo="textura"></div><small>Se o chão ou os prédios somem na sua cidade, baixe aqui.</small></fieldset>
+    <fieldset class="cd-op" data-extras hidden><legend>Mais leve ainda</legend><div data-grupo="extras"></div></fieldset>
+    <fieldset class="cd-op"><legend>O PC que a cidade pede</legend>
+      <div class="cd-pede"><label>Memória RAM <select name="ram"></select></label><label>Placa de vídeo <select name="vram"></select></label></div>
+      <small>O jogador vê se o PC dele chega lá.</small></fieldset>
+    <label class="cd-campo">Um recado para o jogador
+      <input name="aviso" autocomplete="off" maxlength="120" placeholder="Opcional. Exemplo: use fone, a voz é por rádio">
+    </label>
+  </form>
+  <aside class="cd-sai">
+    <h2>Cole no server.cfg</h2>
+    <pre data-linhas tabindex="0"></pre>
+    <button type="button" class="btn" data-copiar>Copiar</button>
+    <p>Salve e reinicie a cidade. Para mudar depois, é só trocar a linha.</p>
+    <button type="button" class="btn btn-lg" data-conferir>Conferir a minha cidade</button>
+    <div data-resposta role="status"></div>
+  </aside>
+</main>
+<script type="module" src="cidade.js"></script>
+</body>
+</html>

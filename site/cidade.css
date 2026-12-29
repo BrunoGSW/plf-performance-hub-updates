@@ -1,0 +1,49 @@
+.pg-cidade .bar .btn { margin-left: auto; }
+.pg-cidade button { border: 0; cursor: pointer; }
+.cd { display: grid; align-content: center; gap: 24px; max-width: 1120px; min-height: 100svh; margin: 0 auto; padding: 120px var(--pad) 80px; }
+.cd h1 { font-size: clamp(3rem, 10vw, 6.6rem); overflow-wrap: anywhere; }
+.cd-lead { max-width: 52ch; font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.45; color: var(--text-2); }
+.cd-lead b { color: var(--white); font-weight: 600; }
+.cd-espera { color: var(--text-3); font-size: 19px; }
+.cd-tem { display: grid; gap: 0; max-width: 640px; margin: 6px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.cd-tem li { display: flex; justify-content: space-between; gap: 18px; padding: 13px 0; border-bottom: 1px solid var(--line-soft); font-size: 18px; }
+.cd-tem span { color: var(--text-2); }
+.cd-tem b { color: var(--white); font-weight: 600; text-align: right; }
+.cd-recado { max-width: 56ch; padding-left: 18px; border-left: 3px solid var(--red); font-size: 19px; color: var(--white); }
+.cd-faz { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.cd-nota { max-width: 60ch; color: var(--text-3); font-size: 16px; }
+.cd-nota b, .cd-nota a { color: var(--white); font-weight: 600; }
+.cd-txt { padding: 12px 4px; background: none; color: var(--text-2); font: inherit; text-decoration: underline; text-underline-offset: 4px; }
+.cd-txt:hover { color: var(--white); }
+
+.cd-dono { display: grid; gap: 40px; max-width: 1280px; margin: 0 auto; padding: 110px var(--pad) 90px; }
+.cd-dono[hidden], .cd[hidden] { display: none; }
+.cd-topo h1 { font-size: clamp(3rem, 9vw, 5.6rem); }
+.cd-topo .cd-lead { margin-top: 18px; }
+@media (min-width: 980px) { .cd-dono { grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: 44px 80px; align-items: start; padding-top: 140px; } .cd-topo { grid-column: 1 / -1; } .cd-sai { position: sticky; top: 116px; } }
+.cd-dono form { display: grid; gap: 34px; }
+.cd-campo, .cd-op legend { display: block; padding: 0; font: 700 22px/1.15 var(--ui); color: var(--white); }
+.cd-dono small { display: block; margin-top: 10px; font: 400 16px/1.45 "Barlow", sans-serif; color: var(--text-3); }
+.cd-dono small[data-tom="ok"] { color: var(--green); }
+.cd-dono small[data-tom="aviso"] { color: var(--yellow); }
+.cd-campo input { display: block; width: 100%; height: 56px; margin-top: 10px; padding: 0 16px; border: 0; border-bottom: 2px solid var(--line); border-radius: 0; background: var(--graphite-2); color: var(--white); font: 600 19px/1 "Barlow", sans-serif; }
+.cd-campo input::placeholder { color: var(--text-3); font-weight: 400; }
+.cd-campo input:focus { outline: none; border-bottom-color: var(--red); }
+.cd-op { margin: 0; padding: 0; border: 0; }
+.cd-op > div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.cd-op input { position: absolute; opacity: 0; }
+.cd-op label { cursor: pointer; }
+.cd-op label > span { display: block; padding: 12px 17px 13px; background: var(--graphite-2); color: var(--text-2); font-weight: 600; }
+.cd-op input:checked + span { background: var(--red-fill); color: #fff; }
+.cd-op input:focus-visible + span { outline: 2px solid var(--white); outline-offset: 2px; }
+.cd-pede { gap: 14px 24px !important; }
+.cd-pede label { display: grid; gap: 6px; color: var(--text-2); }
+.cd-pede select { min-width: 170px; height: 50px; padding: 0 14px; border: 0; border-bottom: 2px solid var(--line); border-radius: 0; background: var(--graphite-2); color: var(--white); font: 600 18px/1 "Barlow", sans-serif; }
+.cd-sai { display: grid; gap: 16px; justify-items: start; padding: 32px; background: var(--red-deep); clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)); }
+.cd-sai h2 { font: 700 32px/1.05 var(--ui); text-transform: none; }
+.cd-sai h2::after { content: none; }
+.cd-sai pre { width: 100%; margin: 0; padding: 18px; overflow-x: auto; background: #1a0204; color: var(--white); font: 500 15px/1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.cd-sai p { color: var(--text); }
+.cd-sai [data-resposta] { display: grid; gap: 12px; justify-items: start; width: 100%; }
+.cd-sai [data-resposta]:empty { display: none; }
+.cd-link { font: 600 1.25rem/1.25 "Barlow", sans-serif; color: var(--white); overflow-wrap: anywhere; }
