@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfil · PLF Hub</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#030303">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="u.css">
+<style>
+.bar .btn { margin-left: auto; }
+.pu { max-width: 860px; margin: 0 auto; padding: 84px var(--pad) 80px; }
+.pu .vit { margin: 0 calc(var(--pad) * -1); font-family: "Barlow", sans-serif; }
+@media (min-width: 900px) { .pu { padding-top: 110px; } .pu .vit { margin: 0; } }
+.pu h2 { margin: 44px 0 4px; font: 700 26px/1.1 var(--ui); letter-spacing: 0; text-transform: none; text-shadow: none; background: none; -webkit-text-fill-color: currentColor; color: var(--white); }
+.pu-pecas { margin: 0; }
+.pu-pecas > div { display: flex; justify-content: space-between; gap: 20px; padding: 13px 0; border-bottom: 1px solid var(--line-soft); font-size: 17px; }
+.pu-pecas dt { color: var(--text-3); }
+.pu-pecas dd { margin: 0; color: var(--white); font-weight: 600; text-align: right; overflow-wrap: anywhere; }
+.pu-fps { display: flex; gap: 40px; margin: 10px 0 0; }
+.pu-fps b { display: block; font: 700 52px/1 var(--ui); color: var(--white); }
+.pu-fps span, .pu-nota { color: var(--text-3); font-size: 15px; }
+.pu .vit-nome { font-family: "Barlow", sans-serif; font-weight: 700; letter-spacing: -.01em; text-transform: none; background: none; -webkit-text-fill-color: currentColor; color: inherit; }
+.pu .btn { width: 100%; border: 0; cursor: pointer; margin-top: 14px; justify-content: center; }
+.pu-fim { margin-top: 48px; color: var(--text-3); font-size: 15px; }
+.pu-fim button { padding: 10px 0; border: 0; background: none; color: var(--text-2); font: inherit; text-decoration: underline; cursor: pointer; }
+.pu-motivos { display: grid; gap: 8px; margin-top: 10px; }
+.pu-motivos button { padding: 12px 14px; text-align: left; text-decoration: none; background: var(--graphite-2); color: var(--white); }
+.pu-vazio { padding: 22vh 0; text-align: center; font-size: 19px; color: var(--text-2); }
+</style>
+</head>
+<body>
+<header class="bar fr is-solid">
+  <a class="brand" href="/" aria-label="PLF Performance Hub, início"><img src="img/simbolo.svg" alt="" width="34" height="30"><span>PLF Hub</span></a>
+  <a class="btn btn-sm" href="/">Baixar grátis</a>
+</header>
+<main class="pu" id="perfil"><p class="pu-vazio" role="status">Abrindo o perfil…</p></main>
+<script src="u.js" defer></script>
+</body>
+</html>

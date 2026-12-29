@@ -1,0 +1,43 @@
+/* Perfil do setup. O mesmo desenho na prévia do aplicativo e na página pública (site/u.css é cópia deste arquivo,
+   feita por tools/site_vitrine.sh). Tudo em unidades do próprio cartaz (cqw): muda de tamanho sem quebrar. */
+.vit { --cor: #ec1b23; --luz: #ec1b23; container-type: inline-size; position: relative; isolation: isolate; overflow: hidden; background: #050506; color: #f4eeea; }
+.vit-corpo { position: relative; display: grid; grid-template-columns: 1fr; min-height: 62cqw; padding: 5cqw; }
+.vit-fundo { position: absolute; inset: 0; z-index: -2; }
+.vit[data-fundo="halo"] .vit-fundo { background: radial-gradient(60cqw 46cqw at 74% 56%, color-mix(in srgb, var(--cor) 46%, transparent), transparent 72%); }
+.vit[data-fundo="grade"] .vit-fundo { background: linear-gradient(color-mix(in srgb, var(--cor) 26%, transparent) 1px, transparent 1px) 0 0 / 5cqw 5cqw, linear-gradient(90deg, color-mix(in srgb, var(--cor) 26%, transparent) 1px, transparent 1px) 0 0 / 5cqw 5cqw; mask-image: linear-gradient(115deg, transparent 20%, #000); }
+.vit[data-fundo="listras"] .vit-fundo { background: repeating-linear-gradient(118deg, color-mix(in srgb, var(--cor) 24%, transparent) 0 1.2cqw, transparent 1.2cqw 5cqw); mask-image: linear-gradient(100deg, transparent 30%, #000); }
+.vit-pc { position: absolute; z-index: -1; right: -7cqw; top: 50%; width: 66cqw; aspect-ratio: 1; margin: 0; transform: translateY(-50%); mix-blend-mode: screen; }
+.vit-pc img, .vit-pc i { position: absolute; inset: 0; width: 100%; height: 100%; }
+.vit-pc i { background: var(--luz); mask: var(--mascara) center / 100% 100% no-repeat; mix-blend-mode: screen; }
+.vit-quem { max-width: 56cqw; }
+.vit-nome { margin: 0; font-size: 10.5cqw; line-height: .92; font-weight: 700; letter-spacing: -.01em; text-wrap: balance; overflow-wrap: anywhere; text-shadow: 0 0 3cqw #050506; }
+.vit-nome.is-longo { font-size: 7.6cqw; }
+.vit-frase { margin: 2cqw 0 0; font-size: 2.5cqw; line-height: 1.35; color: #cfc8c6; text-shadow: 0 0 1.5cqw #050506; }
+.vit-selo { display: inline-block; margin-bottom: 2.4cqw; padding: .5cqw 1.3cqw; background: var(--cor); color: #050506; font-size: 1.9cqw; font-weight: 700; }
+.vit-duas { align-self: end; display: grid; gap: 1.6cqw; margin: 6cqw 0 0; max-width: 58cqw; }
+.vit-duas dt { font-size: 1.9cqw; color: #a8a2a3; }
+.vit-duas dd { margin: 0; font-size: 5cqw; line-height: 1.05; font-weight: 600; text-shadow: 0 0 2cqw #050506; }
+.vit-duas div { padding-left: 1.8cqw; border-left: .45cqw solid var(--cor); }
+
+/* Molduras */
+.vit::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.vit[data-moldura="cantos"]::after { --l: linear-gradient(var(--cor), var(--cor)); inset: 1.6cqw; background: var(--l) 0 0 / 5cqw 2px, var(--l) 0 0 / 2px 5cqw, var(--l) 100% 0 / 5cqw 2px, var(--l) 100% 0 / 2px 5cqw, var(--l) 0 100% / 5cqw 2px, var(--l) 0 100% / 2px 5cqw, var(--l) 100% 100% / 5cqw 2px, var(--l) 100% 100% / 2px 5cqw; background-repeat: no-repeat; }
+.vit[data-moldura="dupla"]::after { inset: 1.4cqw; border: 2px solid var(--cor); outline: 1px solid color-mix(in srgb, var(--cor) 45%, transparent); outline-offset: -1.6cqw; }
+.vit[data-moldura="corte"] { clip-path: polygon(6cqw 0, 100% 0, 100% calc(100% - 6cqw), calc(100% - 6cqw) 100%, 0 100%, 0 6cqw); }
+.vit[data-moldura="corte"]::after { background: linear-gradient(135deg, var(--cor) calc(4.25cqw + 2px), transparent 0) 0 0 / 50% 50% no-repeat, linear-gradient(-45deg, var(--cor) calc(4.25cqw + 2px), transparent 0) 100% 100% / 50% 50% no-repeat; box-shadow: inset 0 0 0 2px var(--cor); }
+.vit[data-moldura="brilho"]::after { box-shadow: inset 0 0 0 2px var(--cor), inset 0 0 7cqw color-mix(in srgb, var(--cor) 60%, transparent); }
+
+/* Em pé (celular): o PC vai para cima e o texto para baixo dele. */
+@container (max-width: 560px) {
+  .vit-corpo { min-height: 150cqw; padding: 7cqw; align-content: space-between; }
+  .vit-pc { right: -10cqw; top: 46%; width: 112cqw; }
+  .vit-quem, .vit-duas { max-width: none; }
+  .vit-nome { font-size: 17cqw; }
+  .vit-nome.is-longo { font-size: 12cqw; }
+  .vit-frase { font-size: 4.6cqw; }
+  .vit-selo { font-size: 3.4cqw; padding: .8cqw 2cqw; }
+  .vit-duas { gap: 3cqw; }
+  .vit-duas dt { font-size: 3.4cqw; }
+  .vit-duas dd { font-size: 8cqw; }
+  .vit-duas div { padding-left: 3cqw; border-left-width: .8cqw; }
+}
