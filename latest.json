@@ -1,11 +1,11 @@
 {
-  "notes": "A Central agora conta o que importa no momento: sua última partida, peça nova, driver que mudou. Aperte Ctrl K e escreva do seu jeito, como \"meu jogo tá travando\", e o Hub leva ao lugar. O PC 3D acende na cor do seu setup.",
+  "notes": "Quando o jogo abre, o Hub avisa em segundos se está tudo certo para jogar ou o que atrapalha agora. Quem entrou com o Discord ganha a carteira de membro, em Conta. No Histórico, compare o PC de hoje com o de outro dia e volte o que o Hub mudou com um clique.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDBwa2Y4UklPUE1WQWlOaEkvcUZWNmpBc3hKMTV6cEJpNE9yNW43QmQ0SktQNTlqcHFPTS9IbWVtQTJMSFAzVTFCV0ZpZTZaVVBFeExYQWZnQ0lkYmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA4Mzk1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODYuMAp1M0lqdVJNbDE1OWM1ZlJTRmZjcEt5bHZjVmR6ekRZRUJRZEcyWjdqQzJhSzlaTnhVUHZtOGdTc0ZIODd6dG1xRjdLRkwxelN6eUdSS21nNklZUG1CZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.86.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC93WDNYbmZOSDNHMnEzUEtNOVl5M2lCaHhZNEV1ZWU4QW4xZXdBUlFISnJUZm56Yk9FL2VTREpWby83TUUxNlFHaVUwOEdla2JVQ3pjeEg5elM4SlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEzNDcxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODcuMApTNlpUOW1ReEl4dDlGVXR0clVaRkhhaFNadWJoTzhKcEJPRDBPUnM2VXcvc1VvOExnZ0lmMjNwZ1A5bWNDYmM5a0M5Z0RCNzZnRStNbEVCVTc0REpEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.87.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T01:40:02Z",
-  "version": "0.86.0"
+  "pub_date": "2026-12-29T03:04:51Z",
+  "version": "0.87.0"
 }
