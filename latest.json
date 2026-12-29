@@ -1,11 +1,11 @@
 {
-  "notes": "Nova aba Pós-formatação, em Otimizar: um botão prepara o Windows novo, com volta. Um guia leva do driver ao FiveM e mostra só o que falta no seu PC. Cinco comandos do FiveM para colar no F8, com botão de copiar.",
+  "notes": "Chame um amigo e ganhe PRO, em Conta. Poste o seu resultado no story com um botão. No primeiro sábado do mês o PRO abre para todo mundo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdIb3lMdDFvclpCZVp5L2RuYmhaeDRza2dtWUJtai92dUdlL2ZXalFiMXBzdHdwS0g3Um9SZ3B1eENrblpPd2N0VjduTHZFd3RiY0RqQm1CSG9SZUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY1NTEyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTMuMAorc0VCdEFhaXlZeHh2Y3dyeEZpL3FvVUdOMXJiaHJZSUI3OUVESkdqNVdzL3ZOOGNPN1hkaHFkRW9vc0RNSzhyRERyMWp5QWYrZmYyYnR5d3Z6NnNDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.93.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZrbTM4cHJxaXpqYU0zQ01sMVAwLzJmejZlRzk5ekhyUEkvdHFxbXMrVHg2T20xc2YyZE1wSVkrcGJ2ek02YnlEeTlwS1Vmbmg1VDlDSVRyNFdKTndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgyMjA1CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTQuMApwSmt5a1llcjZZNkFkY3cvcnk1T1U1bERuZjZXbU9BSWJqWUNGL0R0SVVwSGVBRklUb3hObGxvNkIrRzg4aWhzcnZDVnFNTjJ6OERseVdIdWx1UTBEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.94.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T17:31:53Z",
-  "version": "0.93.0"
+  "pub_date": "2026-12-29T22:54:20Z",
+  "version": "0.94.0"
 }
