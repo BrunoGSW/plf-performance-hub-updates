@@ -1,11 +1,11 @@
 {
-  "notes": "O botão Otimizar agora diz se é a placa, o processador ou a memória que segura o seu FPS e ajusta por aí. Ele também confere oito pontos do PC: energia, placa certa, teto de FPS, memória, Resizable BAR, SSD e driver. E o Hub acha o FiveM instalado em qualquer disco.",
+  "notes": "O limite de 188 FPS do FiveM sai em um clique, ou com o comando do F8 pronto para copiar. Entrou no botão Otimizar, com volta, e em FiveM, Resolver um problema.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHk0ME9YNGFnNE8ycEJ2b1d5amRiNEZOeGVqak9yRnRiTnQ1VG5sTUZBcWlFVk9IRUxheThtYnNzUm9NOElwZzlWdDIyczhEaHYxaElVaWpiQVVlR3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU4MTk2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTIuMApmNDVtQnJkRm5sRUZ2WmllUGtNRitVRGtuOG9BelJ6N2VVcjl0cjBuczV5VGVIOXBCUzFNcUF2b3lnUUZGM0RwK0FFNkNLOGxIN2VzdnlOMmpITkJEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.92.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHozSXNWeUhyam9lL1NWeE5OT3dyT2o0bDArWDhhVDhaNTRJQ1NYNmlZc3d1akFwWjRkUjM1QmZPSEtKZjVDNG0wMG5ielNWVkVZbldvOHFPUTZVc0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY0MTgwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTIuMQowb3pJRXQ5SlQ5UUpSS0VoU0xqQUQ3MlRQRkpRU0ZkeS81QXlWOWdqUVcxZE11VE5hUUNOZzY3VGNuTTVaNkVKYXc1ellhTGRiN2ZVSEttOGdraG5CUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.92.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T15:30:09Z",
-  "version": "0.92.0"
+  "pub_date": "2026-12-29T17:09:52Z",
+  "version": "0.92.1"
 }
