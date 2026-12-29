@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seu PC roda FiveM? Veja a melhor config do GTA · PLF Hub</title>
+<meta name="description" content="Escolha a placa de vídeo e o processador e veja na hora se o PC roda FiveM e qual é a melhor config do GTA V para ele. Sem instalar nada.">
+<link rel="canonical" href="https://hub.plfpvp.com.br/roda">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seu PC roda FiveM?">
+<meta property="og:description" content="Escolha a placa e o processador e veja a melhor config do GTA para o seu PC.">
+<meta property="og:image" content="https://hub.plfpvp.com.br/img/og.jpg">
+<meta property="og:url" content="https://hub.plfpvp.com.br/roda">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#030303">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="roda.css">
+</head>
+<body class="pg-roda">
+<a class="skip" href="#resultado">Pular para o resultado</a>
+<header class="bar fr is-solid">
+  <a class="brand" href="/" aria-label="PLF Performance Hub, início"><img src="img/simbolo.svg" alt="" width="34" height="30"><span>PLF Hub</span></a>
+  <a class="btn btn-sm" href="/">Conhecer o Hub</a>
+</header>
+<main class="rd">
+  <form class="rd-pc" data-pc autocomplete="off">
+    <h1>Seu PC roda <em>FiveM?</em></h1>
+    <p class="rd-lead">Escolha as peças. A config do GTA para o seu PC aparece na hora.</p>
+    <div class="rd-campo" data-campo="placa">
+      <label for="rd-placa">Placa de vídeo</label>
+      <input id="rd-placa" type="text" role="combobox" aria-expanded="false" aria-controls="rd-placa-lista" aria-autocomplete="list" placeholder="Ex.: RTX 4060" spellcheck="false" enterkeyhint="done">
+      <ul id="rd-placa-lista" role="listbox" aria-label="Placas de vídeo" hidden></ul>
+    </div>
+    <div class="rd-campo" data-campo="processador">
+      <label for="rd-processador">Processador</label>
+      <input id="rd-processador" type="text" role="combobox" aria-expanded="false" aria-controls="rd-processador-lista" aria-autocomplete="list" placeholder="Ex.: Ryzen 5 5600" spellcheck="false" enterkeyhint="done">
+      <ul id="rd-processador-lista" role="listbox" aria-label="Processadores" hidden></ul>
+    </div>
+    <fieldset class="rd-ram">
+      <legend>Memória RAM</legend>
+      <div><label><input type="radio" name="ram" value="4"><span>4 GB</span></label><label><input type="radio" name="ram" value="8"><span>8 GB</span></label><label><input type="radio" name="ram" value="16" checked><span>16 GB</span></label><label><input type="radio" name="ram" value="32"><span>32 GB ou mais</span></label></div>
+    </fieldset>
+    <p class="rd-nota">Não sabe quais são? No Windows, aperte Ctrl, Shift e Esc e abra Desempenho.</p>
+  </form>
+  <section class="rd-sai" id="resultado" data-sai aria-live="polite">
+    <p class="rd-espera">Escolha a placa e o processador para ver a config.</p>
+  </section>
+  <aside class="rd-hub" data-hub hidden>
+    <h2>O Hub instala isso em um clique</h2>
+    <p>Ele lê o seu PC, mostra o que muda e grava no FiveM e no GTA V, com volta para o que era.</p>
+    <a class="btn" data-baixar href="/">Conhecer o Hub</a>
+    <small>Ver a lista é grátis. Instalar em um clique é do PRO.</small>
+  </aside>
+</main>
+<script src="pecas.js" defer></script>
+<script src="roda.js" defer></script>
+</body>
+</html>

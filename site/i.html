@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Você ganhou PRO no PLF Hub</title>
+<meta name="description" content="Um amigo chamou você para o PLF Hub. Com o código dele, o PRO grátis dura mais.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Você ganhou PRO no PLF Hub">
+<meta property="og:description" content="Deixa o PC pronto para o FiveM. Com este código, o PRO grátis dura mais.">
+<meta property="og:image" content="https://hub.plfpvp.com.br/img/og.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#030303">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<style>
+.bar .btn { margin-left: auto; }
+.cv { display: grid; gap: 56px; max-width: 1080px; margin: 0 auto; padding: 96px var(--pad) 72px; }
+@media (min-width: 900px) { .cv { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: 80px; min-height: calc(100vh - 70px); padding-top: 110px; } }
+.cv h1 { margin: 0; font: 700 clamp(44px, 8.4vw, 84px)/.98 var(--ui); letter-spacing: -.01em; text-transform: none; text-shadow: none; background: none; -webkit-text-fill-color: currentColor; color: var(--white); text-wrap: balance; }
+.cv-lead { margin: 20px 0 0; max-width: 34ch; font-size: 19px; line-height: 1.5; color: var(--text-2); }
+.cv-cod { display: grid; justify-items: start; gap: 10px; width: 100%; margin: 34px 0 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.cv-cod b { font: 700 clamp(48px, 11vw, 88px)/1 var(--ui); letter-spacing: .02em; color: var(--white); overflow-wrap: anywhere; }
+.cv-cod:hover b, .cv-cod:focus-visible b { text-decoration: underline; text-decoration-color: #ec1b23; text-decoration-thickness: 4px; text-underline-offset: 10px; }
+.cv-cod span { color: var(--text-3); font-size: 16px; }
+.cv-faz { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.cv-faz .btn { border: 0; cursor: pointer; }
+.cv ol { display: grid; gap: 26px; margin: 0; padding: 0; list-style: none; counter-reset: p; }
+.cv li { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: baseline; counter-increment: p; }
+.cv li::before { content: counter(p); font: 700 34px/1 var(--ui); color: #ec1b23; }
+.cv li b { display: block; font-size: 20px; color: var(--white); }
+.cv li span { color: var(--text-2); font-size: 17px; line-height: 1.5; }
+.cv-nota { margin: 34px 0 0; color: var(--text-3); font-size: 15px; line-height: 1.5; }
+.cv-vazio { grid-column: 1 / -1; padding: 16vh 0; text-align: center; font-size: 19px; color: var(--text-2); }
+</style>
+</head>
+<body>
+<header class="bar fr is-solid">
+  <a class="brand" href="/" aria-label="PLF Performance Hub, início"><img src="img/simbolo.svg" alt="" width="34" height="30"><span>PLF Hub</span></a>
+  <a class="btn btn-sm" href="/">Conhecer o Hub</a>
+</header>
+<main class="cv" id="convite"><p class="cv-vazio" role="status">Abrindo o convite…</p></main>
+<script src="i.js" defer></script>
+</body>
+</html>
