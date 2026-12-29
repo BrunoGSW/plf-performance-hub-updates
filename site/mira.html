@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bate a minha mira · PLF Hub</title>
+<meta name="description" content="30 segundos, os mesmos alvos para os dois. Corra contra a mira do seu amigo no navegador e mande a revanche.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bate a minha mira?">
+<meta property="og:description" content="30 segundos, os mesmos alvos para os dois. Abre no navegador.">
+<meta property="og:image" content="https://hub.plfpvp.com.br/img/og.jpg">
+<meta property="og:url" content="https://hub.plfpvp.com.br/mira">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#030303">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="mira.css">
+</head>
+<body class="pg-mira">
+<header class="bar fr is-solid">
+  <a class="brand" href="/" aria-label="PLF Performance Hub, início"><img src="img/simbolo.svg" alt="" width="34" height="30"><span>PLF Hub</span></a>
+  <a class="btn btn-sm" href="/">Conhecer o Hub</a>
+</header>
+<main class="mi" data-tela aria-live="polite"><p class="mi-espera" role="status">Abrindo…</p></main>
+<div class="mi-pista" data-pista hidden>
+  <canvas data-canvas aria-label="Corrida: acerte os alvos vermelhos"></canvas>
+  <div class="mi-placar" aria-hidden="true"><p><b data-eu>0</b><span>você</span></p><p class="mi-tempo"><b data-tempo>30,0</b><span data-gap></span></p><p><b data-ele></b><span data-quem></span></p></div>
+  <button type="button" class="mi-sair" data-sair>Sair</button>
+</div>
+<script type="module" src="mira.js"></script>
+</body>
+</html>
