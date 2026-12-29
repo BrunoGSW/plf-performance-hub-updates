@@ -1,11 +1,11 @@
 {
-  "notes": "O Hub se atualiza sozinho ao abrir. Resumo no fim da partida, com o que travou. PRO grátis por 1 dia e suporte em um clique.",
+  "notes": "Três setups prontos da PLF: mira, sensibilidade e gráficos. Três ritmos para correr no treino de mira.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDE1eHNubDZIdXVEQUlrL1c0cHNSenFnOGJvSm1wNGtIWitmalAxQStSU2VsRlNHdnRRdFhZUUhkNGwvSnlVTGtXUk9kbHdCdjVlZGMxQ1FXQnRjWmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAxODIzCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODQuMAoyU1hwWEF5c2YvRS9WLzRtWEVSWXdZbUpSQ2N1bWtBb2NwV09lM1FaTnR3REVVZTBUb3hDbDJKemdUNkhiTjJJeGVyVFZNQUx2RGVTeVo0MktDZlBCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.84.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlCSmlUM0wwSmZHQVhHdEtVZmVBcU5XTDFaVlFkSVQwaXgwamNXNC9LVXp3ZHZRSGNxRlFMQVZWbGl4aGF6Q055eHYxSzRrbC92VU5ZbXRrTjd3Y3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA1MTY3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODUuMAplelJyeEE3dmd2ZE5IbXdxR3B1ZmZoSEFteDBXVUhOTHIxQ3BEUWtnZDJTaFN3dXlGY3hyeGNkcGdlUWNCMDVVVURqY0ZJcVQ5cmR2a0RtY2NLQmtDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.85.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-28T23:54:00Z",
-  "version": "0.84.0"
+  "pub_date": "2026-12-29T00:54:34Z",
+  "version": "0.85.0"
 }
