@@ -1,11 +1,11 @@
 {
-  "notes": "Celular como painel ao lado do monitor. PC novo em 1 minuto: seu setup guardado na conta. A cor do setup também no teclado.",
+  "notes": "O botão Otimizar agora diz se é a placa, o processador ou a memória que segura o seu FPS e ajusta por aí. Ele também confere oito pontos do PC: energia, placa certa, teto de FPS, memória, Resizable BAR, SSD e driver. E o Hub acha o FiveM instalado em qualquer disco.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHc5MDVJLzM1dG9KWEZjcHgwdHhaYjNqY3NsdUpGQTFxZ0VCNXN2RVV3L0o4WnEwNzZCQnR2Y01Ic1Y1NDVtSGhBcFU4a0tlSjRXMEt4dEFiZ2xHdHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3NDUxCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTEuMApXcmFBaFlLVCs0Y3RzTndiOTkxYk55eUwyb09UKzlVM290L085NFExY1VETHp0SnAvMW80eWVXemxwdm0vUlJZRDFSMkZXU0t6M0NaM1JsL0VPVTJBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.91.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHk0ME9YNGFnNE8ycEJ2b1d5amRiNEZOeGVqak9yRnRiTnQ1VG5sTUZBcWlFVk9IRUxheThtYnNzUm9NOElwZzlWdDIyczhEaHYxaElVaWpiQVVlR3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU4MTk2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTIuMApmNDVtQnJkRm5sRUZ2WmllUGtNRitVRGtuOG9BelJ6N2VVcjl0cjBuczV5VGVIOXBCUzFNcUF2b3lnUUZGM0RwK0FFNkNLOGxIN2VzdnlOMmpITkJEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.92.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T12:31:00Z",
-  "version": "0.91.0"
+  "pub_date": "2026-12-29T15:30:09Z",
+  "version": "0.92.0"
 }
