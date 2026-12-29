@@ -1,11 +1,11 @@
 {
-  "notes": "O limite de 188 FPS do FiveM sai em um clique, ou com o comando do F8 pronto para copiar. Entrou no botão Otimizar, com volta, e em FiveM, Resolver um problema.",
+  "notes": "Nova aba Pós-formatação, em Otimizar: um botão prepara o Windows novo, com volta. Um guia leva do driver ao FiveM e mostra só o que falta no seu PC. Cinco comandos do FiveM para colar no F8, com botão de copiar.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHozSXNWeUhyam9lL1NWeE5OT3dyT2o0bDArWDhhVDhaNTRJQ1NYNmlZc3d1akFwWjRkUjM1QmZPSEtKZjVDNG0wMG5ielNWVkVZbldvOHFPUTZVc0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY0MTgwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTIuMQowb3pJRXQ5SlQ5UUpSS0VoU0xqQUQ3MlRQRkpRU0ZkeS81QXlWOWdqUVcxZE11VE5hUUNOZzY3VGNuTTVaNkVKYXc1ellhTGRiN2ZVSEttOGdraG5CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.92.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDdIb3lMdDFvclpCZVp5L2RuYmhaeDRza2dtWUJtai92dUdlL2ZXalFiMXBzdHdwS0g3Um9SZ3B1eENrblpPd2N0VjduTHZFd3RiY0RqQm1CSG9SZUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY1NTEyCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjkzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTMuMAorc0VCdEFhaXlZeHh2Y3dyeEZpL3FvVUdOMXJiaHJZSUI3OUVESkdqNVdzL3ZOOGNPN1hkaHFkRW9vc0RNSzhyRERyMWp5QWYrZmYyYnR5d3Z6NnNDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.93.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T17:09:52Z",
-  "version": "0.92.1"
+  "pub_date": "2026-12-29T17:31:53Z",
+  "version": "0.93.0"
 }
