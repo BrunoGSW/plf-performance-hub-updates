@@ -1,11 +1,11 @@
 {
-  "notes": "Três setups prontos da PLF: mira, sensibilidade e gráficos. Três ritmos para correr no treino de mira.",
+  "notes": "Corrigido: o Hub travava ao abrir e telas como Setup e a análise não carregavam. O Hub não para mais nenhum serviço nem apaga registro que a telagem do FiveM confere. Se uma versão antiga parou algum, a Central mostra o botão Ligar de volta.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHlCSmlUM0wwSmZHQVhHdEtVZmVBcU5XTDFaVlFkSVQwaXgwamNXNC9LVXp3ZHZRSGNxRlFMQVZWbGl4aGF6Q055eHYxSzRrbC92VU5ZbXRrTjd3Y3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA1MTY3CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODUuMAplelJyeEE3dmd2ZE5IbXdxR3B1ZmZoSEFteDBXVUhOTHIxQ3BEUWtnZDJTaFN3dXlGY3hyeGNkcGdlUWNCMDVVVURqY0ZJcVQ5cmR2a0RtY2NLQmtDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.85.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdHl6eXB0OTcrRVRjTmlkeFFXa2JVMEFtRGxNVGNpOG4vQmhydFRnWDZ1d2dFYVI4Z1Y2M1UyYnFrSU15Y0toK2EzeCsrc3c2c3N2WGs5ell6Sk5yd2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE1ODY0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjg3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODcuMQp2VGdYMEt4dUlKQ2VCVU0wU3F2TWhFcFpGcHhPY2RMTnpVZkRQSlBoMWRvM1RGZnBhcW5TR3BwSjhPWmZDeGZ4MVoyZ1RyYjBqWE5zLytNVm1nWlJBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.87.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T00:54:34Z",
-  "version": "0.85.0"
+  "pub_date": "2026-12-29T03:44:34Z",
+  "version": "0.87.1"
 }
