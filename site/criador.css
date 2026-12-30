@@ -44,4 +44,5 @@
 
 .kc-codigo { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 26px 48px; padding: clamp(28px, 5vw, 56px); background: var(--red-deep); clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)); }
 .kc-codigo > div { flex: 1 1 420px; }
+.kc-codigo img { display: block; width: 100%; max-width: 760px; height: auto; margin-top: 26px; }
 .kc-codigo p { max-width: 54ch; margin-top: 16px; font-size: 1.12em; color: var(--white); }
