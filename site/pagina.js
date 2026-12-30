@@ -1,6 +1,6 @@
 // Peças comuns das páginas que abrem um código do Hub. Tudo o que vem de outra pessoa entra como texto.
 export const FUNCOES = "https://heptlvsdaevhlwrmushk.supabase.co/functions/v1";
-export const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub-setup.exe";
+export const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.96.0_x64-setup.exe";
 
 export function no(tag, classe, texto, filhos = []) {
   const n = document.createElement(tag);

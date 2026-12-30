@@ -23,6 +23,13 @@ const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
+/** "0.96.0" é mais nova que "0.95.2"? */
+const newer = (a, b) => {
+  const [x, y] = [a, b].map((v) => String(v).split(".").map(Number));
+  for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0);
+  return false;
+};
+
 async function pointToLatest() {
   try {
     const response = await fetch(LATEST, { cache: "no-store" });
@@ -30,10 +37,13 @@ async function pointToLatest() {
     const latest = await response.json();
     const url = latest?.platforms?.["windows-x86_64"]?.url;
     if (typeof url !== "string" || !url.startsWith("https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/")) return;
+    // O GitHub guarda o latest.json por até 5 minutos: se ele for mais velho que a página, vale o que a página já traz.
+    const here = $("[data-version]")?.textContent.trim() ?? "";
+    if (typeof latest.version !== "string" || (here && !newer(latest.version, here))) return;
     for (const link of $$("[data-download]")) link.href = url;
-    if (typeof latest.version === "string") for (const el of $$("[data-version]")) el.textContent = latest.version;
+    for (const el of $$("[data-version]")) el.textContent = latest.version;
   } catch {
-    // Sem rede: vale o link fixo da página, que sempre aponta para o instalador mais novo.
+    // Sem rede: vale o link da página, que já leva o número da versão.
   }
 }
 
