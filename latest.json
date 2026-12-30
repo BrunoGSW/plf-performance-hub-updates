@@ -1,11 +1,11 @@
 {
-  "notes": "Me ajuda aqui e PC contra PC.",
+  "notes": "Setup da semana: a foto real mais votada no Discord aparece no Social.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZ3ZktSUXRrS09NaUprc2x4RTltQ1ptajVpQnhFdVJWU3pmb3pmRForQnI1dnV4MFJLakFPMFF4c3FxR0J2UlF3aFFBU2U4M05pQXlwNW9IVDE1R3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkxODAwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTYuMApVODEvblU2U1lrSEMzbExBZDVSRVlzS3dzTHdOL3JMaXc3cWJDdndzdG1BU0dNVXJjcXB1cjQyS2xNamJOZTNseEM2QlBvUFhFcmYvaW4zbTZKSkVCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.96.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdC9SSU9sNWliZzJUbWw5L3FWSFZ3enpOSCtESEx6R1JTbzhCM1JQWXRxNU9PeXh5STFFTWtmbFgvdTMwTktqTUQrR2ErZjJmaDF0aGx0RU45SE1EcFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkzMDg5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTcuMAp2QWxYOWZTYnlFcTBHUWpMZ0tQcGRkS0F5cWQ3a0tkTEhSelFDWnlaRGg5eHg4MVVmTUdTUTkveVVqOVYyN3puSFBMRFhaK25rSExaSytGS2ZsYW9DZz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.97.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-30T00:50:23Z",
-  "version": "0.96.0"
+  "pub_date": "2026-12-30T01:11:45Z",
+  "version": "0.97.0"
 }
