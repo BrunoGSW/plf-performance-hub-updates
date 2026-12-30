@@ -1,0 +1,47 @@
+.pg-criador .bar .btn { margin-left: auto; }
+.kc { display: grid; gap: clamp(72px, 10vw, 130px); max-width: 1280px; margin: 0 auto; padding: 130px var(--pad) 110px; }
+.kc > section { min-width: 0; }
+.kc h1 { font-size: clamp(3.2rem, 11vw, 7.6rem); }
+.kc h2 { font-size: clamp(2.4rem, 5.4vw, 4.2rem); }
+.kc-topo p { max-width: 44ch; margin-top: 20px; font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.45; color: var(--text-2); }
+
+.kc-videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: calc(clamp(72px, 10vw, 130px) * -0.5); }
+.kc-videos figure { display: grid; gap: 16px; margin: 0; align-content: start; }
+.kc-videos video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: var(--graphite); }
+.kc-videos figcaption { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: center; }
+.kc-videos b { font: 700 1.5rem/1.1 var(--ui); color: var(--white); }
+.kc-videos span { grid-row: 2; color: var(--text-3); font-size: 16px; }
+.kc-videos .btn { grid-column: 2; grid-row: 1 / 3; }
+@media (max-width: 1040px) { .kc-videos figcaption { grid-template-columns: 1fr; gap: 4px; } .kc-videos .btn { grid-column: 1; grid-row: 3; justify-self: start; margin-top: 10px; } }
+@media (max-width: 720px) {
+  .kc-videos { grid-template-columns: repeat(3, 72vw); gap: 16px; margin-inline: calc(var(--pad) * -1); padding-inline: var(--pad); scroll-padding-inline: var(--pad); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .kc-videos figure { scroll-snap-align: start; }
+}
+
+.kc-dois { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }
+.kc-logos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 14px; margin-top: 30px; }
+.kc-logos a { position: relative; display: grid; place-items: center; min-height: 280px; padding: 34px 26px 58px; background: var(--graphite-2); }
+.kc-logos a:last-child { background: var(--red-deep); }
+.kc-logos img { width: auto; max-width: 100%; height: auto; max-height: 160px; }
+.kc-logos span { position: absolute; left: 20px; bottom: 16px; font-size: 16px; color: var(--text); }
+.kc-telas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.kc-telas img { display: block; width: 100%; height: auto; }
+.kc-logos a, .kc-telas a { transition: filter 160ms ease; }
+.kc-logos a:hover, .kc-telas a:hover { filter: brightness(1.18); }
+.kc-nota { max-width: 68ch; margin-top: 18px; color: var(--text-3); font-size: 16px; }
+@media (max-width: 720px) { .kc-logos, .kc-telas { grid-template-columns: minmax(0, 1fr); } .kc-logos a { min-height: 210px; } .kc-logos img { max-height: 110px; } }
+
+.kc-textos { margin: 26px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.kc-textos li { display: grid; grid-template-columns: 220px minmax(0, 1fr) 132px; gap: 8px 32px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line-soft); }
+.kc-textos b { font: 700 1.35rem/1.15 var(--ui); color: var(--white); }
+.kc-textos p { max-width: 62ch; color: var(--text); overflow-wrap: anywhere; }
+@media (max-width: 860px) { .kc-textos li { grid-template-columns: minmax(0, 1fr); } .kc-textos .mini { justify-self: start; margin-top: 6px; } }
+
+.kc-regras ul { columns: 2; column-gap: 64px; margin: 28px 0 0; padding: 0; list-style: none; }
+.kc-regras li { break-inside: avoid; max-width: 52ch; padding-bottom: 24px; color: var(--text-2); }
+.kc-regras b { display: block; margin-bottom: 2px; font-weight: 600; font-size: 1.14em; color: var(--white); }
+@media (max-width: 860px) { .kc-regras ul { columns: 1; } }
+
+.kc-codigo { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 26px 48px; padding: clamp(28px, 5vw, 56px); background: var(--red-deep); clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)); }
+.kc-codigo > div { flex: 1 1 420px; }
+.kc-codigo p { max-width: 54ch; margin-top: 16px; font-size: 1.12em; color: var(--white); }
