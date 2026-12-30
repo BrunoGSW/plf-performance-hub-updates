@@ -1,11 +1,11 @@
 {
-  "notes": "A config oficial da sua cidade em um clique, em Jogos, FiveM. Mostre o seu antes e depois no mural do site. Desafie um amigo na mira com um link.",
+  "notes": "PRO de presente, com cartão e link. E o Kit do criador no site.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDBBenlSdVFYRXZVeFRHKzNZRUR6NUVPQzV0RlRhL2NxUWVmZkpEQnZyL3VDcGE2L3VRVFI3N1plQzUzQXJoNHd6QkxCQ2krekdtckowczNFT0VaaGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg2NzE0CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTUuMAo5d2hCTGtsclpXODMvL0tVVEZQREJHM1E3eTgrZ0RndzdKMGdOZlZtTURLVVNxcXZqdlBDKzlFelBkT0xmZytrUGp5d20yN21wWGk0LzZ6NHpKQlJEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.95.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDhLeDUvYzFvV2lqMGlSU0NzcU4rTFRhMGt3VVNEWkNrU0Vpdk4zZDJMcjRjL2c0T1c5a21rWHB3b1MwQXVlbVBUdjR5Z1B6V3dpV1Fzc0NsbnhlRVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg4NjI2CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk1LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTUuMQpIc2wvNlRMZXJFRy9zaFE4MVErbmZQajlqUVhkK1VGa3JZUy9uaVo3RFZzQkdmQnI5NXNWdzJXSkhzN3NUZ0tJUkwzQjhxcU56QU5JZkVhRnJ2NVBBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.95.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-29T23:32:38Z",
-  "version": "0.95.0"
+  "pub_date": "2026-12-30T00:02:42Z",
+  "version": "0.95.1"
 }
