@@ -3,7 +3,7 @@
 import { decodeGhost, encodeGhost, pacer, PACES, scoreLine, startRace, weekSeed } from "./mira-motor.js";
 
 const API = "https://heptlvsdaevhlwrmushk.supabase.co/functions/v1/desafio/";
-const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.96.0_x64-setup.exe";
+const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.97.0_x64-setup.exe";
 const $ = (s) => document.querySelector(s);
 const no = (tag, classe, texto, filhos = []) => {
   const n = document.createElement(tag);
