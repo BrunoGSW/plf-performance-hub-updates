@@ -1,11 +1,11 @@
 {
-  "notes": "Widget para live: FPS, peças e o seu código no OBS.",
+  "notes": "Me ajuda aqui e PC contra PC.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDFxdkJaR0FXMkFuZkRhTllmbDJwM2QzRzRUOHhMSk50bVMzSi8xMi9PbmNDTVh3aDBlRUpCam9XZkFjSEJPa2RZcWxXNC9qTzRic1htZmVuOGVmSmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkwMzg4CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk1LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTUuMgp3Unh4RnY4MGdvN3JXK1FDNGl2NDgyZ1lqYWJabUg0RytEYnZTRW1WNjlHOXlnQnB4ZG56T0JhM3g2dXJ2QkdpeVpWSGczR3ZrT28yNjZidmhzRVZCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.95.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZ3ZktSUXRrS09NaUprc2x4RTltQ1ptajVpQnhFdVJWU3pmb3pmRForQnI1dnV4MFJLakFPMFF4c3FxR0J2UlF3aFFBU2U4M05pQXlwNW9IVDE1R3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkxODAwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTYuMApVODEvblU2U1lrSEMzbExBZDVSRVlzS3dzTHdOL3JMaXc3cWJDdndzdG1BU0dNVXJjcXB1cjQyS2xNamJOZTNseEM2QlBvUFhFcmYvaW4zbTZKSkVCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.96.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-30T00:27:37Z",
-  "version": "0.95.2"
+  "pub_date": "2026-12-30T00:50:23Z",
+  "version": "0.96.0"
 }
