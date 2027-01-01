@@ -1,7 +1,7 @@
 // Convite: hub.plfpvp.com.br/i?CODIGO. Confere o código no servidor e mostra quantos dias de PRO ele dá.
 // Do amigo comum não aparece nome nenhum. O nome do streamer foi escrito pela equipe e entra como texto.
 const API = "https://heptlvsdaevhlwrmushk.supabase.co/functions/v1/convite/ver";
-const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.99.0_x64-setup.exe";
+const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.99.1_x64-setup.exe";
 
 function no(tag, classe, texto, filhos = []) {
   const n = document.createElement(tag);

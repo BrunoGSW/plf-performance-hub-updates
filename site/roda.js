@@ -1,6 +1,6 @@
 // "Seu PC roda?": a pessoa escolhe as peças e vê a mesma lista que o Hub monta. As regras não estão aqui: vêm prontas do
 // núcleo do aplicativo, em roda.json (cargo test -p plf-core site_table). Nada do que ela escolhe sai do navegador.
-const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.99.0_x64-setup.exe";
+const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.99.1_x64-setup.exe";
 const $ = (s, em = document) => em.querySelector(s);
 const no = (tag, classe, texto, filhos = []) => {
   const n = document.createElement(tag);
