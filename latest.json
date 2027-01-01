@@ -1,11 +1,11 @@
 {
-  "notes": "Primeira partida com resultado e FiveM novo",
+  "notes": "Clipe da jogada com vídeo em pé",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDZwbFEra2tRV3oyZWp2WVBxUk12VGtta0NlQ2lkRVZvNldXYStHcDF5Uzk2U3pPZk5LRDdJQTFpRkx6RVJwWkU2encwaGwwV0o2OHVtZVcxNVZabUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI4OTMwCWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTkuMAphM29IakM5RlAwUjhvQTZMRDdWUE9NQStXNllXNjZjb255Z1lySnNzV2czZEYwZkF0RWFod1NUTUtLK2swVmVPYVhUbWRibjNoUUVxN3pEbE93d3NCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.99.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWWRuMmcvSVJHdDRSS25ScFVXN2VhM0QzTW1TVi83WWNBWDBjc0xHSEhMWE50d3VwNWRiMnFtaUVLNzVwSGFLMlJFZkYyYlI0S05LV3hMUDZZRHJuOExFUk9YRGY2RGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODMxNDY5CWZpbGU6UExGIFBlcmZvcm1hbmNlIEh1Yl8wLjk5LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTkuMQpmUVh6Yk1oZlVtRklBMEp0NFlNdk84Z2xFeUZ2Smdld2FkdG82NjVXN0JMa1AvWG5PSVI4Zmh3a0tOWThNTCtMOGRWNDc5UTdQNFF3bzRPRlN3RkdCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.99.1_x64-setup.exe"
     }
   },
-  "pub_date": "2027-01-01T18:42:19Z",
-  "version": "0.99.0"
+  "pub_date": "2027-01-01T19:25:06Z",
+  "version": "0.99.1"
 }
