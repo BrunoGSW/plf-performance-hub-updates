@@ -1,7 +1,7 @@
 // PRO de presente: hub.plfpvp.com.br/presente?CODIGO. Mostra o que quem deu escreveu, e leva para o Hub. Abrir esta página
 // não gasta o presente: ele só entra na conta de quem abrir dentro do Hub. Tudo o que vem de fora entra como texto.
 const API = "https://heptlvsdaevhlwrmushk.supabase.co/functions/v1/presente/ver?c=";
-const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.98.0_x64-setup.exe";
+const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.99.0_x64-setup.exe";
 const WINDOWS = /Windows/i.test(navigator.userAgent);
 const tela = document.querySelector("[data-tela]");
 const no = (tag, classe, texto, filhos = []) => {
