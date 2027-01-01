@@ -3,7 +3,7 @@
 import { linhas, NO_FPS, NOMES } from "./cidade-linha.js";
 
 const API = "https://heptlvsdaevhlwrmushk.supabase.co/functions/v1/cidade/ver?c=";
-const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.97.0_x64-setup.exe";
+const BAIXAR = "https://raw.githubusercontent.com/BrunoGSW/plf-performance-hub-updates/main/releases/PLF-Performance-Hub_0.98.0_x64-setup.exe";
 const SITE = "https://hub.plfpvp.com.br/cidade?";
 const WINDOWS = /Windows/i.test(navigator.userAgent);
 const $ = (s) => document.querySelector(s);
